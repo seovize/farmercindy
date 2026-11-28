@@ -11,7 +11,7 @@ const RAINBOW_PALETTE = [
 
 interface Rainbow3DHeadingProps {
   lines: string[];
-  as?: "h1" | "h2" | "h3";
+  as?: "h1" | "h2" | "h3" | "span";
   className?: string;
 }
 
@@ -28,7 +28,7 @@ export function Rainbow3DHeading({
   return (
     <Tag className={`rainbow-3d-wrap font-heading font-black tracking-tight ${className}`}>
       {lines.map((line, lineIdx) => (
-        <span key={lineIdx} className="block">
+        <span key={lineIdx} className={Tag === "span" ? "inline" : "block"}>
           {line.split(" ").map((word, wordIdx, wordsArr) => (
             <React.Fragment key={wordIdx}>
               <span className="inline-block whitespace-nowrap">

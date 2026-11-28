@@ -199,9 +199,9 @@ export default function HomePage() {
               <span>Animated Story Theater</span>
             </span>
             <h2 className="text-3xl sm:text-4xl font-heading font-black text-white flex flex-wrap items-center justify-center gap-x-2.5 gap-y-1">
-              <span>Watch</span>
+              <Rainbow3DHeading as="span" lines={["Watch"]} />
               <FarmerCindyBrand iconSize="lg" suffix="'s" className="text-3xl sm:text-4xl" />
-              <span>Animated Cartoons</span>
+              <Rainbow3DHeading as="span" lines={["Animated Cartoons"]} />
             </h2>
             <p className="mt-2 text-sm sm:text-base text-slate-300">
               Watch <FarmerCindyBrand iconSize="xs" suffix="'s" className="text-base mx-0.5" /> official animated adventures for Book 1 &amp; Book 2, and see how community teamwork turns seeds into flourishing gardens.

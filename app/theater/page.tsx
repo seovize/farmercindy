@@ -55,7 +55,7 @@ export default function TheaterPage() {
           <div className="flex flex-col items-center">
             <h1 className="text-4xl sm:text-5xl md:text-6xl font-heading font-black text-white tracking-tight leading-[1.15] flex flex-wrap items-center justify-center gap-x-3">
               <FarmerCindyBrand iconSize="xl" className="text-4xl sm:text-5xl md:text-6xl" />
-              <Rainbow3DHeading as="h2" lines={["Video Theater"]} className="inline-block text-4xl sm:text-5xl md:text-6xl" />
+              <Rainbow3DHeading as="span" lines={["Video Theater"]} className="inline-block text-4xl sm:text-5xl md:text-6xl" />
             </h1>
           </div>
           <p className="mt-5 text-base sm:text-lg md:text-xl text-slate-300 font-medium leading-relaxed max-w-2xl mx-auto">
