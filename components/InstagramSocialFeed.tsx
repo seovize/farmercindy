@@ -2,7 +2,7 @@
 
 import React from "react";
 import Image from "next/image";
-import { Instagram, Heart, MessageCircle, Play, ExternalLink, CheckCircle2 } from "lucide-react";
+import { Instagram, Heart, MessageCircle, Play, ExternalLink, CheckCircle2, Sun, BookOpen, Film, Globe, Sparkles, Sprout } from "lucide-react";
 import { FarmerCindyBrand } from "@/components/FarmerCindyBrand";
 
 interface InstagramPost {
@@ -87,12 +87,12 @@ const instagramPosts: InstagramPost[] = [
 ];
 
 const highlights = [
-  { name: "FarmerCindy.org", emoji: "🌻" },
-  { name: "On Amazon", emoji: "📚" },
-  { name: "Cartoons", emoji: "🎬" },
-  { name: "Peace & Joy", emoji: "🕊️" },
-  { name: "Ghana Farm", emoji: "🌍" },
-  { name: "11:11", emoji: "✨" },
+  { name: "FarmerCindy.org", Icon: Sun, color: "text-[#FACC15]" },
+  { name: "On Amazon", Icon: BookOpen, color: "text-sky-400" },
+  { name: "Cartoons", Icon: Film, color: "text-rose-400" },
+  { name: "Peace & Joy", Icon: Sprout, color: "text-emerald-400" },
+  { name: "Ghana Farm", Icon: Globe, color: "text-amber-300" },
+  { name: "11:11", Icon: Sparkles, color: "text-purple-400" },
 ];
 
 export function InstagramSocialFeed() {
@@ -194,7 +194,7 @@ export function InstagramSocialFeed() {
                 onClick={() => handleOpenExternal("https://www.instagram.com/iamfarmercindy_/")}
                 className="flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#06080A] hover:bg-[#0F3D6E] border border-white/15 text-xs font-bold text-white transition shrink-0 group"
               >
-                <span className="text-base group-hover:scale-110 transition-transform">{h.emoji}</span>
+                <h.Icon className={`w-3.5 h-3.5 ${h.color} group-hover:scale-110 transition-transform`} />
                 <span>{h.name}</span>
               </button>
             ))}

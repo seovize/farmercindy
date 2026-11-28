@@ -42,18 +42,18 @@ export function Navigation() {
 
       {/* Main Sticky Obsidian Black Header */}
       <header className="sticky top-0 z-40 bg-[#06080A]/95 backdrop-blur-md border-b border-white/10 shadow-lg transition-all duration-200">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-18 md:h-20 flex items-center justify-between">
+        <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 h-16 md:h-20 flex items-center justify-between gap-2">
           {/* Logo & Brand Wordmark */}
-          <Link href="/" className="flex items-center gap-3 group focus:outline-none focus-visible:ring-2 focus-visible:ring-sky-400 rounded-2xl p-1">
-            <div className="w-11 h-11 md:w-12 md:h-12 rounded-2xl bg-gradient-to-br from-[#0F3D6E] to-[#1E5AA8] flex items-center justify-center text-white shadow-md shadow-sky-500/20 group-hover:scale-105 transition-transform p-2 shrink-0 border border-sky-400/40">
-              <Sprout className="w-6 h-6 text-[#FACC15]" />
+          <Link href="/" className="flex items-center gap-2 sm:gap-3 group focus:outline-none focus-visible:ring-2 focus-visible:ring-sky-400 rounded-2xl p-1 min-w-0 shrink">
+            <div className="w-9 h-9 sm:w-11 sm:h-11 md:w-12 md:h-12 rounded-xl sm:rounded-2xl bg-gradient-to-br from-[#0F3D6E] to-[#1E5AA8] flex items-center justify-center text-white shadow-md shadow-sky-500/20 group-hover:scale-105 transition-transform p-1.5 sm:p-2 shrink-0 border border-sky-400/40">
+              <Sprout className="w-5 h-5 sm:w-6 sm:h-6 text-[#FACC15]" />
             </div>
-            <div>
-              <div className="text-xl md:text-2xl leading-none text-white group-hover:text-sky-300 transition-colors">
+            <div className="min-w-0">
+              <div className="text-lg sm:text-xl md:text-2xl leading-none text-white group-hover:text-sky-300 transition-colors">
                 <FarmerCindyBrand iconSize="md" />
               </div>
-              <div className="text-[11px] font-bold uppercase tracking-wider text-emerald-400 flex items-center gap-1.5 mt-1 whitespace-nowrap">
-                <span>Heirloom Farming &amp; Community</span>
+              <div className="text-[9px] sm:text-[11px] font-bold uppercase tracking-normal sm:tracking-wider text-emerald-400 flex items-center gap-1 mt-0.5 sm:mt-1 truncate">
+                <span className="truncate">Heirloom Farming &amp; Community</span>
               </div>
             </div>
           </Link>
@@ -99,18 +99,18 @@ export function Navigation() {
           </div>
 
           {/* Mobile Right Quick Action & Hamburger */}
-          <div className="md:hidden flex items-center gap-2">
+          <div className="md:hidden flex items-center gap-1.5 shrink-0">
             <Link
               href="/donate"
-              className="px-3 py-1.5 rounded-xl text-xs font-black text-white bg-[#E11D48] shadow-sm flex items-center gap-1"
+              className="px-2.5 py-1.5 rounded-xl text-[11px] font-black text-white bg-[#E11D48] shadow-sm flex items-center gap-1 shrink-0"
             >
-              <Heart className="w-3.5 h-3.5 fill-white" />
+              <Heart className="w-3 h-3 fill-white" />
               <span>Donate</span>
             </Link>
             <CartButton />
             <button
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              className="p-2 rounded-xl text-white hover:bg-white/10 transition focus:outline-none focus:ring-2 focus:ring-sky-400"
+              className="p-1.5 rounded-xl text-white hover:bg-white/10 transition focus:outline-none focus:ring-2 focus:ring-sky-400 shrink-0"
               aria-label="Toggle navigation menu"
               aria-expanded={mobileMenuOpen}
             >

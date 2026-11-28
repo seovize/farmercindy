@@ -23,20 +23,23 @@ export function FarmerCindyBrand({
 
   return (
     <span
-      className={`inline-flex items-center gap-1 whitespace-nowrap align-baseline ${className}`}
+      className={`inline-flex items-baseline whitespace-nowrap ${className}`}
     >
       <span
-        style={{ fontFamily: "'Dancing Script', 'Brush Script MT', 'Segoe Script', cursive" }}
-        className={`font-bold tracking-normal drop-shadow-sm ${textClassName}`}
+        className="inline-flex items-center gap-1"
       >
-        FarmerCindy
-      </span>
+        <span
+          style={{ fontFamily: "'Dancing Script', 'Brush Script MT', 'Segoe Script', cursive" }}
+          className={`font-bold tracking-normal drop-shadow-sm ${textClassName}`}
+        >
+          FarmerCindy
+        </span>
 
-      {/* Inline Full-Color Cherries & Strawberry (Never Monochrome, Never Wraps Below) */}
-      <span
-        className="inline-flex items-center gap-0.5 shrink-0 select-none"
-        aria-label="cherries and strawberry"
-      >
+        {/* Inline Full-Color Cherries & Strawberry (Never Monochrome, Never Wraps Below) */}
+        <span
+          className="inline-flex items-center gap-0.5 shrink-0 select-none"
+          aria-label="cherries and strawberry"
+        >
         {/* Full-Color Glossy Red Cherries SVG */}
         <svg
           viewBox="0 0 36 36"
@@ -108,6 +111,7 @@ export function FarmerCindyBrand({
             strokeLinejoin="round"
           />
         </svg>
+        </span>
       </span>
       {suffix ? <span className={textClassName}>{suffix}</span> : null}
     </span>

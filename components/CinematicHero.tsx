@@ -42,11 +42,11 @@ export function CinematicHero() {
       </div>
 
       {/* =========================================================================
-          2. TOP/UPPER-CENTER: COMPACT CENTERED 3D RAINBOW HEADLINE BOX
+          2. TOP/UPPER-CENTER: OPEN 3D RAINBOW HEADLINE (ZERO HEAVY BOX OVER VIDEO)
          ========================================================================= */}
-      <div className="relative z-10 w-full max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pt-20 sm:pt-24 text-center flex flex-col items-center">
-        <div className="bg-black/35 backdrop-blur-sm border border-white/25 rounded-3xl px-5 py-4 sm:px-8 sm:py-5 shadow-2xl max-w-2xl mx-auto">
-          <div className="inline-flex flex-wrap items-center justify-center gap-2 px-3.5 py-1 rounded-full bg-[#0F3D6E]/90 border border-sky-400/40 text-sky-200 text-xs font-black tracking-wide shadow mb-3">
+      <div className="relative z-10 w-full max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 sm:pt-10 text-center flex flex-col items-center">
+        <div className="max-w-3xl mx-auto">
+          <div className="inline-flex flex-wrap items-center justify-center gap-2 px-3.5 py-1 rounded-full bg-black/45 backdrop-blur-xs border border-sky-400/40 text-sky-100 text-xs font-black tracking-wide shadow-lg mb-3">
             <Sprout className="w-3.5 h-3.5 text-emerald-400 shrink-0" />
             <FarmerCindyBrand iconSize="sm" className="text-sm sm:text-base" />
             <span className="uppercase tracking-wider">• 501(c)(3) Nonprofit</span>
@@ -55,7 +55,7 @@ export function CinematicHero() {
           <Rainbow3DHeading
             as="h1"
             lines={["Heirloom Farming,", "Community and Stories"]}
-            className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl leading-[1.12]"
+            className="text-3xl sm:text-5xl md:text-6xl leading-[1.1]"
           />
         </div>
       </div>
