@@ -277,6 +277,7 @@ export default function HomePage() {
               asin="B0HL5F734J"
               bookTitle="The Adventures of FarmerCindy Picture Book Series"
               luluUrl="https://www.lulu.com/shop/cindy-clarke-jones/the-adventures-of-farmer-cindy/paperback/product-zmjw49e.html?page=1&pageSize=4"
+              luluHardcoverUrl="https://www.lulu.com/shop/cindy-marie-clarke-jones-and-sani-arts/the-adventures-of-farmer-cindy/hardcover/product-w46rmgw.html?page=1&pageSize=4"
               price="$16.52"
             />
           </div>

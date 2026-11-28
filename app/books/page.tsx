@@ -176,6 +176,7 @@ export default function BooksPage() {
                     asin="B0HL5F734J"
                     bookTitle="The Adventures of FarmerCindy: FarmerCindy Finds a Farm"
                     luluUrl="https://www.lulu.com/shop/cindy-clarke-jones/the-adventures-of-farmer-cindy/paperback/product-zmjw49e.html?page=1&pageSize=4"
+                    luluHardcoverUrl="https://www.lulu.com/shop/cindy-marie-clarke-jones-and-sani-arts/the-adventures-of-farmer-cindy/hardcover/product-w46rmgw.html?page=1&pageSize=4"
                     price="$16.52"
                   />
                 </div>
@@ -299,6 +300,8 @@ export default function BooksPage() {
                   <MultiRetailerRow
                     asin="B0HL53WTS8"
                     bookTitle="The Adventures of FarmerCindy: What's Happening to Our Farming Community?"
+                    luluUrl=""
+                    luluHardcoverUrl="https://www.lulu.com/shop/cindy-clarke-jones-and-sani-arts/the-adventures-of-farmer-cindy/hardcover/product-kv2wp6g.html?page=1&pageSize=4"
                     price="$16.76"
                   />
                 </div>

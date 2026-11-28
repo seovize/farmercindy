@@ -10,6 +10,7 @@ interface MultiRetailerRowProps {
   bookTitle: string;
   bnbUrl?: string;
   luluUrl?: string;
+  luluHardcoverUrl?: string;
   ingramSparkUrl?: string;
   price?: string;
 }
@@ -19,6 +20,7 @@ export function MultiRetailerRow({
   bookTitle,
   bnbUrl = "https://www.barnesandnoble.com/s/Farmer+Cindy",
   luluUrl = "https://www.lulu.com/shop/cindy-clarke-jones/the-adventures-of-farmer-cindy/paperback/product-zmjw49e.html?page=1&pageSize=4",
+  luluHardcoverUrl,
   ingramSparkUrl = "https://www.ingramcontent.com/retailers",
   price = "$16.52",
 }: MultiRetailerRowProps) {
@@ -40,13 +42,28 @@ export function MultiRetailerRow({
       url: bnbUrl,
       hoverClass: "hover:border-[#002244] hover:text-[#002244]",
     },
-    {
-      name: "Lulu Bookstore",
-      label: "Author Signed Edition",
-      icon: ExternalLink,
-      url: luluUrl,
-      hoverClass: "hover:border-[#0D3829] hover:text-[#0D3829]",
-    },
+    ...(luluUrl
+      ? [
+          {
+            name: luluHardcoverUrl ? "Lulu Paperback" : "Lulu Bookstore",
+            label: "Paperback Edition",
+            icon: ExternalLink,
+            url: luluUrl,
+            hoverClass: "hover:border-[#0D3829] hover:text-[#0D3829]",
+          },
+        ]
+      : []),
+    ...(luluHardcoverUrl
+      ? [
+          {
+            name: "Lulu Hardcover",
+            label: "Hardcover Edition",
+            icon: ExternalLink,
+            url: luluHardcoverUrl,
+            hoverClass: "hover:border-[#0D3829] hover:text-[#0D3829]",
+          },
+        ]
+      : []),
     {
       name: "IngramSpark",
       label: "Schools & Libraries Wholesale",
