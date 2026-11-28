@@ -2,6 +2,8 @@ import React from "react";
 import Link from "next/link";
 import { Film, BookOpen, Heart, ShieldCheck, Lightbulb, Download, ArrowRight } from "lucide-react";
 import { KidSafeVideoPlayer } from "@/components/KidSafeVideoPlayer";
+import { FarmerCindyBrand } from "@/components/FarmerCindyBrand";
+import { Rainbow3DHeading } from "@/components/Rainbow3DHeading";
 
 export const metadata = {
   title: "Cartoon Video Theater | The Adventures of FarmerCindy",
@@ -50,11 +52,14 @@ export default function TheaterPage() {
             <Film className="w-4 h-4 text-[#FACC15]" />
             <span>Official Animated Shorts &amp; Story Films</span>
           </div>
-          <h1 className="text-4xl sm:text-5xl md:text-6xl font-heading font-black text-white tracking-tight leading-[1.15]">
-            FarmerCindy <span className="text-emerald-400">Video Theater</span>
-          </h1>
+          <div className="flex flex-col items-center">
+            <h1 className="text-4xl sm:text-5xl md:text-6xl font-heading font-black text-white tracking-tight leading-[1.15] flex flex-wrap items-center justify-center gap-x-3">
+              <FarmerCindyBrand iconSize="xl" className="text-4xl sm:text-5xl md:text-6xl" />
+              <Rainbow3DHeading as="h2" lines={["Video Theater"]} className="inline-block text-4xl sm:text-5xl md:text-6xl" />
+            </h1>
+          </div>
           <p className="mt-5 text-base sm:text-lg md:text-xl text-slate-300 font-medium leading-relaxed max-w-2xl mx-auto">
-            Watch FarmerCindy's official animated cartoon stories! See how community solidarity, heirloom farming, and sharing fresh food bring neighbors together from a single seed to a thriving community farm.
+            Watch <FarmerCindyBrand iconSize="xs" suffix="'s" className="text-lg mx-0.5" /> official animated cartoon stories! See how community solidarity, heirloom farming, and sharing fresh food bring neighbors together from a single seed to a thriving community farm.
           </p>
         </div>
 

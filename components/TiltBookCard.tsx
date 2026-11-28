@@ -4,10 +4,12 @@ import React from "react";
 import { BookOpen, Sun, Sprout } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
+import { FarmerCindyBrand } from "@/components/FarmerCindyBrand";
 
 interface TiltBookCardProps {
   asin: string;
   title: string;
+  brandTitlePrefix?: string;
   subtitle: string;
   volume: string;
   ageRange: string;
@@ -22,12 +24,12 @@ interface TiltBookCardProps {
 export function TiltBookCard({
   asin,
   title,
+  brandTitlePrefix,
   subtitle,
   volume,
   ageRange,
   pages,
   gradient,
-  accentColor,
   coverImage,
   synopsis,
   badgeText,
@@ -64,8 +66,9 @@ export function TiltBookCard({
         ) : (
           <div className={`relative w-full h-full p-6 text-white bg-gradient-to-br ${gradient} flex flex-col justify-between`}>
             <div className="relative z-10">
-              <div className="inline-block px-3 py-1 rounded-lg bg-black/30 text-[10px] font-black uppercase tracking-widest text-amber-200">
-                The Adventures of FarmerCindy 🍒🍓
+              <div className="inline-flex items-center gap-1 px-3 py-1 rounded-lg bg-black/30 text-[10px] font-black uppercase tracking-widest text-amber-200">
+                <span>The Adventures of</span>
+                <FarmerCindyBrand iconSize="xs" className="text-xs" />
               </div>
               <h3 className="mt-3 text-2xl font-black leading-tight">
                 {title}
@@ -80,7 +83,14 @@ export function TiltBookCard({
         <div>
           <div className="flex items-center justify-between gap-2 mb-1">
             <h3 className="font-heading font-black text-xl text-[#173D57] leading-snug">
-              {title}
+              {brandTitlePrefix ? (
+                <>
+                  <FarmerCindyBrand iconSize="xs" textClassName="text-[#173D57]" className="text-xl mr-1" />
+                  <span>{brandTitlePrefix}</span>
+                </>
+              ) : (
+                title
+              )}
             </h3>
             <span className="text-[10px] font-black bg-[#EAF4FA] text-[#173D57] border border-sky-200 px-2.5 py-0.5 rounded-full shrink-0">
               {badgeText}

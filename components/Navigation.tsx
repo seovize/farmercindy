@@ -17,7 +17,7 @@ export function Navigation() {
     { href: "/mission", label: "Our Mission" },
     { href: "/books", label: "The Books" },
     { href: "/theater", label: "Watch" },
-    { href: "/about", label: "About FarmerCindy 🍒🍓" },
+    { href: "/about", label: "About FarmerCindy", isBrand: true },
   ];
 
   return (
@@ -59,20 +59,27 @@ export function Navigation() {
           </Link>
 
           {/* Desktop Navigation Links */}
-          <nav className="hidden md:flex items-center gap-2 lg:gap-3" aria-label="Main Navigation">
+          <nav className="hidden md:flex items-center gap-1.5 lg:gap-2" aria-label="Main Navigation">
             {navLinks.map((link) => {
               const isActive = pathname === link.href;
               return (
                 <Link
                   key={link.href}
                   href={link.href}
-                  className={`text-sm font-bold px-4 py-2 rounded-full transition-all duration-200 ${
+                  className={`whitespace-nowrap inline-flex items-center gap-1.5 text-sm font-bold px-3 lg:px-4 py-2 rounded-full transition-all duration-200 shrink-0 ${
                     isActive
                       ? "bg-[#1E5AA8] text-white shadow-md shadow-sky-500/25 font-black border border-sky-300/40"
                       : "text-slate-200 hover:text-white hover:bg-white/10"
                   }`}
                 >
-                  {link.label}
+                  {link.isBrand ? (
+                    <>
+                      <span>About</span>
+                      <FarmerCindyBrand iconSize="xs" className="text-base leading-none" />
+                    </>
+                  ) : (
+                    link.label
+                  )}
                 </Link>
               );
             })}
@@ -122,13 +129,20 @@ export function Navigation() {
                   key={link.href}
                   href={link.href}
                   onClick={() => setMobileMenuOpen(false)}
-                  className={`block text-base font-black py-2.5 px-3.5 rounded-xl transition ${
+                  className={`flex items-center gap-2 text-base font-black py-2.5 px-3.5 rounded-xl transition whitespace-nowrap ${
                     isActive
                       ? "bg-[#1E5AA8] text-white border border-sky-400/30"
                       : "text-slate-200 hover:bg-white/10 hover:text-white"
                   }`}
                 >
-                  {link.label}
+                  {link.isBrand ? (
+                    <>
+                      <span>About</span>
+                      <FarmerCindyBrand iconSize="xs" className="text-lg leading-none" />
+                    </>
+                  ) : (
+                    link.label
+                  )}
                 </Link>
               );
             })}

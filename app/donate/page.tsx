@@ -162,7 +162,7 @@ export default function DonatePage() {
               </h2>
 
               <p className="text-sm sm:text-base text-slate-300 leading-relaxed font-medium">
-                In <em>The Adventures of FarmerCindy: FarmerCindy Finds a Farm</em>, Cindy discovers that true agriculture isn't about vast empty acres—it is about the heart of a community coming together. When the neighborhood gathers to present her with seeds, tools, and the Community Farm Fund check, her dream becomes a thriving sanctuary that feeds everyone.
+                In <em>The Adventures of <FarmerCindyBrand iconSize="xs" className="text-sm sm:text-base mx-0.5" />: <FarmerCindyBrand iconSize="xs" className="text-sm sm:text-base mx-0.5" /> Finds a Farm</em>, Cindy discovers that true agriculture isn't about vast empty acres, it is about the heart of a community coming together. When the neighborhood rallies with heirloom seeds and support, the farm vision takes root.
               </p>
 
               {/* Authentic Founder Quote with Portrait */}
@@ -186,7 +186,7 @@ export default function DonatePage() {
                 </div>
 
                 <blockquote className="text-xs sm:text-sm italic font-heading font-bold text-sky-200 leading-relaxed">
-                  &quot;In Book 1, neighbors come together to help FarmerCindy build the farm. Through our 501(c)(3) foundation, every book purchase and tax-deductible contribution brings us closer to building that community heirloom farm vision.&quot;
+                  &quot;In Book 1, neighbors come together to help <FarmerCindyBrand iconSize="xs" className="text-xs sm:text-sm mx-0.5" /> build the farm. Through our 501(c)(3) foundation, every book purchase and tax-deductible contribution brings us closer to building that community heirloom farm vision.&quot;
                 </blockquote>
               </div>
 

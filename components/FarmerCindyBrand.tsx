@@ -2,14 +2,19 @@ import React from "react";
 
 interface FarmerCindyBrandProps {
   className?: string;
-  iconSize?: "sm" | "md" | "lg" | "xl";
+  textClassName?: string;
+  suffix?: string;
+  iconSize?: "xs" | "sm" | "md" | "lg" | "xl";
 }
 
 export function FarmerCindyBrand({
   className = "",
+  textClassName = "text-white",
+  suffix = "",
   iconSize = "md",
 }: FarmerCindyBrandProps) {
   const sizeClasses = {
+    xs: "w-3.5 h-3.5",
     sm: "w-4 h-4",
     md: "w-5 h-5 sm:w-6 sm:h-6",
     lg: "w-6 h-6 sm:w-7 sm:h-7",
@@ -18,18 +23,18 @@ export function FarmerCindyBrand({
 
   return (
     <span
-      className={`inline-flex items-center gap-1.5 whitespace-nowrap align-baseline ${className}`}
+      className={`inline-flex items-center gap-1 whitespace-nowrap align-baseline ${className}`}
     >
       <span
         style={{ fontFamily: "'Dancing Script', 'Brush Script MT', 'Segoe Script', cursive" }}
-        className="font-bold tracking-normal text-white drop-shadow-sm"
+        className={`font-bold tracking-normal drop-shadow-sm ${textClassName}`}
       >
         FarmerCindy
       </span>
 
       {/* Inline Full-Color Cherries & Strawberry (Never Monochrome, Never Wraps Below) */}
       <span
-        className="inline-flex items-center gap-1 shrink-0 select-none"
+        className="inline-flex items-center gap-0.5 shrink-0 select-none"
         aria-label="cherries and strawberry"
       >
         {/* Full-Color Glossy Red Cherries SVG */}
@@ -104,6 +109,7 @@ export function FarmerCindyBrand({
           />
         </svg>
       </span>
+      {suffix ? <span className={textClassName}>{suffix}</span> : null}
     </span>
   );
 }

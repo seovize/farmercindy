@@ -39,7 +39,7 @@ export function BundleOrderBanner() {
 
           <div className="mt-4 inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full text-xs font-black uppercase tracking-wider bg-[#0D3829] text-[#DDA15E] shadow-sm border border-emerald-500/30">
             <Gift className="w-3.5 h-3.5" />
-            <span>Best Value • Save 15%</span>
+            <span>Official 2-Book Series Set</span>
           </div>
         </div>
 
@@ -73,7 +73,7 @@ export function BundleOrderBanner() {
                   : "bg-white text-slate-700 border-[#DDA15E]/40 hover:border-[#DDA15E]"
               }`}
             >
-              Paperback Set • $26.99 (Save $3)
+              Paperback Set • $33.28 (Amazon Price)
             </button>
             <button
               type="button"
@@ -84,7 +84,7 @@ export function BundleOrderBanner() {
                   : "bg-white text-slate-700 border-[#DDA15E]/40 hover:border-[#DDA15E]"
               }`}
             >
-              Hardcover Box Set • $44.99 (Save $5)
+              Hardcover Box Set • $47.38 (Amazon Price)
             </button>
           </div>
 

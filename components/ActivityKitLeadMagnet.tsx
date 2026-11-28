@@ -4,6 +4,7 @@ import React, { useState } from "react";
 import Image from "next/image";
 import { Download, CheckCircle2, ShieldCheck, Mail, Loader2, User, GraduationCap, Sprout } from "lucide-react";
 import confetti from "canvas-confetti";
+import { FarmerCindyBrand } from "@/components/FarmerCindyBrand";
 
 export function ActivityKitLeadMagnet() {
   const [email, setEmail] = useState("");
@@ -94,7 +95,7 @@ export function ActivityKitLeadMagnet() {
             </span>
 
             <h2 className="text-3xl md:text-4xl font-heading font-black text-white tracking-tight leading-tight">
-              Download FarmerCindy 🍒🍓&apos;s <br />
+              Download <FarmerCindyBrand iconSize="md" suffix="'s" className="text-3xl md:text-4xl mx-0.5" /> <br />
               <span className="text-emerald-400">Strawberry Sprout &amp; Seed Journal!</span>
             </h2>
 

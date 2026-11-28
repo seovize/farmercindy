@@ -136,9 +136,10 @@ export default function AboutPage() {
                 <h3 className="text-2xl font-black text-white">
                   <FarmerCindyBrand iconSize="md" />
                 </h3>
-                <span className="text-xs font-black uppercase tracking-wider text-emerald-400 block mt-1">
-                  Heirloom Farmer &amp; Author • FarmerCindy, Inc.
-                </span>
+                <div className="text-xs font-black uppercase tracking-wider text-emerald-400 flex items-center justify-center gap-1 mt-1">
+                  <span>Heirloom Farmer &amp; Author •</span>
+                  <FarmerCindyBrand iconSize="xs" suffix=", Inc." className="text-xs" />
+                </div>
                 <p className="mt-2 text-xs text-slate-300">
                   Author of <em>FarmerCindy Finds a Farm</em> and <em>What's Happening to Our Farming Community?</em>
                 </p>
@@ -162,15 +163,15 @@ export default function AboutPage() {
             </h2>
 
             <p>
-              FarmerCindy believes that wholesome, nutrient-dense food grown from living soil is a birthright, not a luxury. Having observed how disconnected our modern world has become from the earth, she set out to build an heirloom farming community where neighbors come together to plant heritage crops and share harvest abundance freely.
+              <FarmerCindyBrand iconSize="xs" className="text-base mr-1" /> believes that wholesome, nutrient-dense food grown from living soil is a birthright, not a luxury. Having observed how disconnected our modern world has become from the earth, she set out to build an heirloom farming community where neighbors come together to plant heritage crops and share harvest abundance freely.
             </p>
 
             <blockquote className="my-6 pl-6 border-l-4 border-[#FACC15] text-sky-100 font-heading text-lg sm:text-xl italic font-bold leading-relaxed bg-[#0D131C] p-4 rounded-r-2xl border-y border-r border-white/10">
-              "When you build a community around living soil and heirloom seeds, you don't just grow fresh food—you nurture healthy families and restore human connection to the land."
+              "When you build a community around living soil and heirloom seeds, you don't just grow fresh food, you nurture healthy families and restore human connection to the land."
             </blockquote>
 
             <p>
-              Through her 501(c)(3) non-profit, <strong>FarmerCindy, Inc.</strong>, Cindy channels book proceeds and public support directly into organic seeds, cedar raised garden beds, and our future community farm.
+              Through her 501(c)(3) non-profit, <FarmerCindyBrand iconSize="xs" suffix=", Inc." className="text-base mx-0.5" />, Cindy channels book proceeds and public support directly into organic seeds, cedar raised garden beds, and our future community farm.
             </p>
 
             <div className="pt-2 flex flex-wrap gap-3">

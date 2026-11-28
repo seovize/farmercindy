@@ -1,43 +1,197 @@
 "use client";
 
 import React, { useState, useRef, useEffect } from "react";
-import Image from "next/image";
 import Link from "next/link";
-import { Play, ShieldCheck, Film, Volume2, VolumeX, Heart, ArrowRight } from "lucide-react";
+import { ShieldCheck, Film, Volume2, VolumeX, Heart, ArrowRight } from "lucide-react";
+import { FarmerCindyBrand } from "@/components/FarmerCindyBrand";
 
 export interface VideoItem {
-  id: string;
-  title: string;
+  id: "cindy-cartoon-1" | "cindy-cartoon-2";
+  bookNumber: string;
+  titlePrefix: string;
   episodeTag: string;
   duration: string;
   nativeVideo: string;
   thumbnail: string;
-  description: string;
+  descriptionSuffix: string;
   curriculumBadge: string;
 }
 
 export const cartoonVideos: VideoItem[] = [
   {
     id: "cindy-cartoon-1",
-    title: "Book 1: Finding the Farm & The Giving Climax (Narrated Edition)",
+    bookNumber: "Book 1 Cartoon",
+    titlePrefix: "Book 1: Finding the Farm & The Giving Climax",
     episodeTag: "Official Cartoon #1 • Narrated Edition",
     duration: "0:49",
     nativeVideo: "/videos/farmer_cindy_cartoon_1.mp4",
     thumbnail: "/images/cartoon_thumb_1.jpg",
-    description: "FarmerCindy 🍒🍓's official Book 1 cartoon! Watch Cindy discover fertile earth, culminating in the heartwarming finale where the neighborhood rallies together to present donations, heirloom seeds, and tools to build the farm.",
+    descriptionSuffix:
+      "'s official Book 1 cartoon! Watch Cindy discover fertile earth, culminating in the heartwarming finale where the neighborhood rallies together with seeds, tools, and support.",
     curriculumBadge: "Book 1 Climax: Community Giving",
   },
   {
     id: "cindy-cartoon-2",
-    title: "Book 2: What's Happening to Our Farming Community? (Voiced by FarmerCindy 🍒🍓)",
-    episodeTag: "Official Cartoon #2 • FarmerCindy 🍒🍓's Voice",
+    bookNumber: "Book 2 Cartoon",
+    titlePrefix: "Book 2: What's Happening to Our Farming Community?",
+    episodeTag: "Official Cartoon #2 • Author Voice",
     duration: "0:37",
     nativeVideo: "/videos/farmer_cindy_cartoon_2.mp4",
     thumbnail: "/images/cartoon_thumb_2.jpg",
-    description: "FarmerCindy 🍒🍓's official Book 2 cartoon voiced by FarmerCindy 🍒🍓 herself! A wholesome story showing what happens when neighbors and families join hands to protect green spaces and cultivate heirloom gardens.",
+    descriptionSuffix:
+      "'s official Book 2 cartoon voiced by Cindy herself! A wholesome story showing what happens when neighbors and families join hands to protect green spaces and cultivate heirloom gardens.",
     curriculumBadge: "Book 2: Community Farming",
   },
 ];
+
+interface CartoonCardProps {
+  video: VideoItem;
+  isUnmuted: boolean;
+  onRequestUnmute: (id: string) => void;
+  onMute: (id: string) => void;
+}
+
+function CartoonPlayerCard({
+  video,
+  isUnmuted,
+  onRequestUnmute,
+  onMute,
+}: CartoonCardProps) {
+  const cardRef = useRef<HTMLDivElement>(null);
+  const videoRef = useRef<HTMLVideoElement>(null);
+
+  // Sync muted state from parent so only 1 cartoon plays audio at a time
+  useEffect(() => {
+    if (videoRef.current) {
+      videoRef.current.muted = !isUnmuted;
+    }
+  }, [isUnmuted]);
+
+  // Viewport-aware autoplay: starts muted automatically when scrolled into view, pauses when scrolled away
+  useEffect(() => {
+    const container = cardRef.current;
+    if (!container) return;
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          const el = videoRef.current;
+          if (!el) return;
+          if (entry.isIntersecting) {
+            el.muted = !isUnmuted;
+            el.play().catch(() => {
+              el.muted = true;
+              el.play().catch(() => {});
+            });
+          } else if (!el.paused) {
+            el.pause();
+          }
+        });
+      },
+      { threshold: 0.35 }
+    );
+
+    observer.observe(container);
+    return () => observer.disconnect();
+  }, [isUnmuted]);
+
+  const handleToggleSound = () => {
+    if (isUnmuted) {
+      onMute(video.id);
+    } else {
+      if (videoRef.current) {
+        videoRef.current.muted = false;
+        videoRef.current.play().catch(() => {});
+      }
+      onRequestUnmute(video.id);
+    }
+  };
+
+  return (
+    <div
+      ref={cardRef}
+      className="rounded-4xl bg-[#0B1017] p-4 sm:p-6 border-2 border-sky-400/30 shadow-2xl flex flex-col justify-between"
+    >
+      <div>
+        {/* Card Header Badges */}
+        <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
+          <span className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full text-xs font-black uppercase tracking-wider bg-[#1E5AA8] text-white border border-sky-300/40 shadow">
+            <Film className="w-3.5 h-3.5 text-[#FACC15]" />
+            <span>{video.bookNumber}</span>
+          </span>
+          <span className="px-3 py-1 rounded-full text-[11px] font-black bg-emerald-600/90 text-white shadow">
+            {video.curriculumBadge}
+          </span>
+        </div>
+
+        {/* Auto-Playing Video Screen */}
+        <div className="relative aspect-video rounded-3xl overflow-hidden bg-black border-2 border-sky-400/25 shadow-xl flex items-center justify-center">
+          <video
+            ref={videoRef}
+            src={video.nativeVideo}
+            poster={video.thumbnail}
+            controls
+            muted={!isUnmuted}
+            loop
+            playsInline
+            preload="none"
+            className="w-full h-full object-contain bg-black"
+          />
+
+          {/* Top-Right Mute/Unmute Toggle */}
+          <button
+            type="button"
+            onClick={handleToggleSound}
+            aria-label={isUnmuted ? "Mute video audio" : "Unmute video audio"}
+            className="absolute top-3 right-3 z-20 p-2 rounded-full bg-black/80 hover:bg-black text-white backdrop-blur border border-white/25 transition shadow-lg"
+          >
+            {isUnmuted ? (
+              <Volume2 className="w-4 h-4 text-emerald-400" />
+            ) : (
+              <VolumeX className="w-4 h-4 text-[#FACC15]" />
+            )}
+          </button>
+
+          {/* Crisp Golden Sound CTA When Playing Muted */}
+          {!isUnmuted && (
+            <button
+              type="button"
+              onClick={handleToggleSound}
+              className="absolute bottom-14 left-3 z-20 inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#FACC15] hover:bg-yellow-300 text-black font-black text-[11px] uppercase tracking-wider shadow-xl border-2 border-white transition"
+            >
+              <VolumeX className="w-3.5 h-3.5 fill-black" />
+              <span>Tap for Sound</span>
+            </button>
+          )}
+        </div>
+
+        {/* Title & Description */}
+        <div className="mt-4 text-left">
+          <h3 className="text-base sm:text-lg font-heading font-black text-white leading-snug">
+            {video.titlePrefix}
+          </h3>
+          <p className="mt-1.5 text-xs sm:text-sm text-slate-300 leading-relaxed">
+            <FarmerCindyBrand iconSize="xs" className="text-sm sm:text-base mr-0.5" />
+            {video.descriptionSuffix}
+          </p>
+        </div>
+      </div>
+
+      {/* Bottom Controls & Child Safety Bar */}
+      <div className="mt-4 pt-3 border-t border-white/10 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-300">
+        <div className="flex items-center gap-1.5 text-emerald-400 font-bold">
+          <ShieldCheck className="w-4 h-4 text-emerald-400 shrink-0" />
+          <span>Ad-Free &amp; Kid-Safe</span>
+        </div>
+        <div className="flex items-center gap-2 font-bold text-slate-400">
+          <span>{video.duration}</span>
+          <span>•</span>
+          <span className="text-sky-400 font-black">{video.episodeTag}</span>
+        </div>
+      </div>
+    </div>
+  );
+}
 
 interface KidSafeVideoPlayerProps {
   initialVideoId?: "cindy-cartoon-1" | "cindy-cartoon-2";
@@ -48,202 +202,58 @@ export function KidSafeVideoPlayer({
   initialVideoId = "cindy-cartoon-1",
   standalone = false,
 }: KidSafeVideoPlayerProps) {
-  const initialVideo = cartoonVideos.find((v) => v.id === initialVideoId) || cartoonVideos[0];
-  const [activeVideo, setActiveVideo] = useState<VideoItem>(initialVideo);
-  const [isPlaying, setIsPlaying] = useState(false);
-  const [isMuted, setIsMuted] = useState(false);
-  const [needsSoundGesture, setNeedsSoundGesture] = useState(false);
-  const containerRef = useRef<HTMLDivElement>(null);
-  const videoRef = useRef<HTMLVideoElement>(null);
+  const [unmutedVideoId, setUnmutedVideoId] = useState<string | null>(null);
 
-  // Pause active playback if scrolled out of view; never auto-decode on scroll before Play click
-  useEffect(() => {
-    const container = containerRef.current;
-    if (!container || !isPlaying) return;
-
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (!entry.isIntersecting && videoRef.current && !videoRef.current.paused) {
-            videoRef.current.pause();
-          }
-        });
-      },
-      { threshold: 0.25 }
-    );
-
-    observer.observe(container);
-    return () => observer.disconnect();
-  }, [activeVideo, isPlaying]);
-
-  const handleSelectVideo = (video: VideoItem) => {
-    setActiveVideo(video);
-    setIsPlaying(true);
-  };
-
-  const toggleMute = () => {
-    if (videoRef.current) {
-      const nextMuted = !videoRef.current.muted;
-      videoRef.current.muted = nextMuted;
-      setIsMuted(nextMuted);
-      if (!nextMuted) setNeedsSoundGesture(false);
-    }
-  };
-
-  const handleUnmuteGesture = () => {
-    if (videoRef.current) {
-      videoRef.current.muted = false;
-      setIsMuted(false);
-      setNeedsSoundGesture(false);
-    }
-  };
+  const videosToRender = standalone
+    ? cartoonVideos.filter((v) => v.id === initialVideoId)
+    : cartoonVideos;
 
   return (
-    <div ref={containerRef} className="w-full max-w-4xl mx-auto my-6">
-      {/* Top Theater Switcher (Only if NOT standalone) */}
-      {!standalone && (
-        <div className="flex flex-wrap items-center justify-center gap-3 mb-6">
-          {cartoonVideos.map((video) => {
-            const isSelected = activeVideo.id === video.id;
-            return (
-              <button
-                key={video.id}
-                type="button"
-                onClick={() => handleSelectVideo(video)}
-                className={`inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-xs font-black uppercase tracking-wider transition-all duration-200 shadow-lg ${
-                  isSelected
-                    ? "bg-[#1E5AA8] text-white border-2 border-sky-300 scale-105 shadow-sky-500/25"
-                    : "bg-[#111822] hover:bg-[#182230] text-slate-200 border border-white/15"
-                }`}
-              >
-                <Film className="w-4 h-4 text-[#FACC15]" />
-                <span>{video.episodeTag}</span>
-              </button>
-            );
-          })}
-        </div>
-      )}
+    <div className={`w-full mx-auto my-6 ${standalone ? "max-w-4xl" : "max-w-7xl"}`}>
+      <div
+        className={
+          standalone
+            ? "grid grid-cols-1 gap-6"
+            : "grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-8"
+        }
+      >
+        {videosToRender.map((video) => (
+          <CartoonPlayerCard
+            key={video.id}
+            video={video}
+            isUnmuted={unmutedVideoId === video.id}
+            onRequestUnmute={(id) => setUnmutedVideoId(id)}
+            onMute={(id) => {
+              if (unmutedVideoId === id) setUnmutedVideoId(null);
+            }}
+          />
+        ))}
+      </div>
 
-      {/* Main Full-Width Cinematic Video Theater Screen */}
-      <div className="rounded-4xl bg-[#0B1017] p-4 sm:p-7 md:p-8 border-2 border-sky-400/25 shadow-2xl">
-        <div className="relative aspect-video rounded-3xl overflow-hidden bg-black border-2 border-sky-400/30 shadow-2xl flex items-center justify-center">
-          {isPlaying ? (
-            <div className="relative w-full h-full bg-black flex items-center justify-center group">
-              <video
-                ref={videoRef}
-                src={activeVideo.nativeVideo}
-                controls
-                autoPlay
-                muted={isMuted}
-                loop
-                playsInline
-                preload="metadata"
-                poster={activeVideo.thumbnail}
-                className="max-h-full max-w-full object-contain mx-auto"
-                onPlay={() => setIsPlaying(true)}
-                onPause={() => setIsPlaying(false)}
-              />
-
-              {/* Floating Mute/Unmute Control */}
-              <button
-                type="button"
-                onClick={toggleMute}
-                aria-label={isMuted ? "Unmute video audio" : "Mute video audio"}
-                className="absolute top-4 right-4 z-20 p-2.5 rounded-full bg-black/80 hover:bg-black text-white backdrop-blur border border-white/25 transition shadow-lg"
-              >
-                {isMuted ? <VolumeX className="w-5 h-5 text-[#FACC15]" /> : <Volume2 className="w-5 h-5 text-emerald-400" />}
-              </button>
-
-              {/* Tap for Sound Indicator (When browser forced initial mute) */}
-              {needsSoundGesture && isMuted && (
-                <button
-                  type="button"
-                  onClick={handleUnmuteGesture}
-                  className="absolute bottom-14 left-4 z-20 inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#FACC15] hover:bg-yellow-300 text-black font-black text-xs uppercase tracking-wider shadow-2xl animate-bounce border-2 border-white"
-                >
-                  <VolumeX className="w-4 h-4 fill-black" />
-                  <span>Tap to Unmute Audio</span>
-                </button>
-              )}
-            </div>
-          ) : (
-            <div className="relative w-full h-full group cursor-pointer" onClick={() => setIsPlaying(true)}>
-              <Image
-                src={activeVideo.thumbnail}
-                alt={activeVideo.title}
-                fill
-                sizes="(max-width: 1024px) 100vw, 900px"
-                className="object-cover group-hover:scale-105 transition-transform duration-700"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-black/40" />
-
-              <div className="absolute top-4 left-4 right-4 flex items-center justify-between">
-                <span className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-black uppercase bg-black/75 backdrop-blur-md text-[#FACC15] border border-white/20">
-                  <Film className="w-3.5 h-3.5" />
-                  {activeVideo.episodeTag}
-                </span>
-                <span className="px-3.5 py-1.5 rounded-full text-xs font-black bg-emerald-600 text-white shadow">
-                  {activeVideo.curriculumBadge}
-                </span>
-              </div>
-
-              <div className="absolute inset-0 flex items-center justify-center">
-                <div className="w-20 h-20 rounded-full bg-[#1E5AA8] hover:bg-sky-500 text-white flex items-center justify-center shadow-2xl group-hover:scale-110 transition-transform duration-300 border-4 border-white/90">
-                  <Play className="w-8 h-8 fill-current translate-x-0.5" />
-                </div>
-              </div>
-
-              <div className="absolute bottom-4 left-4 right-4 text-white">
-                <h3 className="text-lg sm:text-2xl font-black drop-shadow-md leading-tight">
-                  {activeVideo.title}
-                </h3>
-                <p className="mt-1 text-xs text-slate-200 line-clamp-2 max-w-xl opacity-90 drop-shadow">
-                  {activeVideo.description}
-                </p>
-              </div>
-            </div>
-          )}
-        </div>
-
-        {/* User Controls & Child Safety Notice */}
-        <div className="mt-4 flex flex-wrap items-center justify-between gap-3 text-xs text-slate-300">
-          <div className="flex items-center gap-2">
-            <div className="flex items-center gap-1.5 text-emerald-400 font-bold">
-              <ShieldCheck className="w-4 h-4 text-emerald-400 shrink-0" />
-              <span>Ad-Free &amp; Kid-Safe Theater</span>
-            </div>
+      {/* Direct Giving Bridge */}
+      <div className="mt-8 p-4 sm:p-5 rounded-3xl bg-gradient-to-r from-[#0F2C4C] via-[#133B66] to-[#0A1E36] text-white flex flex-col sm:flex-row items-center justify-between gap-4 border border-sky-400/30 shadow-xl">
+        <div className="flex items-center gap-3">
+          <div className="w-10 h-10 rounded-xl bg-[#F43F5E] text-white flex items-center justify-center shrink-0 shadow">
+            <Heart className="w-5 h-5 fill-white" />
           </div>
-
-          <div className="flex items-center gap-3 font-bold text-slate-400">
-            <span>Duration: {activeVideo.duration}</span>
-            <span>•</span>
-            <span className="text-sky-400 font-black">Official Animated Short</span>
+          <div className="text-left">
+            <span className="text-xs font-black uppercase tracking-wider text-[#FACC15] block">
+              The Community Mission in Real Life
+            </span>
+            <p className="text-xs sm:text-sm text-sky-100 font-medium mt-0.5">
+              Just like neighbors in the cartoon rallied to support the farm, your tax-deductible gift directly funds{" "}
+              <FarmerCindyBrand iconSize="xs" className="text-sm mx-0.5" />
+              &apos;s heirloom community farm vision!
+            </p>
           </div>
         </div>
-
-        {/* Direct Giving Bridge */}
-        <div className="mt-5 p-4 sm:p-5 rounded-2xl bg-gradient-to-r from-[#0F2C4C] via-[#133B66] to-[#0A1E36] text-white flex flex-col sm:flex-row items-center justify-between gap-4 border border-sky-400/30 shadow-md">
-          <div className="flex items-center gap-3">
-            <div className="w-10 h-10 rounded-xl bg-[#F43F5E] text-white flex items-center justify-center shrink-0 shadow">
-              <Heart className="w-5 h-5 fill-white" />
-            </div>
-            <div className="text-left">
-              <span className="text-xs font-black uppercase tracking-wider text-[#FACC15] block">
-                The Community Mission in Real Life
-              </span>
-              <p className="text-xs text-sky-100 font-medium mt-0.5">
-                Just like neighbors in the cartoon rallied with donations to build the farm, your tax-deductible gift directly funds seeds and soil to build our community farm vision!
-              </p>
-            </div>
-          </div>
-          <Link
-            href="/donate"
-            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-black text-xs uppercase tracking-wider text-black bg-[#FACC15] hover:bg-yellow-300 shadow transition shrink-0"
-          >
-            <span>Support the Farm</span>
-            <ArrowRight className="w-3.5 h-3.5" />
-          </Link>
-        </div>
+        <Link
+          href="/donate"
+          className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-black text-xs uppercase tracking-wider text-black bg-[#FACC15] hover:bg-yellow-300 shadow transition shrink-0"
+        >
+          <span>Support the Farm</span>
+          <ArrowRight className="w-3.5 h-3.5" />
+        </Link>
       </div>
     </div>
   );

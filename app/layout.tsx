@@ -92,7 +92,7 @@ export default function RootLayout({
         genre: ["Children's Picture Book", "Farming", "Urban Gardening", "Nutrition"],
         offers: {
           "@type": "Offer",
-          price: "14.99",
+          price: "16.52",
           priceCurrency: "USD",
           availability: "https://schema.org/InStock",
           url: "https://www.amazon.com/Adventures-FarmerCindy-Finds-Farm/dp/B0HL5F734J",
@@ -109,7 +109,7 @@ export default function RootLayout({
         genre: ["Children's Picture Book", "Community Gardening", "Pollinators", "Soil Health"],
         offers: {
           "@type": "Offer",
-          price: "14.99",
+          price: "16.76",
           priceCurrency: "USD",
           availability: "https://schema.org/InStock",
           url: "https://www.amazon.com/Adventures-FarmerCindy-Happening-Farming-Community/dp/B0HL53WTS8",

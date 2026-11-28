@@ -3,14 +3,15 @@
 import React from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { Heart, BookOpen, Sprout, ArrowRight, Play, Sun } from "lucide-react";
+import { Heart, BookOpen, Sprout, Play, Sun } from "lucide-react";
 import { FarmerCindyBrand } from "@/components/FarmerCindyBrand";
+import { Rainbow3DHeading } from "@/components/Rainbow3DHeading";
 
 export function CinematicHero() {
   return (
-    <section className="relative min-h-[82vh] lg:min-h-[88vh] flex items-center justify-center overflow-hidden bg-[#06080A] text-white">
+    <section className="relative min-h-[82vh] lg:min-h-[88vh] flex flex-col justify-between overflow-hidden bg-[#06080A] text-white">
       {/* =========================================================================
-          1. 2026 DUAL-ASPECT LIVE AUTO-PLAYING HERO VIDEO (16:9 Desktop / 9:16 Mobile)
+          1. MOVING COMMUNITY FARM BACKGROUND (Open & Bright Center)
          ========================================================================= */}
       <div className="absolute inset-0 z-0">
         {/* Static High-Res Poster / Reduced-Motion Fallback */}
@@ -21,10 +22,10 @@ export function CinematicHero() {
           priority
           sizes="100vw"
           quality={90}
-          className="object-cover object-center opacity-85"
+          className="object-cover object-center opacity-95"
         />
 
-        {/* Unified 16:9 Moving Community Garden Film (Centered Crop Works Cleanly on Desktop & Mobile — Zero TikTok Selfie) */}
+        {/* Unified 16:9 Moving Community Garden Film */}
         <video
           src="/videos/hero_community_farm_16x9.mp4"
           poster="/images/generated/black_farmers_community_sunrise.jpg"
@@ -33,86 +34,91 @@ export function CinematicHero() {
           loop
           playsInline
           preload="metadata"
-          className="motion-reduce:hidden absolute inset-0 w-full h-full object-cover object-center opacity-90"
+          className="motion-reduce:hidden absolute inset-0 w-full h-full object-cover object-center opacity-100"
         />
 
-        {/* Subtle Dark Gradient Scrim for WCAG AAA Typography Contrast */}
-        <div className="absolute inset-0 bg-gradient-to-b from-black/75 via-black/45 to-[#06080A]" />
-        <div className="absolute inset-0 bg-radial from-transparent via-black/25 to-black/80" />
+        {/* Light Edge-Only Gradient Scrim (Leaves Center Bright & Unobstructed) */}
+        <div className="absolute inset-0 bg-gradient-to-b from-black/45 via-transparent to-black/75 pointer-events-none" />
       </div>
 
       {/* =========================================================================
-          2. MAIN DRAMATIC EDITORIAL HERO CONTENT
+          2. TOP/UPPER-CENTER: COMPACT CENTERED 3D RAINBOW HEADLINE BOX
          ========================================================================= */}
-      <div className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pt-24 pb-16 sm:pt-28 sm:pb-24 text-center flex flex-col items-center">
-        {/* Book-Blue & Community Farming Badge */}
-        <div className="inline-flex flex-wrap items-center justify-center gap-2 px-4 py-1.5 rounded-full bg-[#0F3D6E]/90 border border-sky-400/40 text-sky-200 text-xs sm:text-sm font-black tracking-wide shadow-lg mb-6 backdrop-blur-md">
-          <Sprout className="w-4 h-4 text-emerald-400 shrink-0" />
-          <FarmerCindyBrand iconSize="sm" className="text-base sm:text-lg" />
-          <span className="uppercase tracking-wider">• Heirloom Farming Community</span>
-        </div>
-
-        {/* Master Headline (Community Farming & Books Funding 501(c)(3)) */}
-        <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-heading font-black text-white tracking-tight leading-[1.08] max-w-3xl drop-shadow-2xl">
-          Heirloom Farming, <br />
-          <span className="text-[#FACC15]">
-            Community and Stories
-          </span>
-        </h1>
-
-        {/* Supporting Narrative (Honest 501(c)(3) Positioning) */}
-        <p className="mt-5 text-base sm:text-lg md:text-xl text-slate-200 font-medium leading-relaxed max-w-2xl drop-shadow-md">
-          Official home of FarmerCindy 🍒🍓&apos;s picture books and animated stories, raising funding to build our 501(c)(3) heirloom farming community.
-        </p>
-
-        {/* Dual Primary Actions */}
-        <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4 w-full sm:w-auto">
-          <Link
-            href="/donate"
-            className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-2xl font-black text-white bg-[#E11D48] hover:bg-[#F43F5E] shadow-xl shadow-rose-500/30 hover:-translate-y-0.5 transition-all text-sm uppercase tracking-wider border border-rose-400/50"
-          >
-            <Heart className="w-4 h-4 fill-white text-white" />
-            <span>Support the Farm</span>
-          </Link>
-
-          <Link
-            href="/books"
-            className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-2xl font-black text-white bg-[#1E5AA8] hover:bg-[#2563EB] border border-sky-400/50 shadow-xl shadow-sky-500/25 hover:-translate-y-0.5 transition-all text-sm uppercase tracking-wider"
-          >
-            <BookOpen className="w-4 h-4 text-[#FACC15]" />
-            <span>Explore the Books</span>
-          </Link>
-        </div>
-
-        {/* Direct Auto-Play Story Film Link */}
-        <div className="mt-7">
-          <Link
-            href="#video-theater"
-            className="inline-flex items-center gap-2.5 text-xs sm:text-sm font-black text-white hover:text-[#FACC15] transition-colors py-2 px-4 rounded-full bg-black/65 hover:bg-black/85 border border-white/20 backdrop-blur-md shadow-lg"
-          >
-            <span className="w-6 h-6 rounded-full bg-[#FACC15] text-black flex items-center justify-center shadow-xs">
-              <Play className="w-3 h-3 fill-black translate-x-0.5" />
-            </span>
-            <span>Watch FarmerCindy 🍒🍓&apos;s Animated Cartoons</span>
-            <ArrowRight className="w-3.5 h-3.5 text-emerald-400" />
-          </Link>
-        </div>
-
-        {/* Grounded Agricultural Pillars */}
-        <div className="mt-12 pt-6 border-t border-white/15 flex flex-wrap items-center justify-center gap-x-8 gap-y-2 text-xs sm:text-sm font-bold text-slate-200">
-          <div className="flex items-center gap-2">
-            <Sprout className="w-4 h-4 text-emerald-400" />
-            <span>Organic Heirloom Seeds</span>
+      <div className="relative z-10 w-full max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pt-20 sm:pt-24 text-center flex flex-col items-center">
+        <div className="bg-black/35 backdrop-blur-sm border border-white/25 rounded-3xl px-5 py-4 sm:px-8 sm:py-5 shadow-2xl max-w-2xl mx-auto">
+          <div className="inline-flex flex-wrap items-center justify-center gap-2 px-3.5 py-1 rounded-full bg-[#0F3D6E]/90 border border-sky-400/40 text-sky-200 text-xs font-black tracking-wide shadow mb-3">
+            <Sprout className="w-3.5 h-3.5 text-emerald-400 shrink-0" />
+            <FarmerCindyBrand iconSize="sm" className="text-sm sm:text-base" />
+            <span className="uppercase tracking-wider">• 501(c)(3) Nonprofit</span>
           </div>
-          <span className="hidden sm:inline text-white/25">•</span>
-          <div className="flex items-center gap-2">
-            <Sun className="w-4 h-4 text-[#FACC15]" />
-            <span>Vibrant Living Produce</span>
+
+          <Rainbow3DHeading
+            as="h1"
+            lines={["Heirloom Farming,", "Community and Stories"]}
+            className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl leading-[1.12]"
+          />
+        </div>
+      </div>
+
+      {/* =========================================================================
+          3. OPEN MIDDLE BREATHING ROOM (Shows Moving Community Garden Video)
+         ========================================================================= */}
+      <div className="relative z-10 flex-1 min-h-[120px] sm:min-h-[160px] pointer-events-none" />
+
+      {/* =========================================================================
+          4. BOTTOM BAR: CINDY'S EXACT WORDING + COMPACT HORIZONTAL CTAs
+         ========================================================================= */}
+      <div className="relative z-10 w-full max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pb-8 sm:pb-10 text-center flex flex-col items-center">
+        <div className="bg-black/55 backdrop-blur-md border border-white/20 rounded-3xl px-5 py-4 sm:px-8 sm:py-5 shadow-2xl w-full">
+          <p className="text-sm sm:text-base md:text-lg text-white font-semibold leading-relaxed max-w-4xl mx-auto drop-shadow">
+            Official home of{" "}
+            <FarmerCindyBrand iconSize="sm" suffix="'s" className="text-base sm:text-lg mx-0.5" />{" "}
+            book series and animated stories,{" "}
+            <FarmerCindyBrand iconSize="sm" suffix=", Inc." className="text-base sm:text-lg mx-0.5" />
+            , a 501(c)(3) nonprofit, raising donations to build our heirloom farming community.
+          </p>
+
+          <div className="mt-4 flex flex-wrap items-center justify-center gap-3">
+            <Link
+              href="/donate"
+              className="inline-flex items-center justify-center gap-2 px-5 sm:px-6 py-3 rounded-2xl font-black text-white bg-[#E11D48] hover:bg-[#F43F5E] shadow-lg shadow-rose-500/30 hover:-translate-y-0.5 transition-all text-xs sm:text-sm uppercase tracking-wider border border-rose-400/50"
+            >
+              <Heart className="w-4 h-4 fill-white text-white" />
+              <span>Support the Farm</span>
+            </Link>
+
+            <Link
+              href="/books"
+              className="inline-flex items-center justify-center gap-2 px-5 sm:px-6 py-3 rounded-2xl font-black text-white bg-[#1E5AA8] hover:bg-[#2563EB] border border-sky-400/50 shadow-lg shadow-sky-500/25 hover:-translate-y-0.5 transition-all text-xs sm:text-sm uppercase tracking-wider"
+            >
+              <BookOpen className="w-4 h-4 text-[#FACC15]" />
+              <span>Explore the Books</span>
+            </Link>
+
+            <Link
+              href="#video-theater"
+              className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-2xl font-black text-black bg-[#FACC15] hover:bg-yellow-300 shadow-lg hover:-translate-y-0.5 transition-all text-xs sm:text-sm uppercase tracking-wider"
+            >
+              <Play className="w-3.5 h-3.5 fill-black" />
+              <span>Watch Cartoons</span>
+            </Link>
           </div>
-          <span className="hidden sm:inline text-white/25">•</span>
-          <div className="flex items-center gap-2">
-            <BookOpen className="w-4 h-4 text-sky-400" />
-            <span>Books Fund Our 501(c)(3) Mission</span>
+
+          <div className="mt-4 pt-3 border-t border-white/15 flex flex-wrap items-center justify-center gap-x-6 gap-y-1.5 text-[11px] sm:text-xs font-bold text-slate-200">
+            <div className="flex items-center gap-1.5">
+              <Sprout className="w-3.5 h-3.5 text-emerald-400" />
+              <span>Organic Heirloom Seeds</span>
+            </div>
+            <span className="hidden sm:inline text-white/25">•</span>
+            <div className="flex items-center gap-1.5">
+              <Sun className="w-3.5 h-3.5 text-[#FACC15]" />
+              <span>Vibrant Living Produce</span>
+            </div>
+            <span className="hidden sm:inline text-white/25">•</span>
+            <div className="flex items-center gap-1.5">
+              <BookOpen className="w-3.5 h-3.5 text-sky-400" />
+              <span>Books Fund Our 501(c)(3) Mission</span>
+            </div>
           </div>
         </div>
       </div>

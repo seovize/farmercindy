@@ -11,6 +11,7 @@ import { InstagramSocialFeed } from "@/components/InstagramSocialFeed";
 import { DonationImpactModule } from "@/components/DonationImpactModule";
 import { FarmerCindyBrand } from "@/components/FarmerCindyBrand";
 import { RareSeedsSponsor } from "@/components/RareSeedsSponsor";
+import { Rainbow3DHeading } from "@/components/Rainbow3DHeading";
 
 export default function HomePage() {
   return (
@@ -30,14 +31,13 @@ export default function HomePage() {
               <Sprout className="w-3.5 h-3.5 text-emerald-400" />
               <span>Our Heirloom Farming Mission</span>
             </span>
-            <h2 className="text-3xl sm:text-4xl md:text-5xl font-heading font-black text-white tracking-tight">
-              Heirloom Farming Vision <br className="hidden sm:inline" />
-              <span className="text-[#FACC15]">
-                Funded by Books &amp; Community
-              </span>
-            </h2>
+            <Rainbow3DHeading
+              as="h2"
+              lines={["Heirloom Farming Vision", "Funded by Books & Community"]}
+              className="text-3xl sm:text-4xl md:text-5xl leading-tight"
+            />
             <p className="mt-4 text-base sm:text-lg text-slate-300 font-medium leading-relaxed">
-              FarmerCindy 🍒🍓 is a 501(c)(3) educational mission using children&apos;s picture books, animated stories, and community donations to build our future heirloom farm.
+              <FarmerCindyBrand iconSize="sm" className="text-lg sm:text-xl mx-0.5" /> is a 501(c)(3) educational mission using children&apos;s picture books, animated stories, and community donations to build our future heirloom farm.
             </p>
           </div>
 
@@ -177,7 +177,7 @@ export default function HomePage() {
                   Books Funding the Land
                 </h3>
                 <p className="text-sm text-rose-50/90 leading-relaxed font-medium">
-                  Every purchase of FarmerCindy 🍒🍓&apos;s colorful picture books directly funds organic seeds, living soil, and raised beds to bring community farming to life.
+                  Every purchase of <FarmerCindyBrand iconSize="xs" suffix="'s" className="text-base mx-0.5" /> colorful picture books directly funds organic seeds, living soil, and raised beds to bring community farming to life.
                 </p>
               </div>
               <div className="mt-6 pt-4 border-t border-rose-300/25 text-xs font-bold text-rose-200">
@@ -198,11 +198,13 @@ export default function HomePage() {
               <Film className="w-3.5 h-3.5 text-[#FACC15]" />
               <span>Animated Story Theater</span>
             </span>
-            <h2 className="text-3xl sm:text-4xl font-heading font-black text-white">
-              Watch FarmerCindy 🍒🍓&apos;s Animated Cartoons
+            <h2 className="text-3xl sm:text-4xl font-heading font-black text-white flex flex-wrap items-center justify-center gap-x-2.5 gap-y-1">
+              <span>Watch</span>
+              <FarmerCindyBrand iconSize="lg" suffix="'s" className="text-3xl sm:text-4xl" />
+              <span>Animated Cartoons</span>
             </h2>
             <p className="mt-2 text-sm sm:text-base text-slate-300">
-              Watch FarmerCindy 🍒🍓&apos;s official animated adventures and see how community teamwork turns seeds into flourishing gardens.
+              Watch <FarmerCindyBrand iconSize="xs" suffix="'s" className="text-base mx-0.5" /> official animated adventures for Book 1 &amp; Book 2, and see how community teamwork turns seeds into flourishing gardens.
             </p>
           </div>
 
@@ -226,11 +228,13 @@ export default function HomePage() {
                 <span>Holiday Gift Ready • 1 Free Baker Creek Seed Packet</span>
               </span>
             </div>
-            <h2 className="text-3xl sm:text-4xl md:text-5xl font-heading font-black text-white">
-              Two Colorful Stories of Seeds, Soil &amp; Community
-            </h2>
+            <Rainbow3DHeading
+              as="h2"
+              lines={["Two Colorful Stories of", "Seeds, Soil & Community"]}
+              className="text-3xl sm:text-4xl md:text-5xl leading-tight"
+            />
             <p className="mt-4 text-base sm:text-lg text-slate-300 font-medium leading-relaxed">
-              Written by FarmerCindy 🍒🍓 to inspire curious minds with vibrant illustrations, living soil, and the joy of community farming.
+              Written by <FarmerCindyBrand iconSize="sm" className="text-lg sm:text-xl mx-0.5" /> to inspire curious minds with vibrant illustrations, living soil, and the joy of community farming.
             </p>
           </div>
 
@@ -239,7 +243,8 @@ export default function HomePage() {
             <TiltBookCard
               asin="B0HL5F734J"
               volume="Volume 1"
-              title="FarmerCindy 🍒🍓 Finds a Farm"
+              title="FarmerCindy Finds a Farm"
+              brandTitlePrefix="Finds a Farm"
               subtitle="Urban Gardening & Heirloom Sprouts"
               ageRange="Ages 5–12"
               pages={76}
@@ -271,7 +276,8 @@ export default function HomePage() {
             <MultiRetailerRow
               asin="B0HL5F734J"
               bookTitle="The Adventures of FarmerCindy Picture Book Series"
-              price="$14.99"
+              luluUrl="https://www.lulu.com/shop/cindy-clarke-jones/the-adventures-of-farmer-cindy/paperback/product-zmjw49e.html?page=1&pageSize=4"
+              price="$16.52"
             />
           </div>
 
@@ -312,7 +318,7 @@ export default function HomePage() {
               <FarmerCindyBrand iconSize="xl" />
             </h2>
             <p className="mt-3 text-base text-slate-300 font-medium">
-              Every tax-deductible contribution helps fund FarmerCindy 🍒🍓, Inc.&apos;s 501(c)(3) educational outreach and future heirloom community farm vision.
+              Every tax-deductible contribution helps fund <FarmerCindyBrand iconSize="xs" suffix=", Inc.'s" className="text-base mx-0.5" /> 501(c)(3) educational outreach and future heirloom community farm vision.
             </p>
           </div>
 

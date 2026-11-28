@@ -18,9 +18,9 @@ export function MultiRetailerRow({
   asin,
   bookTitle,
   bnbUrl = "https://www.barnesandnoble.com/s/Farmer+Cindy",
-  luluUrl = "https://www.lulu.com/spotlight/FarmerCindy",
+  luluUrl = "https://www.lulu.com/shop/cindy-clarke-jones/the-adventures-of-farmer-cindy/paperback/product-zmjw49e.html?page=1&pageSize=4",
   ingramSparkUrl = "https://www.ingramcontent.com/retailers",
-  price = "$14.99",
+  price = "$16.52",
 }: MultiRetailerRowProps) {
   const { addToCart } = useCart();
 

@@ -6,6 +6,7 @@ import { MultiRetailerRow } from "@/components/MultiRetailerRow";
 import { BundleOrderBanner } from "@/components/BundleOrderBanner";
 import { KidSafeVideoPlayer } from "@/components/KidSafeVideoPlayer";
 import { FarmerCindyBrand } from "@/components/FarmerCindyBrand";
+import { Rainbow3DHeading } from "@/components/Rainbow3DHeading";
 
 export const metadata = {
   title: "The Books | The Adventures of FarmerCindy Picture Book Series",
@@ -91,7 +92,11 @@ export default function BooksPage() {
                 {/* Hardcover Specification Metadata */}
                 <div className="mt-6 flex flex-wrap items-center justify-center gap-2 text-xs font-bold text-slate-600">
                   <span className="bg-amber-100 text-amber-900 px-3 py-1 rounded-full">8.5&quot; × 11&quot; Premium Color</span>
-                  <span className="bg-slate-100 text-slate-700 px-3 py-1 rounded-full">Official FarmerCindy 🍒🍓 Edition</span>
+                  <span className="bg-slate-100 text-slate-700 px-3 py-1 rounded-full inline-flex items-center gap-1">
+                    <span>Official</span>
+                    <FarmerCindyBrand iconSize="xs" textClassName="text-slate-900" className="text-xs" />
+                    <span>Edition</span>
+                  </span>
                   <span className="bg-emerald-100 text-[#0D3829] px-3 py-1 rounded-full flex items-center gap-1">
                     <CheckCircle2 className="w-3.5 h-3.5 text-[#2B6E4F]" />
                     Verified ASIN: B0HL5F734J
@@ -116,8 +121,13 @@ export default function BooksPage() {
                 </div>
 
                 <h2 className="text-3xl sm:text-4xl md:text-5xl font-heading font-black text-white tracking-tight leading-[1.15]">
-                  The Adventures of FarmerCindy 🍒🍓: <br />
-                  <span className="text-emerald-400">FarmerCindy 🍒🍓 Finds a Farm</span>
+                  <span>The Adventures of </span>
+                  <FarmerCindyBrand iconSize="lg" suffix=":" className="text-3xl sm:text-4xl md:text-5xl" />
+                  <br />
+                  <span className="text-emerald-400 inline-flex flex-wrap items-center gap-x-2">
+                    <FarmerCindyBrand iconSize="lg" textClassName="text-emerald-400" className="text-3xl sm:text-4xl md:text-5xl" />
+                    <span>Finds a Farm</span>
+                  </span>
                 </h2>
 
                 {/* Author Excerpt Pull-Quote */}
@@ -153,7 +163,11 @@ export default function BooksPage() {
                   <span>•</span>
                   <span><strong>Ages:</strong> 5–12 (Grades K–6)</span>
                   <span>•</span>
-                  <span><strong>Publisher:</strong> FarmerCindy 🍒🍓 Books</span>
+                  <span className="inline-flex items-center gap-1">
+                    <strong>Publisher:</strong>
+                    <FarmerCindyBrand iconSize="xs" className="text-xs" />
+                    <span>Books</span>
+                  </span>
                 </div>
 
                 {/* Refined High-Converting Multi-Retailer Row */}
@@ -161,7 +175,8 @@ export default function BooksPage() {
                   <MultiRetailerRow
                     asin="B0HL5F734J"
                     bookTitle="The Adventures of FarmerCindy: FarmerCindy Finds a Farm"
-                    price="$14.99"
+                    luluUrl="https://www.lulu.com/shop/cindy-clarke-jones/the-adventures-of-farmer-cindy/paperback/product-zmjw49e.html?page=1&pageSize=4"
+                    price="$16.52"
                   />
                 </div>
               </div>
@@ -174,11 +189,13 @@ export default function BooksPage() {
                   <Film className="w-3.5 h-3.5 text-[#FACC15]" />
                   <span>Official Animated Short • Book 1 Narrated Edition</span>
                 </div>
-                <h3 className="text-2xl sm:text-3xl font-heading font-black text-white">
-                  Watch Book 1: FarmerCindy 🍒🍓 Finds a Farm
+                <h3 className="text-2xl sm:text-3xl font-heading font-black text-white flex flex-wrap items-center justify-center gap-x-2">
+                  <span>Watch Book 1:</span>
+                  <FarmerCindyBrand iconSize="md" className="text-2xl sm:text-3xl" />
+                  <span>Finds a Farm</span>
                 </h3>
                 <p className="text-xs sm:text-sm text-slate-300 mt-1.5">
-                  Watch FarmerCindy 🍒🍓&apos;s official animated short! See Cindy discover urban window farming, leading into the inspiring finale where the community gathers with donations to build the farm.
+                  Watch <FarmerCindyBrand iconSize="xs" suffix="'s" className="text-sm mx-0.5" /> official animated short! See Cindy discover urban window farming, leading into the inspiring finale where the community gathers with donations to build the farm.
                 </p>
               </div>
 
@@ -231,7 +248,9 @@ export default function BooksPage() {
                 </div>
 
                 <h2 className="text-3xl sm:text-4xl md:text-5xl font-heading font-black text-white tracking-tight leading-[1.15]">
-                  The Adventures of FarmerCindy 🍒🍓: <br />
+                  <span>The Adventures of </span>
+                  <FarmerCindyBrand iconSize="lg" suffix=":" className="text-3xl sm:text-4xl md:text-5xl" />
+                  <br />
                   <span className="text-emerald-400">What's Happening to Our Farming Community?</span>
                 </h2>
 
@@ -268,7 +287,11 @@ export default function BooksPage() {
                   <span>•</span>
                   <span><strong>Ages:</strong> 5–12 (Grades K–6)</span>
                   <span>•</span>
-                  <span><strong>Publisher:</strong> FarmerCindy 🍒🍓 Books</span>
+                  <span className="inline-flex items-center gap-1">
+                    <strong>Publisher:</strong>
+                    <FarmerCindyBrand iconSize="xs" className="text-xs" />
+                    <span>Books</span>
+                  </span>
                 </div>
 
                 {/* Refined Multi-Retailer Row */}
@@ -276,7 +299,7 @@ export default function BooksPage() {
                   <MultiRetailerRow
                     asin="B0HL53WTS8"
                     bookTitle="The Adventures of FarmerCindy: What's Happening to Our Farming Community?"
-                    price="$14.99"
+                    price="$16.76"
                   />
                 </div>
               </div>
@@ -322,7 +345,10 @@ export default function BooksPage() {
                 {/* Hardcover Specification Metadata */}
                 <div className="mt-6 flex flex-wrap items-center justify-center gap-2 text-xs font-bold text-slate-600">
                   <span className="bg-emerald-100 text-[#0D3829] px-3 py-1 rounded-full">8.5&quot; × 11&quot; Premium Color</span>
-                  <span className="bg-slate-100 text-slate-700 px-3 py-1 rounded-full">FarmerCindy 🍒🍓 Books</span>
+                  <span className="bg-slate-100 text-slate-700 px-3 py-1 rounded-full inline-flex items-center gap-1">
+                    <FarmerCindyBrand iconSize="xs" textClassName="text-slate-900" className="text-xs" />
+                    <span>Books</span>
+                  </span>
                   <span className="bg-emerald-100 text-[#0D3829] px-3 py-1 rounded-full flex items-center gap-1">
                     <CheckCircle2 className="w-3.5 h-3.5 text-[#2B6E4F]" />
                     Verified ASIN: B0HL53WTS8
@@ -336,13 +362,13 @@ export default function BooksPage() {
               <div className="text-center max-w-2xl mx-auto mb-6">
                 <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#0F3D6E] text-[#FACC15] text-xs font-black uppercase tracking-wider mb-2 border border-sky-400/30">
                   <Film className="w-3.5 h-3.5 text-[#FACC15]" />
-                  <span>Official Animated Short • Book 2 (Voiced by FarmerCindy 🍒🍓)</span>
+                  <span>Official Animated Short • Book 2 (Author Voice)</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-heading font-black text-white">
                   Watch Book 2: What's Happening to Our Farming Community?
                 </h3>
                 <p className="text-xs sm:text-sm text-slate-300 mt-1.5">
-                  Narrated by FarmerCindy 🍒🍓 herself! See how friendly honeybees, earthworms, and community teamwork show the vital importance of protecting local organic farming.
+                  Narrated by <FarmerCindyBrand iconSize="xs" className="text-sm mx-0.5" /> herself! See how friendly honeybees, earthworms, and community teamwork show the vital importance of protecting local organic farming.
                 </p>
               </div>
 
@@ -371,7 +397,7 @@ export default function BooksPage() {
             </h3>
 
             <p className="mt-4 text-base sm:text-lg text-emerald-100/90 leading-relaxed max-w-2xl mx-auto">
-              All FarmerCindy 🍒🍓 picture books are registered with <strong>IngramSpark Wholesale</strong>, allowing public schools, homeschool co-ops, and municipal libraries to place tax-exempt bulk orders using official purchase orders (PO).
+              All <FarmerCindyBrand iconSize="sm" className="text-lg mx-0.5" /> picture books are registered with <strong>IngramSpark Wholesale</strong>, allowing public schools, homeschool co-ops, and municipal libraries to place tax-exempt bulk orders using official purchase orders (PO).
             </p>
 
             {/* Feature Highlights Grid */}

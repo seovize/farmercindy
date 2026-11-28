@@ -2,6 +2,7 @@
 
 import React from "react";
 import { Sprout, ExternalLink, Award, CheckCircle2 } from "lucide-react";
+import { FarmerCindyBrand } from "@/components/FarmerCindyBrand";
 
 export function RareSeedsSponsor() {
   return (
@@ -64,7 +65,8 @@ export function RareSeedsSponsor() {
                 <strong className="text-[#FACC15]">
                   Baker Creek Heirloom Seeds (RareSeeds.com)
                 </strong>{" "}
-                officially sponsor heirloom seed packets for FarmerCindy 🍒🍓! Order
+                officially sponsor heirloom seed packets for{" "}
+                <FarmerCindyBrand iconSize="xs" suffix="!" className="text-base mx-0.5" /> Order
                 any book directly on our website to receive{" "}
                 <strong className="text-emerald-300">
                   1 FREE Baker Creek seed packet
@@ -76,7 +78,9 @@ export function RareSeedsSponsor() {
               <div className="flex flex-wrap items-center gap-4 text-xs font-bold text-emerald-300 pt-1">
                 <span className="inline-flex items-center gap-1.5">
                   <CheckCircle2 className="w-4 h-4 text-emerald-400" />
-                  Official Sponsor of FarmerCindy 🍒🍓 Seed Packets
+                  <span>
+                    Official Sponsor of <FarmerCindyBrand iconSize="xs" className="text-xs mx-0.5" /> Seed Packets
+                  </span>
                 </span>
                 <span className="inline-flex items-center gap-1.5">
                   <CheckCircle2 className="w-4 h-4 text-emerald-400" />

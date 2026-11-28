@@ -118,11 +118,11 @@ export function InstagramSocialFeed() {
               <div className="relative p-1 rounded-full bg-gradient-to-tr from-[#FACC15] via-emerald-400 to-[#1E5AA8] shadow-md shrink-0">
                 <div className="relative w-24 h-24 sm:w-28 sm:h-28 rounded-full overflow-hidden border-3 border-[#0D131C] bg-black">
                   <Image
-                    src="/images/instagram/avatar.jpg"
-                    alt="FarmerCindy Official Profile"
+                    src="/images/book1_publisher_front.jpg"
+                    alt="FarmerCindy Official Book & Profile"
                     fill
                     sizes="120px"
-                    className="object-cover"
+                    className="object-cover object-top"
                   />
                 </div>
                 <div className="absolute -bottom-1 -right-1 w-8 h-8 rounded-full bg-emerald-500 text-white flex items-center justify-center border-2 border-[#0D131C] shadow">
@@ -207,11 +207,14 @@ export function InstagramSocialFeed() {
             <Instagram className="w-3.5 h-3.5 text-[#FACC15]" />
             <span>Live Social Stream</span>
           </div>
-          <h3 className="text-3xl sm:text-4xl font-heading font-black text-white">
-            Inside FarmerCindy 🍒🍓&apos;s <span className="text-[#FACC15]">Farm &amp; Reading Community</span>
+          <h3 className="text-3xl sm:text-4xl font-heading font-black text-white flex flex-wrap items-center justify-center gap-x-2">
+            <span>Inside</span>
+            <FarmerCindyBrand iconSize="lg" suffix="'s" className="text-3xl sm:text-4xl" />
+            <span className="text-[#FACC15]">Farm &amp; Reading Community</span>
           </h3>
           <p className="mt-2 text-sm sm:text-base text-slate-300">
-            Real snapshots, animated cartoon sneak-peeks, and heirloom gardening tips fresh from FarmerCindy 🍒🍓&apos;s garden journal.
+            Real snapshots, animated cartoon sneak-peeks, and heirloom gardening tips fresh from{" "}
+            <FarmerCindyBrand iconSize="xs" suffix="'s" className="text-sm sm:text-base mx-0.5" /> garden journal.
           </p>
         </div>
 

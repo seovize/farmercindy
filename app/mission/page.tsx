@@ -49,7 +49,10 @@ export default function MissionPage() {
         <div className="text-center max-w-3xl mx-auto mb-16 md:mb-20">
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-black uppercase tracking-wider bg-[#0F3D6E] text-[#FACC15] border border-sky-400/30 mb-4 shadow-sm">
             <Heart className="w-4 h-4 fill-rose-400 text-rose-400" />
-            <span>FarmerCindy, Inc. • 501(c)(3) Non-Profit</span>
+            <span className="inline-flex items-center gap-1.5">
+              <FarmerCindyBrand iconSize="xs" suffix=", Inc." className="text-xs" />
+              <span>• 501(c)(3) Non-Profit</span>
+            </span>
           </div>
           <h1 className="text-4xl sm:text-5xl md:text-6xl font-heading font-black text-white tracking-tight leading-[1.15]">
             Planting Seeds of <span className="text-emerald-400">Heirloom Literacy</span> &amp; Living Nutrition
@@ -94,8 +97,9 @@ export default function MissionPage() {
                 The Origin Story
               </span>
 
-              <h2 className="text-2xl sm:text-3xl font-heading font-black text-white">
-                Why We Started FarmerCindy, Inc.
+              <h2 className="text-2xl sm:text-3xl font-heading font-black text-white flex flex-wrap items-center gap-x-2">
+                <span>Why We Started</span>
+                <FarmerCindyBrand iconSize="md" suffix=", Inc." className="text-2xl sm:text-3xl" />
               </h2>
 
               <p>
@@ -103,11 +107,11 @@ export default function MissionPage() {
               </p>
 
               <blockquote className="my-6 pl-6 border-l-4 border-[#FACC15] text-sky-100 font-heading text-lg sm:text-xl italic font-bold leading-relaxed">
-                "When you teach a child how to grow their own food, you don't just teach a hobby—you grant them lifelong health, self-reliance, and deep respect for the planet."
+                "When you teach a child how to grow their own food, you don't just teach a hobby, you grant them lifelong health, self-reliance, and deep respect for the planet."
               </blockquote>
 
               <p>
-                FarmerCindy created <em>The Adventures of FarmerCindy</em> picture book series not merely to entertain, but to serve as a sustainable fundraising engine for community farming. <strong>One hundred percent of book royalties</strong> are channeled directly into providing free organic seeds, raised garden beds, and fresh produce for families.
+                <FarmerCindyBrand iconSize="xs" className="text-base mr-1" /> created <em>The Adventures of <FarmerCindyBrand iconSize="xs" className="text-base mx-0.5" /></em> picture book series not merely to entertain, but to serve as a sustainable fundraising engine for community farming. <strong>One hundred percent of book royalties</strong> are channeled directly into providing non-GMO heirloom seeds, raised garden beds, and building our community farm vision.
               </p>
             </div>
           </div>
