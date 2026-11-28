@@ -123,7 +123,7 @@ export default function AboutPage() {
             <div className="relative mx-auto max-w-sm rounded-4xl bg-[#0D131C] p-6 border border-sky-400/30 shadow-2xl">
               <div className="relative aspect-square rounded-3xl overflow-hidden shadow-lg border-2 border-[#FACC15]/50">
                 <Image
-                  src="/images/farmer_cindy_glam_square.jpg"
+                  src="/images/book1_publisher_front.jpg"
                   alt="FarmerCindy Official Portrait - Author & Founder"
                   fill
                   sizes="(max-width: 1024px) 100vw, 400px"
