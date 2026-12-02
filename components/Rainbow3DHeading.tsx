@@ -12,21 +12,27 @@ const RAINBOW_PALETTE = [
 interface Rainbow3DHeadingProps {
   lines: string[];
   as?: "h1" | "h2" | "h3" | "span";
+  variant?: "solid" | "hollow";
   className?: string;
 }
 
 /**
- * Renders bold, multi-color rainbow letters with crisp white outline and 3D embossed drop-shadow.
+ * Renders bold, multi-color rainbow letters — either solid with 3D white outline
+ * or hollow/transparent inside with sharp 3D embossed rainbow outlines.
  */
 export function Rainbow3DHeading({
   lines,
   as: Tag = "h2",
+  variant = "solid",
   className = "",
 }: Rainbow3DHeadingProps) {
   let colorIndex = 0;
+  const isHollow = variant === "hollow";
 
   return (
-    <Tag className={`rainbow-3d-wrap font-heading font-black tracking-tight ${className}`}>
+    <Tag
+      className={`${isHollow ? "" : "rainbow-3d-wrap "}font-heading font-black tracking-tight ${className}`}
+    >
       {lines.map((line, lineIdx) => (
         <span key={lineIdx} className={Tag === "span" ? "inline" : "block"}>
           {line.split(" ").map((word, wordIdx, wordsArr) => (
@@ -38,8 +44,12 @@ export function Rainbow3DHeading({
                   return (
                     <span
                       key={charIdx}
-                      style={{ color }}
-                      className="rainbow-3d-letter"
+                      style={
+                        isHollow
+                          ? ({ ["--letter-color" as string]: color } as React.CSSProperties)
+                          : { color }
+                      }
+                      className={isHollow ? "rainbow-3d-hollow-letter" : "rainbow-3d-letter"}
                     >
                       {char}
                     </span>

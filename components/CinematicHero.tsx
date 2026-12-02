@@ -37,12 +37,12 @@ export function CinematicHero() {
           className="motion-reduce:hidden absolute inset-0 w-full h-full object-cover object-center opacity-100"
         />
 
-        {/* Light Edge-Only Gradient Scrim (Leaves Center Bright & Unobstructed) */}
-        <div className="absolute inset-0 bg-gradient-to-b from-black/45 via-transparent to-black/75 pointer-events-none" />
+        {/* Ultra-Light Edge-Only Gradient Scrim (Leaves Farm Video 100% Visible Through Hollow Letters) */}
+        <div className="absolute inset-0 bg-gradient-to-b from-black/30 via-transparent to-black/70 pointer-events-none" />
       </div>
 
       {/* =========================================================================
-          2. TOP/UPPER-CENTER: OPEN 3D RAINBOW HEADLINE (ZERO HEAVY BOX OVER VIDEO)
+          2. TOP/UPPER-CENTER: TRANSPARENT 3D EMBOSSED RAINBOW HEADLINE OVER VIDEO
          ========================================================================= */}
       <div className="relative z-10 w-full max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 sm:pt-10 text-center flex flex-col items-center">
         <div className="max-w-3xl mx-auto">
@@ -54,8 +54,9 @@ export function CinematicHero() {
 
           <Rainbow3DHeading
             as="h1"
+            variant="hollow"
             lines={["Heirloom Farming,", "Community and Stories"]}
-            className="text-3xl sm:text-5xl md:text-6xl leading-[1.1]"
+            className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl leading-[1.08]"
           />
         </div>
       </div>
