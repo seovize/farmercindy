@@ -4,6 +4,7 @@ import React, { useState } from "react";
 import Image from "next/image";
 import { Heart, ShieldCheck, Sprout, BookOpen, School } from "lucide-react";
 import { GivingModal } from "@/components/GivingModal";
+import { FarmerCindyBrand } from "@/components/FarmerCindyBrand";
 
 interface DonationTier {
   amount: number;
@@ -49,7 +50,7 @@ const tiers: DonationTier[] = [
   },
 ];
 
-export function DonationImpactModule() {
+export function DonationImpactModule({ hideHeader = false }: { hideHeader?: boolean }) {
   const [selectedAmount, setSelectedAmount] = useState<number>(100);
   const [isMonthly, setIsMonthly] = useState<boolean>(false);
   const [customAmount, setCustomAmount] = useState<string>("");
@@ -75,33 +76,45 @@ export function DonationImpactModule() {
     setCustomAmount(e.target.value);
   };
 
+  const tierColors = [
+    "border-t-4 border-t-emerald-400",
+    "border-t-4 border-t-sky-400",
+    "border-t-4 border-t-[#FACC15]",
+    "border-t-4 border-t-rose-400",
+  ];
+
   return (
-    <section id="donate-section" className="py-12 bg-[#06080A]">
+    <section id="donate-section" className={hideHeader ? "py-4 bg-[#06080A]" : "py-12 bg-[#06080A]"}>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
-        <div className="text-center max-w-3xl mx-auto mb-12">
-          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-black uppercase tracking-wider bg-[#0F3D6E] text-sky-200 border border-sky-400/30 mb-4 shadow-sm">
-            <Heart className="w-3.5 h-3.5 fill-rose-400 text-rose-400" />
-            <span>Tax-Deductible 501(c)(3) Giving</span>
-          </div>
+        <div className={`text-center max-w-3xl mx-auto ${hideHeader ? "mb-8" : "mb-12"}`}>
+          {!hideHeader && (
+            <>
+              <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-black uppercase tracking-wider bg-[#0F3D6E] text-sky-200 border border-sky-400/30 mb-4 shadow-sm">
+                <Heart className="w-3.5 h-3.5 fill-rose-400 text-rose-400" />
+                <span>Tax-Deductible 501(c)(3) Giving</span>
+              </div>
 
-          <h2 className="text-3xl sm:text-4xl md:text-5xl font-heading font-black text-white tracking-tight">
-            Nourish a Family. <span className="text-[#FACC15]">Grow Abundance.</span>
-          </h2>
+              <h2 className="text-3xl sm:text-4xl md:text-5xl font-heading font-black text-white tracking-tight">
+                Grow Our Community <span className="text-[#FACC15]">Farm Vision.</span>
+              </h2>
 
-          <p className="mt-4 text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl mx-auto font-medium">
-            Your tax-deductible contribution to FarmerCindy, Inc. helps fund our 501(c)(3) mission to grow our community heirloom farming vision and educational outreach.
-          </p>
+              <p className="mt-4 text-base sm:text-lg text-slate-200 leading-relaxed max-w-2xl mx-auto font-medium">
+                Your tax-deductible contribution to{" "}
+                <FarmerCindyBrand iconSize="xs" suffix=", Inc." className="text-lg mx-0.5" /> helps fund our 501(c)(3) mission to grow our community heirloom farming vision and educational outreach.
+              </p>
+            </>
+          )}
 
           {/* Giving Frequency Toggle */}
-          <div className="mt-6 inline-flex items-center p-1.5 rounded-2xl bg-[#0D131C] border border-sky-400/25 shadow-sm">
+          <div className={`${hideHeader ? "" : "mt-6 "}inline-flex items-center p-1.5 rounded-2xl bg-[#0D131C] border border-sky-400/25 shadow-sm`}>
             <button
               type="button"
               onClick={() => setIsMonthly(false)}
               className={`px-5 py-2 rounded-xl text-xs font-black uppercase tracking-wider transition-all ${
                 !isMonthly
                   ? "bg-[#1E5AA8] text-white shadow"
-                  : "text-slate-400 hover:text-white"
+                  : "text-slate-200 hover:text-white"
               }`}
             >
               One-Time Gift
@@ -112,7 +125,7 @@ export function DonationImpactModule() {
               className={`px-5 py-2 rounded-xl text-xs font-black uppercase tracking-wider transition-all flex items-center gap-1.5 ${
                 isMonthly
                   ? "bg-[#1E5AA8] text-white shadow"
-                  : "text-slate-400 hover:text-white"
+                  : "text-slate-200 hover:text-white"
               }`}
             >
               <span>Monthly Champion</span>
@@ -128,14 +141,15 @@ export function DonationImpactModule() {
           {/* Left: Tiers Selection */}
           <div className="lg:col-span-7 flex flex-col justify-between space-y-4">
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
-              {tiers.map((tier) => {
+              {tiers.map((tier, idx) => {
                 const isSelected = !isCustom && selectedAmount === tier.amount;
+                const accent = tierColors[idx % tierColors.length];
                 return (
                   <button
                     key={tier.amount}
                     type="button"
                     onClick={() => handleSelectTier(tier.amount)}
-                    className={`p-4 rounded-2xl border-2 text-center transition-all duration-200 flex flex-col items-center justify-between ${
+                    className={`p-4 rounded-2xl border-2 text-center transition-all duration-200 flex flex-col items-center justify-between ${accent} ${
                       isSelected
                         ? "bg-[#1E5AA8] border-sky-300 text-white shadow-lg shadow-sky-500/20 scale-102"
                         : "bg-[#0D131C] border-white/15 text-white hover:border-sky-400/50"
@@ -145,7 +159,7 @@ export function DonationImpactModule() {
                       className={`text-[10px] font-black uppercase tracking-wider px-2 py-0.5 rounded-full mb-1 ${
                         isSelected
                           ? "bg-[#FACC15] text-black"
-                          : "bg-emerald-500/20 text-emerald-300"
+                          : "bg-emerald-500/25 text-emerald-200"
                       }`}
                     >
                       {tier.badge}
@@ -153,7 +167,7 @@ export function DonationImpactModule() {
                     <span className="text-2xl font-black font-heading my-1">
                       {tier.label}
                     </span>
-                    <span className={`text-[11px] font-bold ${isSelected ? "text-sky-100" : "text-slate-400"}`}>
+                    <span className={`text-[11px] font-bold ${isSelected ? "text-sky-100" : "text-slate-200"}`}>
                       {isMonthly ? "/ month" : "one-time"}
                     </span>
                   </button>

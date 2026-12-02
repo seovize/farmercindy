@@ -19,6 +19,7 @@ interface TiltBookCardProps {
   coverImage?: string;
   synopsis: string;
   badgeText: string;
+  price?: string;
 }
 
 export function TiltBookCard({
@@ -33,6 +34,7 @@ export function TiltBookCard({
   coverImage,
   synopsis,
   badgeText,
+  price,
 }: TiltBookCardProps) {
   return (
     <div
@@ -108,9 +110,11 @@ export function TiltBookCard({
 
         {/* Dedicated Retailer Links for this specific book */}
         <div className="mt-5 pt-4 border-t border-stone-200/80 space-y-2.5">
-          <div className="flex items-center justify-between text-xs text-slate-500 font-bold mb-1">
+          <div className="flex items-center justify-between text-xs text-slate-700 font-bold mb-1">
             <span>{pages} Illustrated Pages</span>
-            <span className="text-[#173D57] font-black">ASIN: {asin}</span>
+            <span className="text-[#173D57] font-black">
+              {price ? `${price} Amazon • ASIN: ${asin}` : `ASIN: ${asin}`}
+            </span>
           </div>
 
           <div className="grid grid-cols-2 gap-2">
@@ -118,13 +122,13 @@ export function TiltBookCard({
               href={`https://www.amazon.com/dp/${asin}`}
               target="_blank"
               rel="noopener noreferrer"
-              className="py-2 px-3 rounded-xl bg-[#FF9900] hover:bg-[#e68a00] text-slate-950 text-xs font-black text-center transition flex items-center justify-center gap-1 shadow-2xs"
+              className="py-2.5 px-3 rounded-xl bg-[#FF9900] hover:bg-[#e68a00] text-slate-950 text-xs font-black text-center transition flex items-center justify-center gap-1 shadow-xs"
             >
-              <span>Amazon Prime</span>
+              <span>{price ? `Amazon • ${price}` : "Amazon Prime"}</span>
             </a>
             <Link
               href={`/books#${asin}`}
-              className="py-2 px-3 rounded-xl bg-[#173D57] hover:bg-[#112d40] text-white text-xs font-bold text-center transition flex items-center justify-center gap-1 shadow-2xs"
+              className="py-2.5 px-3 rounded-xl bg-[#173D57] hover:bg-[#112d40] text-white text-xs font-bold text-center transition flex items-center justify-center gap-1 shadow-xs"
             >
               <span>View Edition</span>
             </Link>

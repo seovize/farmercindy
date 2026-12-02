@@ -24,9 +24,11 @@ export default function BooksPage() {
             <BookOpen className="w-4 h-4 text-[#FACC15]" />
             <span>Official Author Catalog • Volumes 1 &amp; 2</span>
           </div>
-          <h1 className="text-4xl sm:text-5xl md:text-6xl font-heading font-black text-white tracking-tight leading-[1.15]">
-            Stories of <span className="text-emerald-400">Living Soil</span>, <span className="text-[#FACC15]">Heirloom Seeds</span> &amp; <span className="text-rose-400">Community</span>
-          </h1>
+          <Rainbow3DHeading
+            as="h1"
+            lines={["Stories of Living Soil,", "Heirloom Seeds & Community"]}
+            className="text-4xl sm:text-5xl md:text-6xl leading-[1.12]"
+          />
           <p className="mt-5 text-base sm:text-lg md:text-xl text-slate-300 font-medium leading-relaxed max-w-2xl mx-auto">
             Richly illustrated 8.5&quot; × 11&quot; picture books by{" "}
             <FarmerCindyBrand iconSize="sm" className="text-xl align-middle mx-1" />{" "}
@@ -46,7 +48,7 @@ export default function BooksPage() {
         {/* =========================================================================
             BOOK 1 EDITORIAL SPREAD: FARMERCINDY FINDS A FARM
            ========================================================================= */}
-        <section className="relative mb-24 md:mb-32">
+        <section id="B0HL5F734J" className="relative mb-24 md:mb-32 scroll-mt-24">
           <div className="absolute -inset-4 bg-gradient-to-r from-sky-500/10 via-emerald-500/10 to-rose-500/10 rounded-4xl -z-10 blur-xl opacity-80" />
 
           <div className="bg-[#0D131C] rounded-4xl p-6 sm:p-10 lg:p-14 border border-sky-400/30 shadow-2xl">
@@ -110,7 +112,7 @@ export default function BooksPage() {
                   <span className="bg-[#173D57] text-[#DDA15E] text-xs font-black uppercase tracking-wider px-3 py-1 rounded-full border border-sky-300/30">
                     Series Debut
                   </span>
-                  <span className="text-xs font-bold text-slate-500">
+                  <span className="text-xs font-bold text-sky-200">
                     Grades K–6 Elementary Curriculum (Ages 5–12)
                   </span>
                   <div className="flex items-center text-[#FF9900] ml-auto">
@@ -131,7 +133,7 @@ export default function BooksPage() {
                 </h2>
 
                 {/* Author Excerpt Pull-Quote */}
-                <blockquote className="my-6 pl-6 border-l-4 border-[#FACC15] text-base sm:text-lg italic font-heading font-bold text-sky-200 leading-relaxed">
+                <blockquote className="my-6 p-5 rounded-2xl bg-[#06080A] border border-[#FACC15]/35 text-base sm:text-lg italic font-heading font-bold text-sky-200 leading-relaxed">
                   "Desperate to find the perfect fertile soil to plant her rare heirloom seeds, Cindy traveled across the world visiting rolling valleys. In a heartwarming surprise, she discovered you don't need a hundred acres to grow an organic farm—you can build one right on your apartment windowsill!"
                 </blockquote>
 
@@ -171,7 +173,7 @@ export default function BooksPage() {
                 </div>
 
                 {/* Refined High-Converting Multi-Retailer Row */}
-                <div className="mt-8 pt-6 border-t border-slate-200">
+                <div className="mt-8 pt-6 border-t border-white/15">
                   <MultiRetailerRow
                     asin="B0HL5F734J"
                     bookTitle="The Adventures of FarmerCindy: FarmerCindy Finds a Farm"
@@ -227,7 +229,7 @@ export default function BooksPage() {
         {/* =========================================================================
             BOOK 2 EDITORIAL SPREAD: WHAT'S HAPPENING TO OUR FARMING COMMUNITY?
            ========================================================================= */}
-        <section className="relative mb-24 md:mb-32">
+        <section id="B0HL53WTS8" className="relative mb-24 md:mb-32 scroll-mt-24">
           <div className="absolute -inset-4 bg-gradient-to-r from-emerald-500/10 via-sky-500/10 to-emerald-500/10 rounded-4xl -z-10 blur-xl opacity-80" />
 
           <div className="bg-[#0D131C] rounded-4xl p-6 sm:p-10 lg:p-14 border border-emerald-400/30 shadow-2xl">
@@ -238,7 +240,7 @@ export default function BooksPage() {
                   <span className="bg-[#173D57] text-[#DDA15E] text-xs font-black uppercase tracking-wider px-3 py-1 rounded-full border border-sky-300/30">
                     Series Sequel • Volume 2
                   </span>
-                  <span className="text-xs font-bold text-slate-500">
+                  <span className="text-xs font-bold text-sky-200">
                     Illustrated by Sanii Arts
                   </span>
                   <div className="flex items-center text-[#FF9900] ml-auto">
@@ -256,7 +258,7 @@ export default function BooksPage() {
                 </h2>
 
                 {/* Author Excerpt Pull-Quote */}
-                <blockquote className="my-6 pl-6 border-l-4 border-emerald-400 text-base sm:text-lg italic font-heading font-bold text-sky-200 leading-relaxed">
+                <blockquote className="my-6 p-5 rounded-2xl bg-[#06080A] border border-emerald-400/35 text-base sm:text-lg italic font-heading font-bold text-sky-200 leading-relaxed">
                   "When concrete begins replacing open green spaces, Cindy rallies friendly honeybees, hardworking earthworms, and local families to show why family farms are the living heartbeat of our food supply."
                 </blockquote>
 
@@ -296,7 +298,7 @@ export default function BooksPage() {
                 </div>
 
                 {/* Refined Multi-Retailer Row */}
-                <div className="mt-8 pt-6 border-t border-slate-200">
+                <div className="mt-8 pt-6 border-t border-white/15">
                   <MultiRetailerRow
                     asin="B0HL53WTS8"
                     bookTitle="The Adventures of FarmerCindy: What's Happening to Our Farming Community?"

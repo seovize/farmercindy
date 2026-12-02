@@ -166,7 +166,7 @@ export default function AboutPage() {
               <FarmerCindyBrand iconSize="xs" className="text-base mr-1" /> believes that wholesome, nutrient-dense food grown from living soil is a birthright, not a luxury. Having observed how disconnected our modern world has become from the earth, she set out to build an heirloom farming community where neighbors come together to plant heritage crops and share harvest abundance freely.
             </p>
 
-            <blockquote className="my-6 pl-6 border-l-4 border-[#FACC15] text-sky-100 font-heading text-lg sm:text-xl italic font-bold leading-relaxed bg-[#0D131C] p-4 rounded-r-2xl border-y border-r border-white/10">
+            <blockquote className="my-6 p-5 rounded-2xl border border-[#FACC15]/35 bg-[#0D131C] text-sky-100 font-heading text-lg sm:text-xl italic font-bold leading-relaxed">
               "When you build a community around living soil and heirloom seeds, you don't just grow fresh food, you nurture healthy families and restore human connection to the land."
             </blockquote>
 

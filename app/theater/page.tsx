@@ -16,30 +16,38 @@ export default function TheaterPage() {
     {
       num: "01",
       title: "Community Solidarity & The Giving Climax",
-      description: "At the end of Book 1, neighbors arrive with wheelbarrows, tools, and the Community Farm Fund check to clear pastures and build the farm together.",
+      description: "At the end of Book 1, neighbors arrive with wheelbarrows, tools, and community gifts to clear pastures and build the farm together.",
       theme: "Book 1 Climax",
-      badgeColor: "bg-[#173D57] text-[#DDA15E]",
+      badgeColor: "bg-[#FACC15] text-black",
+      cardClass: "bg-gradient-to-br from-[#78350F] via-[#92400E] to-[#451A03] border-2 border-[#FACC15]/70",
+      textClass: "text-amber-50/90",
     },
     {
       num: "02",
       title: "Living Soil & Heirloom Seeds",
       description: "Cultivating non-GMO heritage varieties in rich living compost creates nutrient-dense produce that protects children and family health naturally.",
       theme: "Botanical Stewardship",
-      badgeColor: "bg-emerald-100 text-[#173D57]",
+      badgeColor: "bg-emerald-500 text-white",
+      cardClass: "bg-gradient-to-br from-[#064E3B] via-[#065F46] to-[#0B2218] border-2 border-emerald-400/60",
+      textClass: "text-emerald-50/90",
     },
     {
       num: "03",
       title: "Community Farming & Fresh Harvests",
-      description: "The heartbeat of FarmerCindy, Inc. is simple: an heirloom farming community dedicated to growing wholesome food from living soil and sharing fresh harvest abundance with families.",
+      description: "Our 501(c)(3) non-profit vision centers on building an heirloom farming community dedicated to wholesome produce from living soil.",
       theme: "Community Harvest",
-      badgeColor: "bg-amber-100 text-amber-950",
+      badgeColor: "bg-sky-400 text-sky-950",
+      cardClass: "bg-gradient-to-br from-[#0F3D6E] via-[#1E5AA8] to-[#0B2545] border-2 border-sky-400/60",
+      textClass: "text-sky-50/90",
     },
     {
       num: "04",
       title: "Books & Merchandise Funding the Land",
-      description: "Every copy of Book 1 and Book 2 ordered directly purchases organic seeds, cedar planter beds, and tools to expand community food gardens.",
+      description: "Every copy of Book 1 and Book 2 ordered directly supports organic seeds, cedar planter beds, and our future community gardens.",
       theme: "501(c)(3) Mission",
-      badgeColor: "bg-[#DDA15E] text-slate-950",
+      badgeColor: "bg-[#F43F5E] text-white",
+      cardClass: "bg-gradient-to-br from-[#881337] via-[#9F1239] to-[#4C0519] border-2 border-rose-400/65",
+      textClass: "text-rose-50/90",
     },
   ];
 
@@ -88,7 +96,7 @@ export default function TheaterPage() {
             {farmLessons.map((item) => (
               <div
                 key={item.num}
-                className="p-6 rounded-3xl bg-[#06080A] border border-white/15 shadow-sm hover:border-sky-400/40 transition-all flex flex-col justify-between"
+                className={`p-6 rounded-3xl ${item.cardClass} shadow-xl hover:-translate-y-1 transition-all flex flex-col justify-between`}
               >
                 <div>
                   <div className="flex items-center justify-between mb-3">
@@ -104,7 +112,7 @@ export default function TheaterPage() {
                     {item.title}
                   </h4>
 
-                  <p className="text-xs text-slate-300 leading-relaxed">
+                  <p className={`text-xs leading-relaxed font-medium ${item.textClass}`}>
                     {item.description}
                   </p>
                 </div>

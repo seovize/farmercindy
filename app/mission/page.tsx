@@ -3,6 +3,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { Heart, ShieldCheck, BookOpen, Users, Sprout, ArrowRight, CheckCircle2, Award, School, Sun, Globe } from "lucide-react";
 import { FarmerCindyBrand } from "@/components/FarmerCindyBrand";
+import { Rainbow3DHeading } from "@/components/Rainbow3DHeading";
 
 export const metadata = {
   title: "501(c)(3) Non-Profit Mission | FarmerCindy, Inc.",
@@ -54,9 +55,11 @@ export default function MissionPage() {
               <span>• 501(c)(3) Non-Profit</span>
             </span>
           </div>
-          <h1 className="text-4xl sm:text-5xl md:text-6xl font-heading font-black text-white tracking-tight leading-[1.15]">
-            Planting Seeds of <span className="text-emerald-400">Heirloom Literacy</span> &amp; Living Nutrition
-          </h1>
+          <Rainbow3DHeading
+            as="h1"
+            lines={["Planting Seeds of", "Heirloom Literacy & Living Soil"]}
+            className="text-4xl sm:text-5xl md:text-6xl leading-[1.12]"
+          />
           <p className="mt-5 text-base sm:text-lg md:text-xl text-slate-300 font-medium leading-relaxed max-w-2xl mx-auto">
             Our mission is cultivating an heirloom farming community dedicated to growing wholesome food from living soil, teaching families agricultural literacy, and building our community farm.
           </p>
@@ -106,7 +109,7 @@ export default function MissionPage() {
                 In our modern grocery-aisle world, millions of children grow up believing strawberries and sweet cherries simply come from plastic clamshell containers. They have never felt warm, living soil between their fingers or experienced the quiet thrill of seeing a tiny green sprout emerge after days of patient watering.
               </p>
 
-              <blockquote className="my-6 pl-6 border-l-4 border-[#FACC15] text-sky-100 font-heading text-lg sm:text-xl italic font-bold leading-relaxed">
+              <blockquote className="my-6 p-5 rounded-2xl bg-[#06080A] border border-[#FACC15]/30 text-sky-100 font-heading text-lg sm:text-xl italic font-bold leading-relaxed">
                 "When you teach a child how to grow their own food, you don't just teach a hobby, you grant them lifelong health, self-reliance, and deep respect for the planet."
               </blockquote>
 
@@ -134,22 +137,52 @@ export default function MissionPage() {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 max-w-6xl mx-auto">
             {steps.map((s, idx) => {
               const Icon = s.icon;
+              const stepThemes = [
+                {
+                  card: "bg-gradient-to-br from-[#0F3D6E] via-[#1E5AA8] to-[#0B2545] border-2 border-sky-400/60",
+                  iconWrap: "bg-sky-400 text-sky-950",
+                  badge: "bg-black/35 text-[#FACC15] border-sky-300/40",
+                  text: "text-sky-50/90",
+                  foot: "border-sky-300/25 text-sky-200",
+                },
+                {
+                  card: "bg-gradient-to-br from-[#881337] via-[#9F1239] to-[#4C0519] border-2 border-rose-400/65",
+                  iconWrap: "bg-[#F43F5E] text-white",
+                  badge: "bg-black/35 text-rose-100 border-rose-300/40",
+                  text: "text-rose-50/90",
+                  foot: "border-rose-300/25 text-rose-200",
+                },
+                {
+                  card: "bg-gradient-to-br from-[#064E3B] via-[#065F46] to-[#0B2218] border-2 border-emerald-400/60",
+                  iconWrap: "bg-emerald-500 text-white",
+                  badge: "bg-black/35 text-emerald-100 border-emerald-300/40",
+                  text: "text-emerald-50/90",
+                  foot: "border-emerald-300/25 text-emerald-200",
+                },
+                {
+                  card: "bg-gradient-to-br from-[#78350F] via-[#92400E] to-[#451A03] border-2 border-[#FACC15]/70",
+                  iconWrap: "bg-[#FACC15] text-black",
+                  badge: "bg-black/35 text-[#FACC15] border-amber-300/40",
+                  text: "text-amber-50/90",
+                  foot: "border-amber-300/25 text-[#FACC15]",
+                },
+              ][idx % 4];
               return (
                 <div
                   key={s.num}
-                  className="relative p-6 rounded-3xl bg-[#0D131C] border border-white/15 shadow-lg hover:border-sky-400/40 transition-all duration-300 flex flex-col justify-between group hover:-translate-y-1"
+                  className={`relative p-6 rounded-3xl ${stepThemes.card} shadow-xl transition-all duration-300 flex flex-col justify-between group hover:-translate-y-1`}
                 >
                   <div>
                     <div className="flex items-center justify-between mb-4">
                       <span className="text-2xl font-black font-heading text-[#FACC15] tracking-wider">
                         {s.num}
                       </span>
-                      <span className="text-[10px] font-black uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-[#0F3D6E] text-sky-200 border border-sky-400/30">
+                      <span className={`text-[10px] font-black uppercase tracking-wider px-2.5 py-0.5 rounded-full border ${stepThemes.badge}`}>
                         {s.badge}
                       </span>
                     </div>
 
-                    <div className="w-12 h-12 rounded-2xl bg-[#06080A] text-emerald-400 border border-white/15 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                    <div className={`w-12 h-12 rounded-2xl ${stepThemes.iconWrap} flex items-center justify-center mb-4 shadow-md group-hover:scale-110 transition-transform`}>
                       <Icon className="w-6 h-6 stroke-[2.2]" />
                     </div>
 
@@ -157,12 +190,12 @@ export default function MissionPage() {
                       {s.title}
                     </h4>
 
-                    <p className="text-xs text-slate-300 leading-relaxed">
+                    <p className={`text-xs leading-relaxed font-medium ${stepThemes.text}`}>
                       {s.desc}
                     </p>
                   </div>
 
-                  <div className="mt-5 pt-3 border-t border-white/10 flex items-center justify-between text-xs text-emerald-400 font-bold">
+                  <div className={`mt-5 pt-3 border-t flex items-center justify-between text-xs font-bold ${stepThemes.foot}`}>
                     <span>Step {idx + 1} of 4</span>
                     <ArrowRight className="w-3.5 h-3.5 opacity-80 group-hover:translate-x-1 transition-transform" />
                   </div>
@@ -210,7 +243,7 @@ export default function MissionPage() {
             Official Non-Profit Legal Notice
           </h4>
           <p>
-            FarmerCindy, Inc. is an educational public charity recognized under Section 501(c)(3) of the Internal Revenue Code. All contributions are tax-deductible to the fullest extent permitted by U.S. federal and state laws. Electronic donation receipts with our non-profit EIN are automatically delivered upon submission for your tax accounting records.
+            <FarmerCindyBrand iconSize="xs" suffix=", Inc." className="text-xs mr-1" /> is an educational public charity recognized under Section 501(c)(3) of the Internal Revenue Code. All contributions are tax-deductible to the fullest extent permitted by U.S. federal and state laws. Electronic donation receipts with our non-profit EIN are automatically delivered upon submission for your tax accounting records.
           </p>
         </section>
       </div>

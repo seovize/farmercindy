@@ -252,6 +252,7 @@ export default function HomePage() {
               gradient="from-[#0F3D6E] via-[#1E5AA8] to-[#0B2545]"
               accentColor="#1E5AA8"
               badgeText="Series Debut"
+              price="$16.52"
               synopsis="Traveling the globe in search of open pastures, Cindy learns that real organic farming begins in your own home with a few heirloom seeds, soil, and love."
             />
 
@@ -267,6 +268,7 @@ export default function HomePage() {
               gradient="from-[#14532D] via-[#15803D] to-[#0F3D6E]"
               accentColor="#15803D"
               badgeText="Series Sequel"
+              price="$16.76"
               synopsis="When farmland begins to fade, Cindy rallies neighbors, honeybees, and earthworms to discover why preserving community farms protects our shared future."
             />
           </div>
@@ -323,7 +325,7 @@ export default function HomePage() {
             </p>
           </div>
 
-          <DonationImpactModule />
+          <DonationImpactModule hideHeader={true} />
         </div>
       </section>
 
