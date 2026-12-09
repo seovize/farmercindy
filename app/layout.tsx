@@ -39,11 +39,11 @@ export const metadata: Metadata = {
     title: "FarmerCindy 🍒🍓 | Heirloom Farming Community & Living Soil",
     description:
       "Join FarmerCindy's heirloom farming mission: growing vibrant real food from living soil, educating youth, and building our community farm. Supported by Book 1 & Book 2.",
-    url: "https://farmercindy.vercel.app",
+    url: "https://farmercindy.org",
     siteName: "FarmerCindy Flagship",
     images: [
       {
-        url: "https://farmercindy.vercel.app/images/generated/vibrant_produce_black_hero.jpg",
+        url: "https://farmercindy.org/images/generated/vibrant_produce_black_hero.jpg",
         width: 1200,
         height: 630,
         alt: "FarmerCindy Vibrant Heirloom Produce and Living Foliage on Black Backdrop",
@@ -64,27 +64,27 @@ export default function RootLayout({
     "@graph": [
       {
         "@type": "NGO",
-        "@id": "https://farmercindy.vercel.app/#organization",
+        "@id": "https://farmercindy.org/#organization",
         name: "FarmerCindy, Inc.",
         legalName: "FarmerCindy, Inc.",
         nonprofitStatus: "Nonprofit501c3",
-        url: "https://farmercindy.vercel.app",
+        url: "https://farmercindy.org",
         description:
           "501(c)(3) non-profit organization dedicated to teaching children about heirloom farming, healthy nutrition, and community gardens.",
       },
       {
         "@type": "Person",
-        "@id": "https://farmercindy.vercel.app/#author",
+        "@id": "https://farmercindy.org/#author",
         name: "Farmer Cindy",
         jobTitle: "Children's Book Author & Non-Profit Founder",
-        worksFor: { "@id": "https://farmercindy.vercel.app/#organization" },
+        worksFor: { "@id": "https://farmercindy.org/#organization" },
       },
       {
         "@type": "Book",
-        "@id": "https://farmercindy.vercel.app/#book1",
+        "@id": "https://farmercindy.org/#book1",
         name: "The Adventures of FarmerCindy: FarmerCindy Finds a Farm",
-        author: { "@id": "https://farmercindy.vercel.app/#author" },
-        publisher: { "@id": "https://farmercindy.vercel.app/#organization" },
+        author: { "@id": "https://farmercindy.org/#author" },
+        publisher: { "@id": "https://farmercindy.org/#organization" },
         inLanguage: "en-US",
         bookFormat: "https://schema.org/Hardcover",
         typicalAgeRange: "5-12",
@@ -100,10 +100,10 @@ export default function RootLayout({
       },
       {
         "@type": "Book",
-        "@id": "https://farmercindy.vercel.app/#book2",
+        "@id": "https://farmercindy.org/#book2",
         name: "The Adventures of FarmerCindy: What's Happening to Our Farming Community?",
-        author: { "@id": "https://farmercindy.vercel.app/#author" },
-        publisher: { "@id": "https://farmercindy.vercel.app/#organization" },
+        author: { "@id": "https://farmercindy.org/#author" },
+        publisher: { "@id": "https://farmercindy.org/#organization" },
         inLanguage: "en-US",
         typicalAgeRange: "5-12",
         genre: ["Children's Picture Book", "Community Gardening", "Pollinators", "Soil Health"],
