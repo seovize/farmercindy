@@ -360,10 +360,47 @@ export default function CheckoutPage() {
                   </div>
                   <div>
                     <h3 className="text-xl font-black font-heading text-[#0D3829]">
-                      Payment &amp; Tax Receipt
+                      Complete Book Purchase
                     </h3>
-                    <p className="text-xs text-slate-500">Secure simulated test checkout (Zero live charges required)</p>
+                    <p className="text-xs text-amber-800 font-bold">
+                      Direct website card processing is awaiting FarmerCindy&apos;s private Stripe/PayPal connection. Complete your real book order instantly on Amazon Prime or Lulu below:
+                    </p>
                   </div>
+                </div>
+
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-5">
+                  <a
+                    href="https://www.amazon.com/dp/B0HL5F734J"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="py-3 px-4 rounded-xl bg-[#FF9900] hover:bg-[#e68a00] text-slate-950 text-xs font-black text-center transition shadow-sm"
+                  >
+                    Buy Book 1 on Amazon ($16.52)
+                  </a>
+                  <a
+                    href="https://www.amazon.com/dp/B0HL53WTS8"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="py-3 px-4 rounded-xl bg-[#FF9900] hover:bg-[#e68a00] text-slate-950 text-xs font-black text-center transition shadow-sm"
+                  >
+                    Buy Book 2 on Amazon ($16.76)
+                  </a>
+                  <a
+                    href="https://www.lulu.com/shop/cindy-clarke-jones/the-adventures-of-farmer-cindy/paperback/product-zmjw49e.html?page=1&pageSize=4"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="py-3 px-4 rounded-xl bg-[#0D3829] hover:bg-[#14533e] text-white text-xs font-black text-center transition shadow-sm"
+                  >
+                    Buy Book 1 on Lulu (Paperback)
+                  </a>
+                  <a
+                    href="https://www.barnesandnoble.com/s/Farmer+Cindy"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="py-3 px-4 rounded-xl bg-[#173D57] hover:bg-[#112d40] text-white text-xs font-black text-center transition shadow-sm"
+                  >
+                    Buy on Barnes &amp; Noble
+                  </a>
                 </div>
 
                 <div className="space-y-4">

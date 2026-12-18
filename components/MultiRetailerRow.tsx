@@ -80,44 +80,23 @@ export function MultiRetailerRow({
     }
   };
 
+  const luluPrimaryUrl = luluHardcoverUrl || luluUrl || bnbUrl;
+  const luluPrimaryTitle = luluHardcoverUrl
+    ? "Order Hardcover on Lulu"
+    : luluUrl
+      ? "Order Paperback on Lulu"
+      : "Order on Barnes & Noble";
+  const luluPrimaryBadge = luluHardcoverUrl || luluUrl ? "Lulu Direct" : "B&N Store";
+
   return (
     <div className="w-full my-4">
-      {/* Dual Purchase Actions: Direct Website Order + Amazon Prime */}
+      {/* Dual Live Purchase Actions: Amazon Prime + Lulu / Retailer Checkout */}
       <div className="grid grid-cols-1 md:grid-cols-2 gap-3.5">
-        {/* Option 1: Direct Non-Profit Website Order (With Free Seed Pack Bonus) */}
-        <button
-          type="button"
-          onClick={handleDirectOrder}
-          className="group relative overflow-hidden rounded-2xl bg-gradient-to-r from-[#2A9D8F] via-[#1D6E64] to-[#264653] text-white p-4 sm:p-5 shadow-md hover:shadow-xl transition-all duration-300 hover:-translate-y-0.5 active:translate-y-0 text-left border border-emerald-400/30"
-        >
-          <div className="flex items-center gap-3.5">
-            <div className="w-12 h-12 rounded-xl bg-[#84CC16] text-slate-950 flex items-center justify-center shrink-0 shadow-md group-hover:scale-105 transition-transform">
-              <ShoppingBag className="w-6 h-6 stroke-[2.2]" />
-            </div>
-            <div className="flex-1">
-              <div className="flex items-center gap-2">
-                <span className="font-heading font-black text-base sm:text-lg tracking-tight text-white">
-                  Order Direct On Website
-                </span>
-                <span className="bg-[#84CC16] text-slate-950 text-[10px] font-black uppercase tracking-wider px-2 py-0.5 rounded-full shadow-sm">
-                  Bonus Gift
-                </span>
-              </div>
-              <div className="flex items-center gap-1.5 mt-0.5 text-xs text-emerald-100 font-bold">
-                <Sprout className="w-3.5 h-3.5 text-emerald-300 shrink-0" />
-                <span>Includes 1 FREE Baker Creek Seed Packet</span>
-                <span>•</span>
-                <span className="text-[#E9C46A]">{price}</span>
-              </div>
-            </div>
-          </div>
-        </button>
-
-        {/* Option 2: Amazon Prime 1-Tap Purchase */}
+        {/* Option 1: Amazon Prime 1-Tap Purchase */}
         <button
           type="button"
           onClick={(e) => handleRetailerClick(e, "Amazon Prime", amazonUrl)}
-          className="group relative overflow-hidden rounded-2xl bg-gradient-to-r from-[#131921] via-[#1E293B] to-[#0F172A] text-white p-4 sm:p-5 shadow-md hover:shadow-xl transition-all duration-300 hover:-translate-y-0.5 active:translate-y-0 text-left border border-amber-400/30"
+          className="group relative overflow-hidden rounded-2xl bg-gradient-to-r from-[#131921] via-[#1E293B] to-[#0F172A] text-white p-4 sm:p-5 shadow-md hover:shadow-xl transition-all duration-300 hover:-translate-y-0.5 active:translate-y-0 text-left border border-amber-400/40"
         >
           <div className="flex items-center gap-3.5">
             <div className="w-12 h-12 rounded-xl bg-[#FF9900] text-slate-950 flex items-center justify-center shrink-0 shadow-md group-hover:scale-105 transition-transform">
@@ -129,7 +108,7 @@ export function MultiRetailerRow({
                   Order on Amazon Prime
                 </span>
                 <span className="bg-[#FF9900] text-slate-950 text-[10px] font-black uppercase tracking-wider px-2 py-0.5 rounded-full shadow-sm">
-                  Prime
+                  Live Store
                 </span>
               </div>
               <div className="flex items-center gap-2 mt-0.5 text-xs text-slate-300">
@@ -141,6 +120,33 @@ export function MultiRetailerRow({
                 <span>Fast 1-2 Day Delivery</span>
                 <span>•</span>
                 <span className="text-[#FF9900] font-bold">{price}</span>
+              </div>
+            </div>
+          </div>
+        </button>
+
+        {/* Option 2: Live Lulu / Barnes & Noble Purchase */}
+        <button
+          type="button"
+          onClick={(e) => handleRetailerClick(e, luluPrimaryTitle, luluPrimaryUrl)}
+          className="group relative overflow-hidden rounded-2xl bg-gradient-to-r from-[#2A9D8F] via-[#1D6E64] to-[#264653] text-white p-4 sm:p-5 shadow-md hover:shadow-xl transition-all duration-300 hover:-translate-y-0.5 active:translate-y-0 text-left border border-emerald-400/30"
+        >
+          <div className="flex items-center gap-3.5">
+            <div className="w-12 h-12 rounded-xl bg-[#84CC16] text-slate-950 flex items-center justify-center shrink-0 shadow-md group-hover:scale-105 transition-transform">
+              <ShoppingBag className="w-6 h-6 stroke-[2.2]" />
+            </div>
+            <div className="flex-1">
+              <div className="flex items-center gap-2">
+                <span className="font-heading font-black text-base sm:text-lg tracking-tight text-white">
+                  {luluPrimaryTitle}
+                </span>
+                <span className="bg-[#84CC16] text-slate-950 text-[10px] font-black uppercase tracking-wider px-2 py-0.5 rounded-full shadow-sm">
+                  {luluPrimaryBadge}
+                </span>
+              </div>
+              <div className="flex items-center gap-1.5 mt-0.5 text-xs text-emerald-100 font-bold">
+                <Sprout className="w-3.5 h-3.5 text-emerald-300 shrink-0" />
+                <span>Official Print Edition • Instant Checkout</span>
               </div>
             </div>
           </div>
