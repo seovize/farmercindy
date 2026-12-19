@@ -70,20 +70,20 @@ export default function MissionPage() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
             {/* Visual Column */}
             <div className="lg:col-span-5 text-center">
-              <div className="relative mx-auto max-w-xs aspect-square rounded-3xl overflow-hidden shadow-2xl border-4 border-[#FACC15]/40 group">
+              <div className="relative mx-auto max-w-xs aspect-[3/4] rounded-3xl overflow-hidden shadow-2xl border-4 border-[#FACC15]/40 group">
                 <Image
-                  src="/images/farmer_cindy_harvest.jpg"
-                  alt="FarmerCindy Founder with fresh organic greens"
+                  src="/images/book1_publisher_front.jpg"
+                  alt="The Adventures of FarmerCindy: FarmerCindy Finds a Farm"
                   fill
                   sizes="(max-width: 1024px) 100vw, 380px"
-                  className="object-cover group-hover:scale-105 transition-transform duration-500"
+                  className="object-cover contrast-[1.1] saturate-[1.22] brightness-[0.96] group-hover:scale-105 transition-transform duration-500"
                   priority
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent pointer-events-none" />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent pointer-events-none" />
                 <div className="absolute bottom-3 left-3 right-3 text-white text-center">
-                  <span className="inline-flex items-center gap-1.5 text-xs font-black tracking-wider bg-[#0F3D6E] text-[#FACC15] px-3 py-1 rounded-full shadow border border-sky-400/30">
-                    <FarmerCindyBrand iconSize="sm" className="text-sm" />
-                    <span className="uppercase">• Founder</span>
+                  <span className="inline-flex items-center justify-center gap-1.5 text-[11px] font-black tracking-wider bg-[#0F3D6E] text-[#FACC15] px-3 py-1 rounded-full shadow border border-sky-400/30 whitespace-nowrap">
+                    <FarmerCindyBrand iconSize="xs" className="text-xs" />
+                    <span className="uppercase">• 501(c)(3)</span>
                   </span>
                 </div>
               </div>

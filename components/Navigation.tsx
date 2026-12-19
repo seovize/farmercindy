@@ -44,15 +44,16 @@ export function Navigation() {
       <header className="sticky top-0 z-40 bg-[#06080A]/95 backdrop-blur-md border-b border-white/10 shadow-lg transition-all duration-200">
         <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 h-16 md:h-20 flex items-center justify-between gap-2">
           {/* Logo & Brand Wordmark */}
-          <Link href="/" className="flex items-center gap-2 sm:gap-3 group focus:outline-none focus-visible:ring-2 focus-visible:ring-sky-400 rounded-2xl p-1 min-w-0 shrink">
-            <div className="w-9 h-9 sm:w-11 sm:h-11 md:w-12 md:h-12 rounded-xl sm:rounded-2xl bg-gradient-to-br from-[#0F3D6E] to-[#1E5AA8] flex items-center justify-center text-white shadow-md shadow-sky-500/20 group-hover:scale-105 transition-transform p-1.5 sm:p-2 shrink-0 border border-sky-400/40">
-              <Sprout className="w-5 h-5 sm:w-6 sm:h-6 text-[#FACC15]" />
+          <Link href="/" className="flex items-center gap-2 sm:gap-3 group focus:outline-none focus-visible:ring-2 focus-visible:ring-sky-400 rounded-2xl p-0.5 sm:p-1 min-w-0 shrink">
+            <div className="hidden sm:flex w-11 h-11 md:w-12 md:h-12 rounded-2xl bg-gradient-to-br from-[#0F3D6E] to-[#1E5AA8] items-center justify-center text-white shadow-md shadow-sky-500/20 group-hover:scale-105 transition-transform p-2 shrink-0 border border-sky-400/40">
+              <Sprout className="w-6 h-6 text-[#FACC15]" />
             </div>
             <div className="min-w-0">
-              <div className="text-lg sm:text-xl md:text-2xl leading-none text-white group-hover:text-sky-300 transition-colors">
-                <FarmerCindyBrand iconSize="md" />
+              <div className="text-base sm:text-xl md:text-2xl leading-none text-white group-hover:text-sky-300 transition-colors">
+                <FarmerCindyBrand iconSize="sm" className="sm:hidden" />
+                <FarmerCindyBrand iconSize="md" className="hidden sm:inline-flex" />
               </div>
-              <div className="text-[9px] sm:text-[11px] font-bold uppercase tracking-normal sm:tracking-wider text-emerald-400 flex items-center gap-1 mt-0.5 sm:mt-1 truncate">
+              <div className="hidden sm:flex text-[11px] font-bold uppercase tracking-wider text-emerald-400 items-center gap-1 mt-1 truncate">
                 <span className="truncate">Heirloom Farming &amp; Community</span>
               </div>
             </div>

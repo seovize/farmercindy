@@ -51,6 +51,41 @@ const nextConfig = {
         destination: '/checkout/success',
         permanent: true,
       },
+      {
+        source: '/home',
+        destination: '/',
+        permanent: true,
+      },
+      {
+        source: '/shop',
+        destination: '/books',
+        permanent: true,
+      },
+      {
+        source: '/store',
+        destination: '/books',
+        permanent: true,
+      },
+      {
+        source: '/cartoons',
+        destination: '/theater',
+        permanent: true,
+      },
+      {
+        source: '/videos',
+        destination: '/theater',
+        permanent: true,
+      },
+      {
+        source: '/watch',
+        destination: '/theater',
+        permanent: true,
+      },
+      {
+        source: '/contact',
+        destination: '/about',
+        permanent: true,
+      },
     ];
   },
 };

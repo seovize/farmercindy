@@ -35,11 +35,11 @@ export function FounderSpotlight() {
               </div>
             </div>
 
-            {/* Overlapping Harvest Photo Badge */}
+            {/* Overlapping Book 2 Card Badge */}
             <div className="hidden sm:block absolute -bottom-8 -right-4 w-44 h-56 rounded-2xl overflow-hidden border-4 border-white shadow-2xl bg-slate-900 transform rotate-3 hover:rotate-0 transition-transform duration-300">
               <Image
-                src="/images/farmer_cindy_harvest.jpg"
-                alt="Farmer Cindy Harvesting Fresh Crops"
+                src="/images/book2_publisher_front.jpg"
+                alt="FarmerCindy Book 2: What's Happening to Our Farming Community?"
                 fill
                 sizes="180px"
                 className="object-cover"
