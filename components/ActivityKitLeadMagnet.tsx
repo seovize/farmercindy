@@ -71,7 +71,7 @@ export function ActivityKitLeadMagnet() {
                 alt="FarmerCindy's Official Book & Printable Activity Kit"
                 fill
                 sizes="(max-width: 1024px) 100vw, 400px"
-                className="object-cover contrast-[1.1] saturate-[1.22] brightness-[0.96] group-hover:scale-105 transition-transform duration-500"
+                className="object-cover group-hover:scale-105 transition-transform duration-500"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent pointer-events-none" />
               <div className="absolute bottom-3 left-3 right-3 text-white flex items-center justify-between">

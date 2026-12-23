@@ -76,7 +76,7 @@ export default function MissionPage() {
                   alt="The Adventures of FarmerCindy: FarmerCindy Finds a Farm"
                   fill
                   sizes="(max-width: 1024px) 100vw, 380px"
-                  className="object-cover contrast-[1.1] saturate-[1.22] brightness-[0.96] group-hover:scale-105 transition-transform duration-500"
+                  className="object-cover group-hover:scale-105 transition-transform duration-500"
                   priority
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent pointer-events-none" />

@@ -60,7 +60,7 @@ export function TiltBookCard({
               alt={title}
               fill
               sizes="(max-width: 768px) 100vw, 400px"
-              className="object-cover contrast-[1.1] saturate-[1.22] brightness-[0.96] group-hover:scale-102 transition-transform duration-500"
+              className="object-cover group-hover:scale-102 transition-transform duration-500"
             />
             {/* Subtle Realistic Book Spine Highlight */}
             <div className="absolute left-0 top-0 bottom-0 w-3 bg-gradient-to-r from-black/30 via-white/10 to-transparent pointer-events-none" />

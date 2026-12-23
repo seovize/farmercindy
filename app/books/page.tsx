@@ -65,7 +65,7 @@ export default function BooksPage() {
                       alt="The Adventures of FarmerCindy: FarmerCindy Finds a Farm Cover by Farmer Cindy"
                       fill
                       sizes="(max-width: 1024px) 100vw, 420px"
-                      className="object-cover contrast-[1.1] saturate-[1.22] brightness-[0.96] group-hover:scale-105 transition-transform duration-700"
+                      className="object-cover group-hover:scale-105 transition-transform duration-700"
                     />
                     {/* Realistic Hardcover Spine & Emboss Sheen */}
                     <div className="absolute left-0 top-0 bottom-0 w-6 bg-gradient-to-r from-black/60 via-white/20 to-transparent pointer-events-none" />
@@ -321,7 +321,7 @@ export default function BooksPage() {
                       alt="The Adventures of FarmerCindy: What's Happening to Our Farming Community? Cover by Farmer Cindy"
                       fill
                       sizes="(max-width: 1024px) 100vw, 420px"
-                      className="object-cover contrast-[1.1] saturate-[1.22] brightness-[0.96] group-hover:scale-105 transition-transform duration-700"
+                      className="object-cover group-hover:scale-105 transition-transform duration-700"
                     />
                     {/* Realistic Hardcover Spine & Emboss Sheen */}
                     <div className="absolute left-0 top-0 bottom-0 w-6 bg-gradient-to-r from-black/60 via-white/20 to-transparent pointer-events-none" />
