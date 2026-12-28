@@ -151,15 +151,18 @@ export function InstagramSocialFeed() {
                 </p>
 
                 {/* Proof Pills */}
-                <div className="flex flex-wrap items-center justify-center sm:justify-start gap-3 mt-4 text-xs font-bold text-slate-200">
+                <div className="flex flex-wrap items-center justify-center sm:justify-start gap-2.5 mt-4 text-xs font-bold text-slate-200">
                   <span className="px-3 py-1 rounded-full bg-[#06080A] border border-white/15 text-white">
-                    <strong className="text-[#FACC15]">1,020+</strong> Community Followers
+                    <strong className="text-[#FACC15]">3,685+</strong> Total Followers
+                  </span>
+                  <span className="px-3 py-1 rounded-full bg-[#06080A] border border-white/15 text-white">
+                    <strong className="text-sky-300">2,657</strong> TikTok (@farmercindy1)
+                  </span>
+                  <span className="px-3 py-1 rounded-full bg-[#06080A] border border-white/15 text-white">
+                    <strong className="text-rose-300">1,028</strong> Instagram (@iamfarmercindy_)
                   </span>
                   <span className="px-3 py-1 rounded-full bg-[#0F3D6E]/60 border border-sky-400/30 text-sky-200">
                     <strong className="text-emerald-400">Official</strong> 501(c)(3) Non-Profit
-                  </span>
-                  <span className="px-3 py-1 rounded-full bg-[#06080A] border border-white/15 text-slate-300">
-                    Daily Stories &amp; Farm Updates
                   </span>
                 </div>
               </div>
@@ -176,7 +179,7 @@ export function InstagramSocialFeed() {
                 <span>Follow on Instagram</span>
                 <ExternalLink className="w-4 h-4 opacity-80" />
               </button>
-              <span className="text-[11px] text-slate-400 font-medium">
+              <span className="text-[11px] text-slate-300 font-medium">
                 Official Social Channels • Opens Directly
               </span>
             </div>
@@ -184,7 +187,7 @@ export function InstagramSocialFeed() {
 
           {/* Story Highlights Bar */}
           <div className="mt-8 pt-6 border-t border-white/10 flex items-center gap-4 sm:gap-6 overflow-x-auto pb-2 scrollbar-none">
-            <span className="text-xs font-black uppercase tracking-wider text-slate-400 shrink-0">
+            <span className="text-xs font-black uppercase tracking-wider text-slate-300 shrink-0">
               Story Highlights:
             </span>
             {highlights.map((h, i) => (
@@ -320,11 +323,11 @@ export function InstagramSocialFeed() {
               </button>
               <button
                 type="button"
-                onClick={() => handleOpenExternal("https://www.tiktok.com/@iamfarmercindy_")}
+                onClick={() => handleOpenExternal("https://www.tiktok.com/@farmercindy1")}
                 className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-[#0F3D6E] hover:bg-[#1E5AA8] text-white text-xs font-black shadow border border-sky-400/30 transition"
               >
                 <Play className="w-3.5 h-3.5 text-[#FACC15] fill-current" />
-                <span>TikTok @iamfarmercindy_</span>
+                <span>TikTok @farmercindy1</span>
               </button>
             </div>
           </div>
