@@ -121,13 +121,13 @@ export default function AboutPage() {
           {/* Visual Avatar Card */}
           <div className="lg:col-span-5 text-center">
             <div className="relative mx-auto max-w-sm rounded-4xl bg-[#0D131C] p-6 border border-sky-400/30 shadow-2xl">
-              <div className="relative aspect-square rounded-3xl overflow-hidden shadow-lg border-2 border-[#FACC15]/50">
+              <div className="relative aspect-[4/5] rounded-3xl overflow-hidden shadow-lg border-2 border-[#FACC15]/50">
                 <Image
-                  src="/images/book1_publisher_front.jpg"
+                  src="/images/cindy_founder_hero.jpg"
                   alt="FarmerCindy Official Portrait - Author & Founder"
                   fill
                   sizes="(max-width: 1024px) 100vw, 400px"
-                  className="object-cover object-top"
+                  className="object-cover object-[50%_20%]"
                   priority
                 />
               </div>
@@ -136,8 +136,9 @@ export default function AboutPage() {
                 <h3 className="text-2xl font-black text-white">
                   <FarmerCindyBrand iconSize="md" />
                 </h3>
-                <div className="text-xs font-black uppercase tracking-wider text-emerald-400 flex items-center justify-center gap-1 mt-1">
-                  <span>Heirloom Farmer &amp; Author •</span>
+                <div className="text-xs font-black uppercase tracking-wider text-emerald-400 flex flex-wrap items-center justify-center gap-x-1.5 gap-y-1 mt-1.5">
+                  <span>Heirloom Farmer &amp; Author</span>
+                  <span>•</span>
                   <FarmerCindyBrand iconSize="xs" suffix=", Inc." className="text-xs" />
                 </div>
                 <p className="mt-2 text-xs text-slate-300">

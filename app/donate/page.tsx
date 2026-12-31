@@ -170,11 +170,11 @@ export default function DonatePage() {
                 <div className="flex items-center gap-4 mb-3">
                   <div className="relative w-14 h-14 rounded-2xl overflow-hidden border-2 border-[#FACC15] shadow shrink-0">
                     <Image
-                      src="/images/book1_publisher_front.jpg"
+                      src="/images/cindy_founder_hero.jpg"
                       alt="FarmerCindy, Founder & Author"
                       fill
                       sizes="56px"
-                      className="object-cover"
+                      className="object-cover object-[50%_20%]"
                     />
                   </div>
                   <div>

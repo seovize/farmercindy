@@ -15,11 +15,11 @@ export function FounderSpotlight() {
             {/* Primary Portrait Card */}
             <div className="relative aspect-[3/4] max-w-sm mx-auto rounded-3xl overflow-hidden shadow-2xl border-4 border-[#0D3829] bg-[#08241A]">
               <Image
-                src="/images/book1_publisher_front.jpg"
+                src="/images/cindy_founder_hero.jpg"
                 alt="Farmer Cindy Official Portrait - Author & 501(c)(3) Founder"
                 fill
                 sizes="(max-width: 1024px) 100vw, 420px"
-                className="object-cover object-top"
+                className="object-cover object-[50%_20%]"
                 priority
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent" />
@@ -35,14 +35,14 @@ export function FounderSpotlight() {
               </div>
             </div>
 
-            {/* Overlapping Book 2 Card Badge */}
+            {/* Overlapping Author Portrait Badge */}
             <div className="hidden sm:block absolute -bottom-8 -right-4 w-44 h-56 rounded-2xl overflow-hidden border-4 border-white shadow-2xl bg-slate-900 transform rotate-3 hover:rotate-0 transition-transform duration-300">
               <Image
-                src="/images/book2_publisher_front.jpg"
-                alt="FarmerCindy Book 2: What's Happening to Our Farming Community?"
+                src="/images/cindy_founder_wrap.jpg"
+                alt="FarmerCindy Author Portrait"
                 fill
                 sizes="180px"
-                className="object-cover"
+                className="object-cover object-top"
               />
             </div>
 
