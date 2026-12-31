@@ -180,6 +180,7 @@ export default function BooksPage() {
                     luluUrl="https://www.lulu.com/shop/cindy-clarke-jones/the-adventures-of-farmer-cindy/paperback/product-zmjw49e.html?page=1&pageSize=4"
                     luluHardcoverUrl="https://www.lulu.com/shop/cindy-marie-clarke-jones-and-sani-arts/the-adventures-of-farmer-cindy/hardcover/product-w46rmgw.html?page=1&pageSize=4"
                     price="$16.52"
+                    variant="dark"
                   />
                 </div>
               </div>
@@ -215,10 +216,10 @@ export default function BooksPage() {
             <Sprout className="w-3.5 h-3.5 text-emerald-400" />
             <span>The Journey Expands</span>
           </div>
-          <h3 className="text-2xl sm:text-3xl font-heading font-black text-white">
+          <h3 className="text-2xl sm:text-3xl font-heading font-black text-[#0F2942]">
             From Windowsill Sprouts to Protecting Our Shared Planet
           </h3>
-          <p className="mt-2 text-sm sm:text-base text-slate-300">
+          <p className="mt-2 text-sm sm:text-base text-slate-700 font-medium">
             Once Cindy proved that food could grow anywhere, she faced a bigger question: what happens when open farm fields begin to disappear?
           </p>
         </div>
@@ -305,6 +306,7 @@ export default function BooksPage() {
                     luluUrl=""
                     luluHardcoverUrl="https://www.lulu.com/shop/cindy-clarke-jones-and-sani-arts/the-adventures-of-farmer-cindy/hardcover/product-kv2wp6g.html?page=1&pageSize=4"
                     price="$16.76"
+                    variant="dark"
                   />
                 </div>
               </div>

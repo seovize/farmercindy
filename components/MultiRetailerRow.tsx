@@ -13,6 +13,7 @@ interface MultiRetailerRowProps {
   luluHardcoverUrl?: string;
   ingramSparkUrl?: string;
   price?: string;
+  variant?: "light" | "dark";
 }
 
 export function MultiRetailerRow({
@@ -23,6 +24,7 @@ export function MultiRetailerRow({
   luluHardcoverUrl,
   ingramSparkUrl = "https://www.ingramcontent.com/retailers",
   price = "$16.52",
+  variant = "light",
 }: MultiRetailerRowProps) {
   const { addToCart } = useCart();
 
@@ -154,9 +156,9 @@ export function MultiRetailerRow({
       </div>
 
       {/* Secondary Retailers Bar: Clean, uncluttered, horizontal pills */}
-      <div className="mt-4 pt-3 border-t border-slate-300/60">
+      <div className={`mt-4 pt-3 border-t ${variant === "dark" ? "border-white/15" : "border-slate-300/60"}`}>
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5">
-          <span className="text-xs font-extrabold text-[#0F2942] uppercase tracking-wide">
+          <span className={`text-xs font-extrabold uppercase tracking-wide ${variant === "dark" ? "text-slate-200" : "text-[#0F2942]"}`}>
             Also Available At:
           </span>
 
@@ -178,15 +180,15 @@ export function MultiRetailerRow({
       </div>
 
       {/* COPPA Child Safety & 501(c)(3) Reassurance */}
-      <div className="mt-3 flex flex-wrap items-center justify-center gap-x-3 gap-y-1 text-[11px] text-slate-700 text-center">
-        <span className="inline-flex items-center gap-1 text-emerald-800 font-bold">
-          <ShieldCheck className="w-3.5 h-3.5 text-emerald-700 shrink-0" />
+      <div className={`mt-3 flex flex-wrap items-center justify-center gap-x-3 gap-y-1 text-[11px] text-center ${variant === "dark" ? "text-slate-300" : "text-slate-700"}`}>
+        <span className={`inline-flex items-center gap-1 font-bold ${variant === "dark" ? "text-emerald-300" : "text-emerald-800"}`}>
+          <ShieldCheck className={`w-3.5 h-3.5 shrink-0 ${variant === "dark" ? "text-emerald-400" : "text-emerald-700"}`} />
           Direct Official Retailer Links
         </span>
-        <span className="text-slate-400">•</span>
+        <span className={variant === "dark" ? "text-white/30" : "text-slate-400"}>•</span>
         <span>100% of profits fund youth agricultural education &amp; community farm mission</span>
-        <span className="text-slate-400">•</span>
-        <span className="text-[#0F3D6E] font-extrabold">ASIN: {asin}</span>
+        <span className={variant === "dark" ? "text-white/30" : "text-slate-400"}>•</span>
+        <span className={`font-extrabold ${variant === "dark" ? "text-sky-300" : "text-[#0F3D6E]"}`}>ASIN: {asin}</span>
       </div>
     </div>
   );
