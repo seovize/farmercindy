@@ -205,7 +205,7 @@ function SuccessContent() {
           {/* Founder Cindy Note */}
           <div className="p-5 rounded-3xl bg-amber-50/80 border border-amber-200/90 flex flex-col sm:flex-row items-center gap-4">
             <div className="relative w-16 h-16 rounded-2xl overflow-hidden border-2 border-[#DDA15E]/40 shrink-0">
-              <Image src="/images/cindy_founder_hero.jpg" alt="Farmer Cindy" fill className="object-cover object-[50%_20%]" />
+              <Image src="/images/book1_publisher_front.jpg" alt="Farmer Cindy Book 1" fill className="object-cover" />
             </div>
             <div className="text-center sm:text-left text-xs text-slate-700 leading-relaxed">
               <strong className="text-[#0D3829] font-black block text-sm mb-0.5">

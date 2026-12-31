@@ -72,11 +72,11 @@ export default function MissionPage() {
             <div className="lg:col-span-5 text-center">
               <div className="relative mx-auto max-w-xs aspect-[3/4] rounded-3xl overflow-hidden shadow-2xl border-4 border-[#FACC15]/40 group">
                 <Image
-                  src="/images/cindy_founder_garden.jpg"
-                  alt="FarmerCindy - Author & 501(c)(3) Founder"
+                  src="/images/book1_publisher_front.jpg"
+                  alt="The Adventures of FarmerCindy: FarmerCindy Finds a Farm"
                   fill
                   sizes="(max-width: 1024px) 100vw, 380px"
-                  className="object-cover object-top group-hover:scale-105 transition-transform duration-500"
+                  className="object-cover group-hover:scale-105 transition-transform duration-500"
                   priority
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent pointer-events-none" />

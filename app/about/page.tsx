@@ -77,24 +77,24 @@ export default function AboutPage() {
 
   const galleryPhotos = [
     {
-      src: "/images/cindy_founder_hero.jpg",
-      caption: "Cindy Clarke-Jones — Founder & Author",
-      tag: "Official Portrait",
+      src: "/images/generated/vibrant_cherries_strawberries_black.jpg",
+      caption: "Sun-Ripened Cherries & Sweet Strawberries",
+      tag: "Signature Harvest",
     },
     {
-      src: "/images/cindy_founder_wrap.jpg",
-      caption: "FarmerCindy — Community Leader",
-      tag: "Storybook Visionary",
+      src: "/images/generated/heirloom_harvest_basket.jpg",
+      caption: "Fresh Heirloom Produce Harvest",
+      tag: "Living Produce",
     },
     {
-      src: "/images/cindy_founder_garden.jpg",
-      caption: "Heirloom Seed & Garden Advocate",
-      tag: "Living Soil Mission",
+      src: "/images/generated/community_harvest_solidarity.jpg",
+      caption: "Sharing Farm Harvests & Education",
+      tag: "Community Solidarity",
     },
     {
-      src: "/images/cindy_founder_coral.jpg",
-      caption: "Inspiring Young Readers Worldwide",
-      tag: "501(c)(3) Founder",
+      src: "/images/generated/heirloom_seedlings_living_soil.jpg",
+      caption: "Heirloom Seedlings & Living Soil",
+      tag: "Heritage Stewardship",
     },
   ];
 
@@ -195,18 +195,18 @@ export default function AboutPage() {
           </div>
         </section>
 
-        {/* Founder Portrait Gallery (All 4 Approved Portraits) */}
+        {/* Authentic Farm & Field Gallery */}
         <section className="max-w-5xl mx-auto mb-20">
           <div className="text-center mb-10">
             <span className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-black uppercase tracking-wider bg-[#0F3D6E] text-[#FACC15] shadow-xs mb-2">
               <Sun className="w-4 h-4 text-[#FACC15]" />
-              <span>Founder Portrait Gallery</span>
+              <span>Real Earth &amp; Real Produce</span>
             </span>
             <h3 className="text-2xl sm:text-3xl font-heading font-black text-[#0F2942]">
-              The Heart Behind <FarmerCindyBrand iconSize="md" textClassName="text-[#0F3D6E]" className="mx-1" />
+              Life in the Garden &amp; On the Land
             </h3>
             <p className="text-xs sm:text-sm text-slate-600 mt-1 max-w-xl mx-auto">
-              Dedicated to heirloom seeds, healthy living soil, and inspiring children across the nation.
+              Behind every book and every page is genuine devotion to heirloom crops, healthy soil, and community sharing.
             </p>
           </div>
 

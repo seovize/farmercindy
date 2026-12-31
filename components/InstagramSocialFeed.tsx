@@ -118,11 +118,11 @@ export function InstagramSocialFeed() {
               <div className="relative p-1 rounded-full bg-gradient-to-tr from-[#FACC15] via-emerald-500 to-[#1E5AA8] shadow-md shrink-0">
                 <div className="relative w-24 h-24 sm:w-28 sm:h-28 rounded-full overflow-hidden border-3 border-white bg-[#FAF7F2]">
                   <Image
-                    src="/images/cindy_founder_hero.jpg"
+                    src="/images/book1_publisher_front.jpg"
                     alt="FarmerCindy Official Profile"
                     fill
                     sizes="120px"
-                    className="object-cover object-[50%_20%]"
+                    className="object-cover"
                   />
                 </div>
                 <div className="absolute -bottom-1 -right-1 w-8 h-8 rounded-full bg-emerald-600 text-white flex items-center justify-center border-2 border-white shadow">
