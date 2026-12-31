@@ -22,9 +22,9 @@ export function Navigation() {
 
   return (
     <>
-      {/* Top Book-Blue & Baker Creek 1 Free Seed Packet Incentive Bar */}
-      <div className="bg-[#0F3D6E] text-white text-xs font-semibold tracking-wide py-2.5 px-4 text-center border-b border-sky-400/25 flex items-center justify-center gap-2 relative z-50">
-        <Sprout className="w-4 h-4 text-emerald-400 shrink-0" />
+      {/* Top Meadow-Green & Baker Creek 1 Free Seed Packet Incentive Bar */}
+      <div className="bg-[#15803D] text-white text-xs font-semibold tracking-wide py-2.5 px-4 text-center border-b border-emerald-300/30 flex items-center justify-center gap-2 relative z-50">
+        <Sprout className="w-4 h-4 text-[#FACC15] shrink-0" />
         <span className="hidden sm:inline">
           Official Baker Creek Sponsor Bonus: Get <strong className="text-[#FACC15]">1 FREE Heirloom Seed Packet</strong> with every website book order!
         </span>
@@ -40,8 +40,8 @@ export function Navigation() {
         </Link>
       </div>
 
-      {/* Main Sticky Obsidian Black Header */}
-      <header className="sticky top-0 z-40 bg-[#06080A]/95 backdrop-blur-md border-b border-white/10 shadow-lg transition-all duration-200">
+      {/* Main Sticky Storybook Navy Header */}
+      <header className="sticky top-0 z-40 bg-[#0F3D6E]/95 backdrop-blur-md border-b-2 border-emerald-400/50 shadow-lg transition-all duration-200">
         <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 h-16 md:h-20 flex items-center justify-between gap-2">
           {/* Logo & Brand Wordmark */}
           <Link href="/" className="flex items-center gap-2 sm:gap-3 group focus:outline-none focus-visible:ring-2 focus-visible:ring-sky-400 rounded-2xl p-0.5 sm:p-1 min-w-0 shrink">
@@ -122,7 +122,7 @@ export function Navigation() {
 
         {/* Mobile Slide-down Drawer */}
         {mobileMenuOpen && (
-          <div className="md:hidden bg-[#0B1017] border-b-2 border-sky-400/20 px-6 py-6 space-y-3 shadow-2xl animate-in slide-in-from-top-4 duration-200">
+          <div className="md:hidden bg-[#0B2545] border-b-2 border-emerald-400/30 px-6 py-6 space-y-3 shadow-2xl animate-in slide-in-from-top-4 duration-200">
             {navLinks.map((link) => {
               const isActive = pathname === link.href;
               return (

@@ -103,20 +103,20 @@ export function InstagramSocialFeed() {
   };
 
   return (
-    <section className="relative py-20 bg-[#090D14] border-t border-white/10 overflow-hidden text-white">
-      {/* Decorative ambient gradients */}
-      <div className="absolute top-0 right-1/4 w-96 h-96 bg-sky-500/10 rounded-full blur-3xl pointer-events-none" />
-      <div className="absolute bottom-0 left-1/4 w-96 h-96 bg-emerald-500/10 rounded-full blur-3xl pointer-events-none" />
+    <section className="relative py-20 bg-[#FFFDF7] border-t border-emerald-900/10 overflow-hidden text-[#0F2942]">
+      {/* Decorative sunlit ambient gradients */}
+      <div className="absolute top-0 right-1/4 w-96 h-96 bg-amber-300/15 rounded-full blur-3xl pointer-events-none" />
+      <div className="absolute bottom-0 left-1/4 w-96 h-96 bg-emerald-400/10 rounded-full blur-3xl pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Profile Card Header */}
-        <div className="rounded-3xl bg-[#0D131C] border border-sky-400/25 p-6 sm:p-10 shadow-2xl mb-12">
+        <div className="rounded-3xl bg-white border-2 border-emerald-900/10 p-6 sm:p-10 shadow-xl mb-12">
           <div className="flex flex-col md:flex-row items-center md:items-start justify-between gap-6 sm:gap-8">
             {/* Avatar & Bio */}
             <div className="flex flex-col sm:flex-row items-center sm:items-start gap-5 text-center sm:text-left">
               {/* Instagram Avatar with Gold/Emerald Ring */}
-              <div className="relative p-1 rounded-full bg-gradient-to-tr from-[#FACC15] via-emerald-400 to-[#1E5AA8] shadow-md shrink-0">
-                <div className="relative w-24 h-24 sm:w-28 sm:h-28 rounded-full overflow-hidden border-3 border-[#0D131C] bg-black">
+              <div className="relative p-1 rounded-full bg-gradient-to-tr from-[#FACC15] via-emerald-500 to-[#1E5AA8] shadow-md shrink-0">
+                <div className="relative w-24 h-24 sm:w-28 sm:h-28 rounded-full overflow-hidden border-3 border-white bg-[#FAF7F2]">
                   <Image
                     src="/images/cindy_founder_hero.jpg"
                     alt="FarmerCindy Official Profile"
@@ -125,44 +125,44 @@ export function InstagramSocialFeed() {
                     className="object-cover object-[50%_20%]"
                   />
                 </div>
-                <div className="absolute -bottom-1 -right-1 w-8 h-8 rounded-full bg-emerald-500 text-white flex items-center justify-center border-2 border-[#0D131C] shadow">
-                  <CheckCircle2 className="w-5 h-5 fill-emerald-500 text-white" />
+                <div className="absolute -bottom-1 -right-1 w-8 h-8 rounded-full bg-emerald-600 text-white flex items-center justify-center border-2 border-white shadow">
+                  <CheckCircle2 className="w-5 h-5 fill-emerald-600 text-white" />
                 </div>
               </div>
 
               {/* Handle & Credibility */}
               <div>
                 <div className="flex flex-wrap items-center justify-center sm:justify-start gap-2.5 mb-1.5">
-                  <h2 className="text-2xl sm:text-3xl text-white">
-                    <FarmerCindyBrand iconSize="lg" />
+                  <h2 className="text-2xl sm:text-3xl text-[#0F3D6E]">
+                    <FarmerCindyBrand iconSize="lg" textClassName="text-[#0F3D6E]" />
                   </h2>
-                  <span className="inline-flex items-center gap-1 px-3 py-0.5 rounded-full text-xs font-black uppercase tracking-wider bg-[#0F3D6E] text-sky-200 border border-sky-400/30">
+                  <span className="inline-flex items-center gap-1 px-3 py-0.5 rounded-full text-xs font-black uppercase tracking-wider bg-[#0F3D6E] text-white">
                     <Instagram className="w-3.5 h-3.5 text-[#FACC15]" />
                     @iamfarmercindy_
                   </span>
                 </div>
 
-                <p className="text-sm font-extrabold text-emerald-400 mb-2">
+                <p className="text-sm font-extrabold text-emerald-700 mb-2">
                   Author • Heirloom Farmer • 501(c)(3) Non-Profit Founder
                 </p>
 
-                <p className="text-xs sm:text-sm text-slate-300 max-w-xl leading-relaxed">
+                <p className="text-xs sm:text-sm text-slate-700 max-w-xl leading-relaxed">
                   "We are a registered 501(c)(3) Non-Profit organization. 100% of book and merchandise proceeds directly fund our heirloom farms and our heirloom community farm vision."
                 </p>
 
                 {/* Proof Pills */}
-                <div className="flex flex-wrap items-center justify-center sm:justify-start gap-2.5 mt-4 text-xs font-bold text-slate-200">
-                  <span className="px-3 py-1 rounded-full bg-[#06080A] border border-white/15 text-white">
-                    <strong className="text-[#FACC15]">3,685+</strong> Total Followers
+                <div className="flex flex-wrap items-center justify-center sm:justify-start gap-2.5 mt-4 text-xs font-bold text-[#0F2942]">
+                  <span className="px-3 py-1 rounded-full bg-[#FAF7F2] border border-amber-300 text-[#0F2942]">
+                    <strong className="text-[#B45309]">3,685+</strong> Total Followers
                   </span>
-                  <span className="px-3 py-1 rounded-full bg-[#06080A] border border-white/15 text-white">
-                    <strong className="text-sky-300">2,657</strong> TikTok (@farmercindy1)
+                  <span className="px-3 py-1 rounded-full bg-sky-50 border border-sky-200 text-[#0F3D6E]">
+                    <strong className="text-[#1E5AA8]">2,657</strong> TikTok (@farmercindy1)
                   </span>
-                  <span className="px-3 py-1 rounded-full bg-[#06080A] border border-white/15 text-white">
-                    <strong className="text-rose-300">1,028</strong> Instagram (@iamfarmercindy_)
+                  <span className="px-3 py-1 rounded-full bg-rose-50 border border-rose-200 text-rose-900">
+                    <strong className="text-rose-700">1,028</strong> Instagram (@iamfarmercindy_)
                   </span>
-                  <span className="px-3 py-1 rounded-full bg-[#0F3D6E]/60 border border-sky-400/30 text-sky-200">
-                    <strong className="text-emerald-400">Official</strong> 501(c)(3) Non-Profit
+                  <span className="px-3 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-900">
+                    <strong className="text-emerald-700">Official</strong> 501(c)(3) Non-Profit
                   </span>
                 </div>
               </div>
@@ -173,21 +173,21 @@ export function InstagramSocialFeed() {
               <button
                 type="button"
                 onClick={() => handleOpenExternal("https://www.instagram.com/iamfarmercindy_/")}
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-2xl bg-[#1E5AA8] hover:bg-[#2563EB] text-white font-extrabold text-sm shadow-lg transition-all duration-200 hover:-translate-y-0.5 border border-sky-400/40"
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-2xl bg-[#1E5AA8] hover:bg-[#0F3D6E] text-white font-extrabold text-sm shadow-lg transition-all duration-200 hover:-translate-y-0.5"
               >
                 <Instagram className="w-5 h-5 text-[#FACC15]" />
                 <span>Follow on Instagram</span>
                 <ExternalLink className="w-4 h-4 opacity-80" />
               </button>
-              <span className="text-[11px] text-slate-300 font-medium">
+              <span className="text-[11px] text-slate-600 font-semibold">
                 Official Social Channels • Opens Directly
               </span>
             </div>
           </div>
 
           {/* Story Highlights Bar */}
-          <div className="mt-8 pt-6 border-t border-white/10 flex items-center gap-4 sm:gap-6 overflow-x-auto pb-2 scrollbar-none">
-            <span className="text-xs font-black uppercase tracking-wider text-slate-300 shrink-0">
+          <div className="mt-8 pt-6 border-t border-slate-200 flex items-center gap-4 sm:gap-6 overflow-x-auto pb-2 scrollbar-none">
+            <span className="text-xs font-black uppercase tracking-wider text-slate-600 shrink-0">
               Story Highlights:
             </span>
             {highlights.map((h, i) => (
@@ -195,7 +195,7 @@ export function InstagramSocialFeed() {
                 key={i}
                 type="button"
                 onClick={() => handleOpenExternal("https://www.instagram.com/iamfarmercindy_/")}
-                className="flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#06080A] hover:bg-[#0F3D6E] border border-white/15 text-xs font-bold text-white transition shrink-0 group"
+                className="flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#FAF7F2] hover:bg-[#0F3D6E] hover:text-white border border-slate-200 text-xs font-bold text-[#0F2942] transition shrink-0 group"
               >
                 <h.Icon className={`w-3.5 h-3.5 ${h.color} group-hover:scale-110 transition-transform`} />
                 <span>{h.name}</span>
@@ -206,18 +206,18 @@ export function InstagramSocialFeed() {
 
         {/* Section Heading */}
         <div className="text-center max-w-2xl mx-auto mb-10">
-          <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-black uppercase tracking-wider bg-[#0F3D6E] text-sky-200 border border-sky-400/30 mb-3">
+          <div className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-black uppercase tracking-wider bg-[#0F3D6E] text-white mb-3 shadow-xs">
             <Instagram className="w-3.5 h-3.5 text-[#FACC15]" />
             <span>Live Social Stream</span>
           </div>
-          <h3 className="text-3xl sm:text-4xl font-heading font-black text-white flex flex-wrap items-center justify-center gap-x-2">
+          <h3 className="text-3xl sm:text-4xl font-heading font-black text-[#0F2942] flex flex-wrap items-center justify-center gap-x-2">
             <span>Inside</span>
-            <FarmerCindyBrand iconSize="lg" suffix="'s" className="text-3xl sm:text-4xl" />
-            <span className="text-[#FACC15]">Farm &amp; Reading Community</span>
+            <FarmerCindyBrand iconSize="lg" suffix="'s" textClassName="text-[#0F3D6E]" className="text-3xl sm:text-4xl" />
+            <span className="text-[#15803D]">Farm &amp; Reading Community</span>
           </h3>
-          <p className="mt-2 text-sm sm:text-base text-slate-300">
+          <p className="mt-2 text-sm sm:text-base text-slate-700 font-medium">
             Real snapshots, animated cartoon sneak-peeks, and heirloom gardening tips fresh from{" "}
-            <FarmerCindyBrand iconSize="xs" suffix="'s" className="text-sm sm:text-base mx-0.5" /> garden journal.
+            <FarmerCindyBrand iconSize="xs" suffix="'s" textClassName="text-[#0F3D6E]" className="text-sm sm:text-base mx-0.5" /> garden journal.
           </p>
         </div>
 
@@ -227,7 +227,7 @@ export function InstagramSocialFeed() {
             <article
               key={post.id}
               onClick={() => handleOpenExternal(post.postUrl)}
-              className="group cursor-pointer rounded-3xl bg-[#0D131C] border border-white/15 overflow-hidden shadow-xl hover:shadow-2xl hover:border-sky-400/40 transition-all duration-300 hover:-translate-y-1 flex flex-col"
+              className="group cursor-pointer rounded-3xl bg-white border-2 border-slate-200/90 overflow-hidden shadow-lg hover:shadow-2xl hover:border-[#1E5AA8] transition-all duration-300 hover:-translate-y-1 flex flex-col"
             >
               {/* Media Container with 1:1 Aspect Ratio */}
               <div className="relative aspect-square overflow-hidden bg-slate-900">
@@ -286,16 +286,16 @@ export function InstagramSocialFeed() {
               </div>
 
               {/* Caption Card Body */}
-              <div className="p-5 flex-1 flex flex-col justify-between bg-[#0D131C]">
-                <p className="text-xs sm:text-sm text-slate-200 leading-relaxed font-medium line-clamp-3">
+              <div className="p-5 flex-1 flex flex-col justify-between bg-white">
+                <p className="text-xs sm:text-sm text-slate-700 leading-relaxed font-medium line-clamp-3">
                   {post.caption}
                 </p>
 
-                <div className="mt-3 pt-3 border-t border-white/10 flex flex-wrap items-center gap-1.5">
+                <div className="mt-3 pt-3 border-t border-slate-100 flex flex-wrap items-center gap-1.5">
                   {post.tags.map((tag, idx) => (
                     <span
                       key={idx}
-                      className="text-[11px] font-bold text-emerald-400 hover:underline"
+                      className="text-[11px] font-bold text-emerald-700 hover:underline"
                     >
                       {tag}
                     </span>
@@ -308,8 +308,8 @@ export function InstagramSocialFeed() {
 
         {/* Bottom Conversion Strip */}
         <div className="mt-12 text-center">
-          <div className="inline-flex flex-col sm:flex-row items-center gap-4 p-4 sm:p-5 rounded-2xl bg-[#0D131C] border border-sky-400/25 shadow-lg max-w-3xl mx-auto">
-            <span className="text-sm font-extrabold text-white">
+          <div className="inline-flex flex-col sm:flex-row items-center gap-4 p-4 sm:p-5 rounded-2xl bg-white border-2 border-emerald-900/10 shadow-lg max-w-3xl mx-auto">
+            <span className="text-sm font-extrabold text-[#0F2942]">
               Follow &amp; tag us on Instagram &amp; TikTok!
             </span>
             <div className="flex flex-wrap items-center justify-center gap-2.5 shrink-0">

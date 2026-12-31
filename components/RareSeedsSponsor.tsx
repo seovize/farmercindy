@@ -8,10 +8,10 @@ export function RareSeedsSponsor() {
   return (
     <section
       id="seed-sponsor"
-      className="py-16 bg-[#06080A] border-t border-white/10 scroll-mt-20"
+      className="py-16 bg-[#0F3D6E] border-t-4 border-[#15803D] scroll-mt-20"
     >
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="rounded-4xl bg-gradient-to-br from-[#0B2218] via-[#0F3D6E]/70 to-[#09131C] border-2 border-emerald-400/35 p-6 sm:p-10 lg:p-12 shadow-2xl">
+        <div className="rounded-4xl bg-gradient-to-br from-[#0B2545] via-[#0F3D6E] to-[#0B4A38] border-2 border-emerald-300/40 p-6 sm:p-10 lg:p-12 shadow-2xl">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             {/* Left: Baker Creek Heirloom Seeds / RareSeeds.com Animated Promo + Brand Lockup */}
             <div className="lg:col-span-5 flex flex-col items-center text-center p-5 sm:p-6 rounded-3xl bg-[#FDFBF7] text-slate-900 shadow-xl border-2 border-emerald-500/40">

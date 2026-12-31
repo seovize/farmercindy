@@ -154,9 +154,9 @@ export function MultiRetailerRow({
       </div>
 
       {/* Secondary Retailers Bar: Clean, uncluttered, horizontal pills */}
-      <div className="mt-4 pt-3 border-t border-white/15">
+      <div className="mt-4 pt-3 border-t border-slate-300/60">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5">
-          <span className="text-xs font-bold text-slate-200 uppercase tracking-wide">
+          <span className="text-xs font-extrabold text-[#0F2942] uppercase tracking-wide">
             Also Available At:
           </span>
 
@@ -166,7 +166,7 @@ export function MultiRetailerRow({
                 key={ret.name}
                 type="button"
                 onClick={(e) => handleRetailerClick(e, ret.name, ret.url)}
-                className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-extrabold text-slate-800 bg-white border border-white/30 shadow-sm transition-all duration-200 hover:shadow hover:-translate-y-0.5 active:translate-y-0 ${ret.hoverClass}`}
+                className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-extrabold text-slate-800 bg-white border border-slate-300 shadow-sm transition-all duration-200 hover:shadow hover:-translate-y-0.5 active:translate-y-0 ${ret.hoverClass}`}
               >
                 <ret.icon className="w-3.5 h-3.5 opacity-80 shrink-0" />
                 <span>{ret.name}</span>
@@ -178,15 +178,15 @@ export function MultiRetailerRow({
       </div>
 
       {/* COPPA Child Safety & 501(c)(3) Reassurance */}
-      <div className="mt-3 flex flex-wrap items-center justify-center gap-x-3 gap-y-1 text-[11px] text-slate-300 text-center">
-        <span className="inline-flex items-center gap-1 text-emerald-300 font-semibold">
-          <ShieldCheck className="w-3.5 h-3.5 text-emerald-400 shrink-0" />
+      <div className="mt-3 flex flex-wrap items-center justify-center gap-x-3 gap-y-1 text-[11px] text-slate-700 text-center">
+        <span className="inline-flex items-center gap-1 text-emerald-800 font-bold">
+          <ShieldCheck className="w-3.5 h-3.5 text-emerald-700 shrink-0" />
           Direct Official Retailer Links
         </span>
-        <span className="text-white/30">•</span>
+        <span className="text-slate-400">•</span>
         <span>100% of profits fund youth agricultural education &amp; community farm mission</span>
-        <span className="text-white/30">•</span>
-        <span className="text-sky-300 font-bold">ASIN: {asin}</span>
+        <span className="text-slate-400">•</span>
+        <span className="text-[#0F3D6E] font-extrabold">ASIN: {asin}</span>
       </div>
     </div>
   );

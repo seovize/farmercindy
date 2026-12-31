@@ -5,9 +5,9 @@ import { FarmerCindyBrand } from "@/components/FarmerCindyBrand";
 
 export function Footer() {
   return (
-    <footer className="bg-[#050709] text-slate-300 pt-16 pb-12 border-t-4 border-[#1E5AA8] relative z-20">
+    <footer className="bg-[#0B2545] text-slate-200 pt-16 pb-12 border-t-4 border-[#15803D] relative z-20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-white/10">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-white/15">
           {/* Brand & Non-Profit Mission */}
           <div className="lg:col-span-1">
             <div className="flex items-center gap-3 mb-4">
@@ -23,7 +23,7 @@ export function Footer() {
                 </div>
               </div>
             </div>
-            <p className="text-xs text-slate-400 leading-relaxed">
+            <p className="text-xs text-sky-100/85 leading-relaxed">
               <FarmerCindyBrand iconSize="xs" suffix=", Inc." className="text-xs mr-1" /> is a registered 501(c)(3) educational non-profit organization dedicated to teaching children, families, and communities about heirloom agriculture, nutrition, and community gardens.
             </p>
             <div className="mt-4 inline-flex items-center gap-2 px-3 py-1.5 rounded-xl bg-[#0B1524] border border-sky-400/25 text-[11px] font-bold text-[#FACC15]">
@@ -108,7 +108,7 @@ export function Footer() {
               <ShieldCheck className="w-4 h-4 text-emerald-400" />
               <span>COPPA Child Safety</span>
             </h4>
-            <p className="text-xs text-slate-400 leading-relaxed">
+            <p className="text-xs text-sky-100/85 leading-relaxed">
               This site adheres to the Children&apos;s Online Privacy Protection Act (COPPA). We do not collect personal information from children under 13.
             </p>
             <div className="mt-4 p-3 rounded-xl bg-[#0B1524] border border-sky-400/20 text-[11px] text-slate-300">

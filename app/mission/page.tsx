@@ -44,11 +44,11 @@ export default function MissionPage() {
   ];
 
   return (
-    <div className="relative overflow-hidden paper-canvas py-12 md:py-20 bg-[#06080A] text-slate-100">
+    <div className="relative overflow-hidden paper-canvas py-12 md:py-20 bg-[#FFFDF7] text-[#0F2942]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Header */}
         <div className="text-center max-w-3xl mx-auto mb-16 md:mb-20">
-          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-black uppercase tracking-wider bg-[#0F3D6E] text-[#FACC15] border border-sky-400/30 mb-4 shadow-sm">
+          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-black uppercase tracking-wider bg-[#0F3D6E] text-[#FACC15] mb-4 shadow-sm">
             <Heart className="w-4 h-4 fill-rose-400 text-rose-400" />
             <span className="inline-flex items-center gap-1.5">
               <FarmerCindyBrand iconSize="xs" suffix=", Inc." className="text-xs" />
@@ -60,7 +60,7 @@ export default function MissionPage() {
             lines={["Planting Seeds of", "Heirloom Literacy & Living Soil"]}
             className="text-4xl sm:text-5xl md:text-6xl leading-[1.12]"
           />
-          <p className="mt-5 text-base sm:text-lg md:text-xl text-slate-300 font-medium leading-relaxed max-w-2xl mx-auto">
+          <p className="mt-5 text-base sm:text-lg md:text-xl text-slate-700 font-medium leading-relaxed max-w-2xl mx-auto">
             Our mission is cultivating an heirloom farming community dedicated to growing wholesome food from living soil, teaching families agricultural literacy, and building our community farm.
           </p>
         </div>

@@ -5,37 +5,37 @@
 :root {
   --font-heading: 'Playfair Display', 'Poppins', Georgia, serif;
   --font-body: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
-  --color-obsidian-base: #06080A;
-  --color-obsidian-card: #0D1117;
+  --color-sunlit-base: #FFFDF7;
+  --color-sunlit-card: #FAF7F2;
   --color-book-blue: #0F3D6E;
-  --color-book-sky: #38BDF8;
-  --color-produce-emerald: #22C55E;
-  --color-produce-ruby: #F43F5E;
+  --color-book-sky: #1E5AA8;
+  --color-produce-emerald: #15803D;
+  --color-produce-ruby: #E11D48;
   --color-harvest-gold: #FACC15;
 }
 
 body {
-  background-color: var(--color-obsidian-base);
-  color: #F1F5F9;
+  background-color: var(--color-sunlit-base);
+  color: #0F2942;
   font-family: var(--font-body);
   overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-/* Custom Scrollbar for Dramatic Black & Vibrant Produce Aesthetic */
+/* Custom Scrollbar for Sunlit Storybook & Vibrant Produce Aesthetic */
 ::-webkit-scrollbar {
   width: 10px;
 }
 ::-webkit-scrollbar-track {
-  background: #06080A;
+  background: #FAF7F2;
 }
 ::-webkit-scrollbar-thumb {
   background: #1E5AA8;
   border-radius: 5px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #22C55E;
+  background: #15803D;
 }
 
 /* Accessible Focus Ring */
@@ -53,14 +53,14 @@ input, textarea {
   caret-color: #FACC15;
 }
 
-/* Dramatic Black Canvas with Subtle Book-Blue & Produce Ambient Glow */
+/* Sunlit Storybook Cream Canvas with Subtle Meadow & Sky Ambient Glow */
 .paper-canvas,
 .paper-pattern {
-  background-color: #06080A;
-  background-image: 
-    radial-gradient(ellipse at 15% 10%, rgba(30, 90, 168, 0.16) 0%, transparent 45%),
-    radial-gradient(ellipse at 85% 20%, rgba(34, 197, 94, 0.08) 0%, transparent 40%),
-    radial-gradient(ellipse at 50% 85%, rgba(244, 63, 94, 0.08) 0%, transparent 50%);
+  background-color: #FFFDF7;
+  background-image:
+    radial-gradient(ellipse at 12% 8%, rgba(250, 204, 21, 0.14) 0%, transparent 45%),
+    radial-gradient(ellipse at 88% 18%, rgba(21, 128, 61, 0.08) 0%, transparent 42%),
+    radial-gradient(ellipse at 50% 88%, rgba(30, 90, 168, 0.07) 0%, transparent 50%);
   background-attachment: fixed;
 }
 

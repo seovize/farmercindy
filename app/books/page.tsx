@@ -16,11 +16,11 @@ export const metadata = {
 
 export default function BooksPage() {
   return (
-    <div className="relative overflow-hidden paper-canvas py-12 md:py-20 bg-[#06080A] text-slate-100">
+    <div className="relative overflow-hidden paper-canvas py-12 md:py-20 bg-[#FFFDF7] text-[#0F2942]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Editorial Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-16 md:mb-20">
-          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-black uppercase tracking-wider bg-[#0F3D6E] text-[#FACC15] border border-sky-400/30 shadow-sm mb-4">
+          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-black uppercase tracking-wider bg-[#0F3D6E] text-[#FACC15] shadow-sm mb-4">
             <BookOpen className="w-4 h-4 text-[#FACC15]" />
             <span>Official Author Catalog • Volumes 1 &amp; 2</span>
           </div>
@@ -29,9 +29,9 @@ export default function BooksPage() {
             lines={["Stories of Living Soil,", "Heirloom Seeds & Community"]}
             className="text-4xl sm:text-5xl md:text-6xl leading-[1.12]"
           />
-          <p className="mt-5 text-base sm:text-lg md:text-xl text-slate-300 font-medium leading-relaxed max-w-2xl mx-auto">
+          <p className="mt-5 text-base sm:text-lg md:text-xl text-slate-700 font-medium leading-relaxed max-w-2xl mx-auto">
             Richly illustrated 8.5&quot; × 11&quot; picture books by{" "}
-            <FarmerCindyBrand iconSize="sm" className="text-xl align-middle mx-1" />{" "}
+            <FarmerCindyBrand iconSize="sm" textClassName="text-[#0F3D6E]" className="text-xl align-middle mx-1" />{" "}
             that support our 501(c)(3) heirloom farming community mission.
           </p>
 

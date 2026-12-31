@@ -56,7 +56,7 @@ export function ActivityKitLeadMagnet() {
   };
 
   return (
-    <div className="relative overflow-hidden rounded-4xl bg-gradient-to-br from-[#0B1524] via-[#0F243E] to-[#08101A] p-8 md:p-12 border-2 border-sky-400/30 shadow-2xl my-14 text-white">
+    <div className="relative overflow-hidden rounded-4xl bg-gradient-to-br from-[#0F3D6E] via-[#1E5AA8] to-[#0B2545] p-8 md:p-12 border-2 border-emerald-400/50 shadow-2xl my-14 text-white">
       {/* Decorative Farm Elements */}
       <div className="absolute -top-10 -right-10 w-44 h-44 rounded-full bg-emerald-500/15 blur-2xl pointer-events-none" />
       <div className="absolute -bottom-10 -left-10 w-44 h-44 rounded-full bg-sky-500/15 blur-2xl pointer-events-none" />

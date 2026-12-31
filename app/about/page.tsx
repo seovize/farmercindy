@@ -77,41 +77,41 @@ export default function AboutPage() {
 
   const galleryPhotos = [
     {
-      src: "/images/client_media/1000436572.jpg",
-      caption: "Farmer Cindy in the Field",
-      tag: "Founder & Author",
+      src: "/images/cindy_founder_hero.jpg",
+      caption: "Cindy Clarke-Jones — Founder & Author",
+      tag: "Official Portrait",
     },
     {
-      src: "/images/generated/heirloom_harvest_basket.jpg",
-      caption: "Fresh Heirloom Produce Harvest",
-      tag: "Living Produce",
+      src: "/images/cindy_founder_wrap.jpg",
+      caption: "FarmerCindy — Community Leader",
+      tag: "Storybook Visionary",
     },
     {
-      src: "/images/generated/community_harvest_solidarity.jpg",
-      caption: "Sharing Farm Harvests & Education",
-      tag: "Community Solidarity",
+      src: "/images/cindy_founder_garden.jpg",
+      caption: "Heirloom Seed & Garden Advocate",
+      tag: "Living Soil Mission",
     },
     {
-      src: "/images/generated/heirloom_seedlings_living_soil.jpg",
-      caption: "Heirloom Seedlings & Living Soil",
-      tag: "Heritage Stewardship",
+      src: "/images/cindy_founder_coral.jpg",
+      caption: "Inspiring Young Readers Worldwide",
+      tag: "501(c)(3) Founder",
     },
   ];
 
   return (
-    <div className="relative overflow-hidden paper-canvas py-12 md:py-20 bg-[#06080A] text-slate-100">
+    <div className="relative overflow-hidden paper-canvas py-12 md:py-20 bg-[#FFFDF7] text-[#0F2942]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Header */}
         <div className="text-center max-w-3xl mx-auto mb-16 md:mb-20">
-          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-black uppercase tracking-wider bg-[#0F3D6E] text-[#FACC15] border border-sky-400/30 mb-4 shadow-sm">
+          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-black uppercase tracking-wider bg-[#0F3D6E] text-[#FACC15] shadow-sm mb-4">
             <Sprout className="w-4 h-4 text-emerald-400" />
             <span>Heirloom Farmer, Author &amp; 501(c)(3) Founder</span>
           </div>
-          <h1 className="text-4xl sm:text-5xl md:text-6xl font-heading font-black text-white tracking-tight leading-[1.15] flex flex-wrap items-center justify-center gap-x-3">
+          <h1 className="text-4xl sm:text-5xl md:text-6xl font-heading font-black text-[#0F2942] tracking-tight leading-[1.15] flex flex-wrap items-center justify-center gap-x-3">
             <span>Meet</span>
-            <FarmerCindyBrand iconSize="xl" />
+            <FarmerCindyBrand iconSize="xl" textClassName="text-[#0F3D6E]" />
           </h1>
-          <p className="mt-5 text-base sm:text-lg md:text-xl text-slate-300 font-medium leading-relaxed max-w-2xl mx-auto">
+          <p className="mt-5 text-base sm:text-lg md:text-xl text-slate-700 font-medium leading-relaxed max-w-2xl mx-auto">
             Author, heirloom farmer, and 501(c)(3) founder raising funding through picture books and community support to build our heirloom farming vision.
           </p>
         </div>
@@ -120,8 +120,8 @@ export default function AboutPage() {
         <section className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center mb-20 max-w-5xl mx-auto">
           {/* Visual Avatar Card */}
           <div className="lg:col-span-5 text-center">
-            <div className="relative mx-auto max-w-sm rounded-4xl bg-[#0D131C] p-6 border border-sky-400/30 shadow-2xl">
-              <div className="relative aspect-[4/5] rounded-3xl overflow-hidden shadow-lg border-2 border-[#FACC15]/50">
+            <div className="relative mx-auto max-w-sm rounded-4xl bg-white p-6 border-2 border-emerald-900/10 shadow-xl">
+              <div className="relative aspect-[4/5] rounded-3xl overflow-hidden shadow-lg border-2 border-[#FACC15]">
                 <Image
                   src="/images/cindy_founder_hero.jpg"
                   alt="FarmerCindy Official Portrait - Author & Founder"
@@ -133,20 +133,20 @@ export default function AboutPage() {
               </div>
 
               <div className="mt-6 text-center">
-                <h3 className="text-2xl font-black text-white">
-                  <FarmerCindyBrand iconSize="md" />
+                <h3 className="text-2xl font-black text-[#0F3D6E]">
+                  <FarmerCindyBrand iconSize="md" textClassName="text-[#0F3D6E]" />
                 </h3>
-                <div className="text-xs font-black uppercase tracking-wider text-emerald-400 flex flex-wrap items-center justify-center gap-x-1.5 gap-y-1 mt-1.5">
+                <div className="text-xs font-black uppercase tracking-wider text-emerald-700 flex flex-wrap items-center justify-center gap-x-1.5 gap-y-1 mt-1.5">
                   <span>Heirloom Farmer &amp; Author</span>
                   <span>•</span>
-                  <FarmerCindyBrand iconSize="xs" suffix=", Inc." className="text-xs" />
+                  <FarmerCindyBrand iconSize="xs" suffix=", Inc." textClassName="text-[#0F3D6E]" className="text-xs" />
                 </div>
-                <p className="mt-2 text-xs text-slate-300">
+                <p className="mt-2 text-xs text-slate-600">
                   Author of <em>FarmerCindy Finds a Farm</em> and <em>What's Happening to Our Farming Community?</em>
                 </p>
 
-                <div className="mt-4 pt-3 border-t border-white/10 flex items-center justify-center gap-2 text-xs font-bold text-sky-300">
-                  <Sprout className="w-3.5 h-3.5 text-emerald-400" />
+                <div className="mt-4 pt-3 border-t border-slate-200 flex items-center justify-center gap-2 text-xs font-bold text-[#0F3D6E]">
+                  <Sprout className="w-3.5 h-3.5 text-emerald-600" />
                   <span>Supporting 501(c)(3) Heirloom Farming Outreach</span>
                 </div>
               </div>
@@ -154,25 +154,25 @@ export default function AboutPage() {
           </div>
 
           {/* Biography Content */}
-          <div className="lg:col-span-7 space-y-4 text-base text-slate-300 leading-relaxed">
-            <span className="text-xs font-black uppercase tracking-wider text-sky-200 bg-[#0F3D6E] px-3.5 py-1 rounded-full border border-sky-400/30">
+          <div className="lg:col-span-7 space-y-4 text-base text-slate-700 leading-relaxed">
+            <span className="text-xs font-black uppercase tracking-wider text-emerald-900 bg-emerald-100 px-3.5 py-1 rounded-full border border-emerald-300">
               The Living Mission
             </span>
 
-            <h2 className="text-2xl sm:text-3xl md:text-4xl font-heading font-black text-white leading-tight">
+            <h2 className="text-2xl sm:text-3xl md:text-4xl font-heading font-black text-[#0F2942] leading-tight">
               Cultivating Real Food &amp; Community Solidarity
             </h2>
 
             <p>
-              <FarmerCindyBrand iconSize="xs" className="text-base mr-1" /> believes that wholesome, nutrient-dense food grown from living soil is a birthright, not a luxury. Having observed how disconnected our modern world has become from the earth, she set out to build an heirloom farming community where neighbors come together to plant heritage crops and share harvest abundance freely.
+              <FarmerCindyBrand iconSize="xs" textClassName="text-[#0F3D6E]" className="text-base mr-1" /> believes that wholesome, nutrient-dense food grown from living soil is a birthright, not a luxury. Having observed how disconnected our modern world has become from the earth, she set out to build an heirloom farming community where neighbors come together to plant heritage crops and share harvest abundance freely.
             </p>
 
-            <blockquote className="my-6 p-5 rounded-2xl border border-[#FACC15]/35 bg-[#0D131C] text-sky-100 font-heading text-lg sm:text-xl italic font-bold leading-relaxed">
+            <blockquote className="my-6 p-5 rounded-2xl border-2 border-amber-300 bg-[#FAF7F2] text-[#0F3D6E] font-heading text-lg sm:text-xl italic font-bold leading-relaxed shadow-sm">
               "When you build a community around living soil and heirloom seeds, you don't just grow fresh food, you nurture healthy families and restore human connection to the land."
             </blockquote>
 
             <p>
-              Through her 501(c)(3) non-profit, <FarmerCindyBrand iconSize="xs" suffix=", Inc." className="text-base mx-0.5" />, Cindy channels book proceeds and public support directly into organic seeds, cedar raised garden beds, and our future community farm.
+              Through her 501(c)(3) non-profit, <FarmerCindyBrand iconSize="xs" suffix=", Inc." textClassName="text-[#0F3D6E]" className="text-base mx-0.5" />, Cindy channels book proceeds and public support directly into organic seeds, cedar raised garden beds, and our future community farm.
             </p>
 
             <div className="pt-2 flex flex-wrap gap-3">
@@ -195,37 +195,37 @@ export default function AboutPage() {
           </div>
         </section>
 
-        {/* Authentic Farm & Field Gallery */}
+        {/* Founder Portrait Gallery (All 4 Approved Portraits) */}
         <section className="max-w-5xl mx-auto mb-20">
           <div className="text-center mb-10">
-            <span className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-black uppercase tracking-wider bg-[#0F3D6E] text-[#FACC15] border border-sky-400/30 mb-2">
+            <span className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-black uppercase tracking-wider bg-[#0F3D6E] text-[#FACC15] shadow-xs mb-2">
               <Sun className="w-4 h-4 text-[#FACC15]" />
-              <span>Real Earth &amp; Real Produce</span>
+              <span>Founder Portrait Gallery</span>
             </span>
-            <h3 className="text-2xl sm:text-3xl font-heading font-black text-white">
-              Life in the Garden &amp; On the Land
+            <h3 className="text-2xl sm:text-3xl font-heading font-black text-[#0F2942]">
+              The Heart Behind <FarmerCindyBrand iconSize="md" textClassName="text-[#0F3D6E]" className="mx-1" />
             </h3>
-            <p className="text-xs sm:text-sm text-slate-300 mt-1 max-w-xl mx-auto">
-              Behind every book and every page is genuine devotion to heirloom crops, healthy soil, and community sharing.
+            <p className="text-xs sm:text-sm text-slate-600 mt-1 max-w-xl mx-auto">
+              Dedicated to heirloom seeds, healthy living soil, and inspiring children across the nation.
             </p>
           </div>
 
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6">
             {galleryPhotos.map((photo, i) => (
               <div
                 key={i}
-                className="group relative rounded-3xl overflow-hidden border-2 border-stone-200/90 shadow-sm aspect-[4/5] bg-slate-900"
+                className="group relative rounded-3xl overflow-hidden border-2 border-emerald-900/15 shadow-lg aspect-[4/5] bg-[#FAF7F2]"
               >
                 <Image
                   src={photo.src}
                   alt={photo.caption}
                   fill
                   sizes="(max-width: 768px) 50vw, 25vw"
-                  className="object-cover group-hover:scale-105 transition-transform duration-500"
+                  className="object-cover object-[50%_20%] group-hover:scale-105 transition-transform duration-500"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-85" />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-90" />
                 <div className="absolute bottom-3 left-3 right-3 text-white">
-                  <span className="text-[10px] font-black uppercase tracking-wider text-[#DDA15E] block">
+                  <span className="text-[10px] font-black uppercase tracking-wider text-[#FACC15] block">
                     {photo.tag}
                   </span>
                   <span className="text-xs font-bold leading-tight line-clamp-1">
@@ -240,11 +240,11 @@ export default function AboutPage() {
         {/* Author Q&A Accordion */}
         <section className="max-w-4xl mx-auto mb-20">
           <div className="text-center mb-10">
-            <div className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-black uppercase tracking-wider bg-[#0F3D6E] text-[#FACC15] border border-sky-400/30 mb-2">
+            <div className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-black uppercase tracking-wider bg-[#0F3D6E] text-[#FACC15] mb-2">
               <HelpCircle className="w-4 h-4 text-[#FACC15]" />
               <span>Common Questions</span>
             </div>
-            <h3 className="text-2xl sm:text-3xl font-heading font-black text-white">
+            <h3 className="text-2xl sm:text-3xl font-heading font-black text-[#0F2942]">
               Frequently Asked About FarmerCindy's Mission
             </h3>
           </div>

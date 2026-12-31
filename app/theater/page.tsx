@@ -52,7 +52,7 @@ export default function TheaterPage() {
   ];
 
   return (
-    <div className="relative overflow-hidden paper-canvas py-12 md:py-20 bg-[#06080A] text-slate-100">
+    <div className="relative overflow-hidden py-12 md:py-20 bg-[#0B2545] text-slate-100">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Header */}
         <div className="text-center max-w-3xl mx-auto mb-12 md:mb-16">

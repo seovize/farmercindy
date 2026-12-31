@@ -15,20 +15,20 @@ import { Rainbow3DHeading } from "@/components/Rainbow3DHeading";
 
 export default function HomePage() {
   return (
-    <div className="relative overflow-hidden bg-[#06080A] text-slate-100">
+    <div className="relative overflow-hidden bg-[#FFFDF7] text-[#0F2942]">
       {/* =========================================================================
-          1. DRAMATIC BLACK + VIBRANT PRODUCE HERO
+          1. MOVING COMMUNITY FARM VIDEO HERO
          ========================================================================= */}
       <CinematicHero />
 
       {/* =========================================================================
-          2. VIBRANT PRODUCE & LIVING FOLIAGE SHOWCASE ON BLACK CANVAS
+          2. VIBRANT PRODUCE & LIVING FOLIAGE SHOWCASE ON SUNLIT CREAM CANVAS
          ========================================================================= */}
-      <section className="py-16 md:py-24 bg-[#06080A] border-t border-white/10">
+      <section className="py-16 md:py-24 bg-[#FFFDF7] text-[#0F2942] border-t border-emerald-900/10">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl mx-auto text-center mb-14">
-            <span className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full text-xs font-black uppercase tracking-wider text-emerald-300 bg-[#0F3D6E]/60 border border-sky-400/30 mb-3">
-              <Sprout className="w-3.5 h-3.5 text-emerald-400" />
+            <span className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-black uppercase tracking-wider text-emerald-900 bg-emerald-100 border border-emerald-300 mb-3 shadow-xs">
+              <Sprout className="w-3.5 h-3.5 text-emerald-700" />
               <span>Our Heirloom Farming Mission</span>
             </span>
             <Rainbow3DHeading
@@ -36,14 +36,14 @@ export default function HomePage() {
               lines={["Heirloom Farming Vision", "Funded by Books & Community"]}
               className="text-3xl sm:text-4xl md:text-5xl leading-tight"
             />
-            <p className="mt-4 text-base sm:text-lg text-slate-300 font-medium leading-relaxed">
-              <FarmerCindyBrand iconSize="sm" className="text-lg sm:text-xl mx-0.5" /> is a 501(c)(3) educational mission using children&apos;s picture books, animated stories, and community donations to build our future heirloom farm.
+            <p className="mt-4 text-base sm:text-lg text-slate-700 font-medium leading-relaxed">
+              <FarmerCindyBrand iconSize="sm" textClassName="text-[#0F3D6E]" className="text-lg sm:text-xl mx-0.5" /> is a 501(c)(3) educational mission using children&apos;s picture books, animated stories, and community donations to build our future heirloom farm.
             </p>
           </div>
 
           {/* 4-Photo Vibrant Produce & Community Harvest Grid */}
           <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-6 mb-14">
-            <div className="group relative aspect-[16/10] rounded-3xl overflow-hidden shadow-2xl border border-white/15 bg-black">
+            <div className="group relative aspect-[16/10] rounded-3xl overflow-hidden shadow-xl border-2 border-emerald-900/10 bg-[#0B2545]">
               <Image
                 src="/images/generated/vibrant_foliage_harvest_black.jpg"
                 alt="Vibrant rainbow Swiss chard, emerald basil, red strawberries, carrots, and cherry tomatoes against a dramatic black background"
@@ -65,7 +65,7 @@ export default function HomePage() {
               </div>
             </div>
 
-            <div className="group relative aspect-[16/10] rounded-3xl overflow-hidden shadow-2xl border border-white/15 bg-black">
+            <div className="group relative aspect-[16/10] rounded-3xl overflow-hidden shadow-xl border-2 border-emerald-900/10 bg-[#0B2545]">
               <Image
                 src="/images/generated/vibrant_cherries_strawberries_black.jpg"
                 alt="Glossy ruby-red cherries and ripe strawberries surrounded by lush green foliage on a black background"
@@ -87,7 +87,7 @@ export default function HomePage() {
               </div>
             </div>
 
-            <div className="group relative aspect-[16/10] rounded-3xl overflow-hidden shadow-2xl border border-white/15 bg-black">
+            <div className="group relative aspect-[16/10] rounded-3xl overflow-hidden shadow-xl border-2 border-emerald-900/10 bg-[#0B2545]">
               <Image
                 src="/images/generated/heirloom_harvest_basket.jpg"
                 alt="Wooden basket overflowing with fresh heirloom tomatoes, strawberries, and swiss chard"
@@ -109,7 +109,7 @@ export default function HomePage() {
               </div>
             </div>
 
-            <div className="group relative aspect-[16/10] rounded-3xl overflow-hidden shadow-2xl border border-white/15 bg-black">
+            <div className="group relative aspect-[16/10] rounded-3xl overflow-hidden shadow-xl border-2 border-emerald-900/10 bg-[#0B2545]">
               <Image
                 src="/images/generated/community_harvest_solidarity.jpg"
                 alt="Community neighbors working together toward our heirloom farming vision"
@@ -189,12 +189,12 @@ export default function HomePage() {
       </section>
 
       {/* =========================================================================
-          3. CARTOON THEATER (Immediately After Produce, Auto-Playing on View)
+          3. CARTOON THEATER (Storybook Navy Cinema Section)
          ========================================================================= */}
-      <section id="video-theater" className="py-20 bg-[#090D14] border-t border-white/10 scroll-mt-20">
+      <section id="video-theater" className="py-20 bg-[#0B2545] text-white border-t-4 border-[#15803D] scroll-mt-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-2xl mx-auto mb-10">
-            <span className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full text-xs font-black uppercase tracking-wider text-sky-300 bg-[#0F3D6E] border border-sky-400/30 mb-3 shadow-sm">
+            <span className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full text-xs font-black uppercase tracking-wider text-sky-200 bg-[#0F3D6E] border border-sky-400/40 mb-3 shadow-sm">
               <Film className="w-3.5 h-3.5 text-[#FACC15]" />
               <span>Animated Story Theater</span>
             </span>
@@ -203,7 +203,7 @@ export default function HomePage() {
               <FarmerCindyBrand iconSize="lg" suffix="'s" className="text-3xl sm:text-4xl" />
               <Rainbow3DHeading as="span" lines={["Animated Cartoons"]} />
             </h2>
-            <p className="mt-2 text-sm sm:text-base text-slate-300">
+            <p className="mt-2 text-sm sm:text-base text-sky-100/90">
               Watch <FarmerCindyBrand iconSize="xs" suffix="'s" className="text-base mx-0.5" /> official animated adventures for Book 1 &amp; Book 2, and see how community teamwork turns seeds into flourishing gardens.
             </p>
           </div>
@@ -213,19 +213,19 @@ export default function HomePage() {
       </section>
 
       {/* =========================================================================
-          4. OFFICIAL BOOKS CATALOG (Directly Beneath the Videos)
+          4. OFFICIAL BOOKS CATALOG (Warm Sunlit Cream Paper Section)
          ========================================================================= */}
-      <section id="books-catalog" className="py-20 bg-[#06080A] border-t border-white/10 scroll-mt-20">
+      <section id="books-catalog" className="py-20 bg-[#FAF7F2] text-[#0F2942] border-t border-amber-900/10 scroll-mt-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-3xl mx-auto mb-14">
             <div className="flex flex-wrap items-center justify-center gap-2 mb-3">
-              <span className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full text-xs font-black uppercase tracking-wider text-sky-300 bg-[#0F3D6E] border border-sky-400/30">
+              <span className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-black uppercase tracking-wider text-white bg-[#0F3D6E] shadow-xs">
                 <BookOpen className="w-3.5 h-3.5 text-[#FACC15]" />
                 <span>The Official Picture Books</span>
               </span>
-              <span className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full text-xs font-black uppercase tracking-wider text-emerald-200 bg-[#0B2218] border border-emerald-400/40">
-                <Sprout className="w-3.5 h-3.5 text-emerald-400" />
-                <span>Holiday Gift Ready • 1 Free Baker Creek Seed Packet</span>
+              <span className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-black uppercase tracking-wider text-emerald-900 bg-emerald-100 border border-emerald-300 shadow-xs">
+                <Sprout className="w-3.5 h-3.5 text-emerald-700" />
+                <span>1 Free Baker Creek Seed Packet</span>
               </span>
             </div>
             <Rainbow3DHeading
@@ -233,8 +233,8 @@ export default function HomePage() {
               lines={["Two Colorful Stories of", "Seeds, Soil & Community"]}
               className="text-3xl sm:text-4xl md:text-5xl leading-tight"
             />
-            <p className="mt-4 text-base sm:text-lg text-slate-300 font-medium leading-relaxed">
-              Written by <FarmerCindyBrand iconSize="sm" className="text-lg sm:text-xl mx-0.5" /> to inspire curious minds with vibrant illustrations, living soil, and the joy of community farming.
+            <p className="mt-4 text-base sm:text-lg text-slate-700 font-medium leading-relaxed">
+              Written by <FarmerCindyBrand iconSize="sm" textClassName="text-[#0F3D6E]" className="text-lg sm:text-xl mx-0.5" /> to inspire curious minds with vibrant illustrations, living soil, and the joy of community farming.
             </p>
           </div>
 
@@ -307,9 +307,9 @@ export default function HomePage() {
       <InstagramSocialFeed />
 
       {/* =========================================================================
-          6. WORKING COMMUNITY GIVING MODULE
+          6. WORKING COMMUNITY GIVING MODULE (Storybook Navy Band)
          ========================================================================= */}
-      <section id="giving-section" className="py-20 bg-[#06080A] border-t border-white/10 scroll-mt-20">
+      <section id="giving-section" className="py-20 bg-[#0B2545] text-white border-t-4 border-[#15803D] scroll-mt-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-3xl mx-auto mb-12">
             <span className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full text-xs font-black uppercase tracking-wider text-black bg-[#FACC15] mb-3">
@@ -320,7 +320,7 @@ export default function HomePage() {
               <span>Plant Seeds with</span>
               <FarmerCindyBrand iconSize="xl" />
             </h2>
-            <p className="mt-3 text-base text-slate-300 font-medium">
+            <p className="mt-3 text-base text-sky-100/90 font-medium">
               Every tax-deductible contribution helps fund <FarmerCindyBrand iconSize="xs" suffix=", Inc.'s" className="text-base mx-0.5" /> 501(c)(3) educational outreach and future heirloom community farm vision.
             </p>
           </div>

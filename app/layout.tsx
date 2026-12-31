@@ -4,7 +4,6 @@ import "./globals.css";
 import { Navigation } from "@/components/Navigation";
 import { Footer } from "@/components/Footer";
 import { CartProvider } from "@/context/CartContext";
-import { MobileFloatingActions } from "@/components/MobileFloatingActions";
 
 const poppins = Poppins({
   weight: ["600", "700", "800", "900"],
@@ -130,12 +129,11 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
       </head>
-      <body className="min-h-screen flex flex-col bg-[#06080A] text-slate-100">
+      <body className="min-h-screen flex flex-col bg-[#FFFDF7] text-[#0F2942]">
         <CartProvider>
           <Navigation />
           <main className="flex-1">{children}</main>
           <Footer />
-          <MobileFloatingActions />
         </CartProvider>
       </body>
     </html>

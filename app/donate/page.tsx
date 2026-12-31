@@ -45,33 +45,33 @@ export default function DonatePage() {
   ];
 
   return (
-    <div className="relative overflow-hidden paper-canvas py-12 md:py-20 bg-[#06080A] text-slate-100">
+    <div className="relative overflow-hidden paper-canvas py-12 md:py-20 bg-[#FFFDF7] text-[#0F2942]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
         {/* =========================================================================
             1. SECTION HERO & EDITORIAL BADGE
            ========================================================================= */}
         <div className="text-center max-w-4xl mx-auto mb-14 md:mb-18">
-          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-black uppercase tracking-wider bg-[#0F3D6E] text-[#FACC15] border border-sky-400/30 shadow-sm mb-4">
+          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-black uppercase tracking-wider bg-[#0F3D6E] text-[#FACC15] shadow-sm mb-4">
             <Heart className="w-4 h-4 fill-rose-400 text-rose-400" />
             <span>Official 501(c)(3) Public Charity Giving • IRS Recognized</span>
           </div>
 
-          <h1 className="text-4xl sm:text-5xl md:text-6xl font-heading font-black text-white tracking-tight leading-[1.15]">
+          <h1 className="text-4xl sm:text-5xl md:text-6xl font-heading font-black text-[#0F2942] tracking-tight leading-[1.15]">
             Where Community Support Builds Real Farms: <br />
-            <span className="text-emerald-400">The Book 1 Giving Story in Real Life</span>
+            <span className="text-emerald-700">The Book 1 Giving Story in Real Life</span>
           </h1>
 
-          <p className="mt-5 text-base sm:text-lg md:text-xl text-slate-300 font-medium leading-relaxed max-w-3xl mx-auto">
+          <p className="mt-5 text-base sm:text-lg md:text-xl text-slate-700 font-medium leading-relaxed max-w-3xl mx-auto">
             At the heartwarming climax of <em>The Adventures of FarmerCindy: FarmerCindy Finds a Farm</em> (Book 1), Cindy's dream blossomed because neighbors rallied together to donate seeds, tools, and farm funds. <strong>FarmerCindy, Inc. 501(c)(3)</strong> was founded to bring that exact storybook blessing to life: cultivating living soil, growing vibrant heirloom produce, and building our community farm!
           </p>
 
           {/* Quick Metrics Banner */}
           <div className="mt-8 grid grid-cols-2 md:grid-cols-4 gap-3 max-w-3xl mx-auto">
             {impactStats.map((stat) => (
-              <div key={stat.label} className="p-3.5 rounded-2xl bg-[#0D131C] border border-sky-400/20 shadow-sm text-center">
+              <div key={stat.label} className="p-3.5 rounded-2xl bg-[#0F3D6E] border border-sky-400/30 shadow-md text-center">
                 <div className="text-xl sm:text-2xl font-black font-heading text-[#FACC15]">{stat.value}</div>
-                <div className="text-[11px] font-black uppercase tracking-wider text-emerald-400 mt-0.5">{stat.label}</div>
+                <div className="text-[11px] font-black uppercase tracking-wider text-emerald-300 mt-0.5">{stat.label}</div>
               </div>
             ))}
           </div>
