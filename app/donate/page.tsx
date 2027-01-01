@@ -210,13 +210,13 @@ export default function DonatePage() {
            ========================================================================= */}
         <section className="mb-20">
           <div className="text-center max-w-3xl mx-auto mb-10">
-            <span className="text-xs font-black uppercase tracking-wider text-sky-300 bg-[#0F3D6E] px-3.5 py-1.5 rounded-full border border-sky-400/30">
+            <span className="text-xs font-black uppercase tracking-wider text-[#FACC15] bg-[#0F3D6E] px-3.5 py-1.5 rounded-full shadow-xs">
               Direct Storybook Translation
             </span>
-            <h3 className="mt-3 text-3xl sm:text-4xl font-heading font-black text-white">
+            <h3 className="mt-3 text-3xl sm:text-4xl font-heading font-black text-[#0F2942]">
               How Book 1 Inspires Real Community Impact
             </h3>
-            <p className="mt-2 text-sm sm:text-base text-slate-300 font-medium">
+            <p className="mt-2 text-sm sm:text-base text-slate-700 font-medium">
               See how every scene from the animated cartoon corresponds to real-world community programs funded by your gift.
             </p>
           </div>
@@ -341,13 +341,13 @@ export default function DonatePage() {
            ========================================================================= */}
         <section className="mb-20">
           <div className="text-center max-w-3xl mx-auto mb-12">
-            <span className="text-xs font-black uppercase tracking-wider text-sky-300 bg-[#0F3D6E] px-3.5 py-1.5 rounded-full border border-sky-400/30">
+            <span className="text-xs font-black uppercase tracking-wider text-[#FACC15] bg-[#0F3D6E] px-3.5 py-1.5 rounded-full shadow-xs">
               Grassroots Stewardship
             </span>
-            <h3 className="mt-3 text-3xl sm:text-4xl font-heading font-black text-white">
+            <h3 className="mt-3 text-3xl sm:text-4xl font-heading font-black text-[#0F2942]">
               How Your Donations Grow in Real Communities
             </h3>
-            <p className="mt-2 text-sm sm:text-base text-slate-300 font-medium">
+            <p className="mt-2 text-sm sm:text-base text-slate-700 font-medium">
               From community garden plots to youth workshops, every dollar directly empowers young growers and supports our farm vision.
             </p>
           </div>
