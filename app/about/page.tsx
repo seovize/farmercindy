@@ -118,17 +118,21 @@ export default function AboutPage() {
 
         {/* Bio Spotlight Spread */}
         <section className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center mb-20 max-w-5xl mx-auto">
-          {/* Visual Avatar Card */}
+          {/* Visual Founder Slideshow Card */}
           <div className="lg:col-span-5 text-center">
             <div className="relative mx-auto max-w-sm rounded-4xl bg-white p-6 border-2 border-emerald-900/10 shadow-xl">
-              <div className="relative aspect-[4/5] rounded-3xl overflow-hidden shadow-lg border-2 border-[#FACC15]">
-                <Image
-                  src="/images/cindy_founder_hero.jpg"
-                  alt="FarmerCindy Official Portrait - Author & Founder"
-                  fill
-                  sizes="(max-width: 1024px) 100vw, 400px"
-                  className="object-cover object-[50%_20%]"
-                  priority
+              <div className="relative aspect-[9/16] max-w-[290px] mx-auto rounded-3xl overflow-hidden shadow-lg border-2 border-[#FACC15] bg-[#0B2545]">
+                <video
+                  src="/videos/founder_slideshow.mp4"
+                  poster="/images/cindy_founder_hero.jpg"
+                  autoPlay
+                  loop
+                  muted
+                  playsInline
+                  controls
+                  preload="metadata"
+                  aria-label="FarmerCindy Official Founder Slideshow"
+                  className="w-full h-full object-cover"
                 />
               </div>
 
