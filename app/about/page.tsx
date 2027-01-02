@@ -123,7 +123,7 @@ export default function AboutPage() {
             <div className="relative mx-auto max-w-sm rounded-4xl bg-white p-6 border-2 border-emerald-900/10 shadow-xl">
               <div className="relative aspect-[9/16] max-w-[290px] mx-auto rounded-3xl overflow-hidden shadow-lg border-2 border-[#FACC15] bg-[#0B2545]">
                 <video
-                  src="/videos/founder_slideshow.mp4"
+                  src="/videos/founder_slideshow.mp4?v=2"
                   poster="/images/cindy_founder_hero.jpg"
                   autoPlay
                   loop
